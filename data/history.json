@@ -1,15 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-09",
-   "titles": [
-    "Mistral, 1T 파라미터급 'Mistral Large 4' 가중치 공개"
-   ],
-   "urls": [
-    "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-9-2026-mistral-opens-le-chonk-weights-grok-api-watermarks-by-default-2gdm"
-   ]
-  },
-  {
    "date": "2026-11-10",
    "titles": [
     "Anthropic, Claude Fable 5.2·Mythos 5.2 출시… 페르마 정리 30시간 만에 형식화",
@@ -267,6 +258,21 @@
    "date": "2026-11-28",
    "titles": [],
    "urls": []
+  },
+  {
+   "date": "2026-11-29",
+   "titles": [
+    "Claude Code 등 에이전트 스킬의 가짜 '개선판'으로 퍼지는 트로이목마 캠페인",
+    "수출 제한된 Nvidia Blackwell 칩, 상하이 데이터센터에서 포착",
+    "OpenAI, Apple 상대로 맞소송 제기",
+    "블랙프라이데이 AI 쇼핑 답변의 18% 이상이 가짜·침해 사이트 인용"
+   ],
+   "urls": [
+    "https://theindependentai.com/news/2026-11-29",
+    "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27",
+    "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-28",
+    "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-29-nov-26"
+   ]
   }
  ],
  "robot-radar": [
