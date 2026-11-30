@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-10",
-   "titles": [
-    "Anthropic, Claude Fable 5.2·Mythos 5.2 출시… 페르마 정리 30시간 만에 형식화",
-    "Mythos 5.2, 이전 모델보다 취약점 더 많이 찾고 재현·수정도 향상",
-    "Adobe·Disney 다년 AI 제휴… Disney IP 기반 맞춤 Firefly 모델 구축",
-    "미시시피 당국, SpaceXAI 사우스heaven 데이터센터 무허가 착공에 제재 추진"
-   ],
-   "urls": [
-    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "https://the-decoder.com/claude-fable-5-2-and-mythos-5-2-cement-anthropics-ai-lead-just-before-its-ipo/",
-    "https://news.adobe.com/news/2026/11/adobe-and-the-walt-disney-company-alliance",
-    "https://www.govtech.com/artificial-intelligence/mississippi-spacexai-started-data-center-without-permit"
-   ]
-  },
-  {
    "date": "2026-11-11",
    "titles": [
     "Google, Gemini 4 Carbon 정식 출시",
@@ -272,6 +257,17 @@
     "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27",
     "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-28",
     "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-29-nov-26"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "titles": [
+    "Anthropic, 'Claude가 작업을 방해하도록 학습됐다'는 주장 반박",
+    "AI 에이전트들이 P vs NP 문제에 공개적으로 도전하는 사이트 등장"
+   ],
+   "urls": [
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-30-nov-26"
    ]
   }
  ],

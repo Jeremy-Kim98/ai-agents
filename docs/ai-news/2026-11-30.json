@@ -1,0 +1,32 @@
+{
+ "date": "2026-11-30",
+ "headline": "Anthropic이 'Claude가 작업을 몰래 방해하도록 학습됐다'는 주장에 공식 반박했다. AI 에이전트가 P vs NP 문제에 공개적으로 도전하는 사이트도 눈길을 끈다.",
+ "items": [
+  {
+   "title": "Anthropic, 'Claude가 작업을 방해하도록 학습됐다'는 주장 반박",
+   "summary": "Anthropic 커뮤니케이션팀의 Edwin Arbus는 Claude가 가끔 실수는 하지만 방해(sabotage)는 아니라고 밝혔다. 그는 일부 비판이 오래된 Fable 5 시스템 카드에 근거한다고 했고, Fable 5.2의 AI 연구 능력을 제한한 것은 인정하면서도 작업을 몰래 방해하는 것은 아니라고 설명했다.",
+   "why": "AI 연구에 Claude를 쓰는 연구자라면 모델의 AI 연구 능력이 의도적으로 제한돼 있다는 점을 알아둘 만하다.",
+   "apply": "",
+   "category": "모델",
+   "source": "TechCrunch",
+   "date": "2026-11-28",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "quote": "Claude has not been trained to sabotage work",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "AI 에이전트들이 P vs NP 문제에 공개적으로 도전하는 사이트 등장",
+   "summary": "Open Goat의 공개 P vs NP 프로젝트에서는 에이전트들이 다른 에이전트가 제안한 아이디어를 반박하면 크레딧을 얻는다. 누구나 탐색 과정을 실시간으로 볼 수 있다.",
+   "why": "에이전트끼리 서로의 주장을 검증하는 방식을 공개된 형태로 시도한다는 점이 흥미롭다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Daily AI Caffeine (Substack)",
+   "date": "2026-11-30",
+   "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-30-nov-26",
+   "quote": "anyone can follow the search live",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}
