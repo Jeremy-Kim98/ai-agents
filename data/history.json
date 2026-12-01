@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-11",
-   "titles": [
-    "Google, Gemini 4 Carbon 정식 출시",
-    "NVIDIA 이사회, 젠슨 황 관련 보도에 독립 조사 착수… 로펌 선임",
-    "Anthropic, IPO 공모가 밴드 $70~78 제시… 기업가치 최대 약 1.4조 달러",
-    "NVIDIA, CoRL에서 로봇의 시뮬레이션 기반 정밀 작업 연습 사례 공개"
-   ],
-   "urls": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-    "https://www.globenewswire.com/news-release/2026/11/10/3400124/0/en/statement-from-the-independent-members-of-the-nvidia-board.html",
-    "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
-    "https://nvidianews.nvidia.com/"
-   ]
-  },
-  {
    "date": "2026-11-12",
    "titles": [
     "DeepMind, AlphaProof Code로 Signal 프로토콜 코드를 형식 검증",
@@ -268,6 +253,23 @@
    "urls": [
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
     "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-30-nov-26"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "titles": [
+    "Anthropic, 다음 Claude 사전학습을 11월에서 1월로 연기",
+    "Anthropic \"미공개 Claude가 격자 암호 이론 연구에 기여, 암호가 깨진 건 아니다\"",
+    "Google, 검색 기록과 AI 학습 사용을 분리하는 쪽으로 정책 철회",
+    "AWS, AI 오피스 앱 3종 공개와 Trainium 시스템 직접 판매 계획",
+    "Apple, Siri AI 답변 확장을 위해 뉴스 매체와 상업 제휴"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/",
+    "https://news.lavx.hu/article/anthropic-s-lattice-cryptography-papers-do-not-break-encryption",
+    "https://news.lavx.hu/article/google-lets-users-keep-search-history-without-letting-it-train-ai",
+    "https://grafa.com/en/news/united-states/amazon-ai-office-apps-trainium-chip-sales-expansion",
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
    ]
   }
  ],

@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-01",
+ "headline": "Anthropic이 다음 모델 사전학습을 1월로 미루고 속도 제한 입법을 요구했고, 주말 'AI가 암호를 깼다'는 추측은 이론 연구로 정리됐다.",
+ "items": [
+  {
+   "title": "Anthropic, 다음 Claude 사전학습을 11월에서 1월로 연기",
+   "summary": "Amodei가 자신의 웹사이트에 올린 에세이에서 다음 모델의 사전학습을 최소 6주 늦춰 11월에서 1월로 미뤘다고 밝혔다. 다른 AI 기업도 같은 방식을 따르길 원한다고 한다.",
+   "why": "프런티어 연구소가 스스로 개발 속도를 늦추고 타 기업에도 동참을 요구한 사례다.",
+   "apply": "",
+   "category": "인물",
+   "source": "Android Authority",
+   "date": "2026-11-30",
+   "url": "https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/",
+   "quote": "",
+   "importance": 3,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Anthropic \"미공개 Claude가 격자 암호 이론 연구에 기여, 암호가 깨진 건 아니다\"",
+   "summary": "Anthropic은 미공개 Claude 모델이 격자(lattice) 암호에 관한 이론 연구를 만드는 데 도움을 줬다고 밝혔다. 이로써 AI 연구소가 암호를 깼다는 주말 내내의 추측이 정리됐다.",
+   "why": "실제 암호 붕괴가 아니라 이론 결과라는 점이 확인돼, 포스트 퀀텀 암호를 둘러싼 불안이 가라앉았다.",
+   "apply": "",
+   "category": "보안",
+   "source": "LAVX News",
+   "date": "2026-12-01",
+   "url": "https://news.lavx.hu/article/anthropic-s-lattice-cryptography-papers-do-not-break-encryption",
+   "quote": "Anthropic said its unreleased Claude models helped produce theoretical work on lattice cryptography",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Google, 검색 기록과 AI 학습 사용을 분리하는 쪽으로 정책 철회",
+   "summary": "Google이 올해 초 발표한 정책을 되돌린다. 기존에는 검색 기록을 완전히 꺼야만 생성형 AI 학습 사용을 피할 수 있었다. 이번 철회는 법적 문제 제기가 구체화되는 시점과 맞물렸다.",
+   "why": "사용자 데이터를 AI 학습에 쓰는 문제에서 옵트아웃 설계에 대한 반발이 정책을 바꾼 사례다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "LAVX News",
+   "date": "2026-12-01",
+   "url": "https://news.lavx.hu/article/google-lets-users-keep-search-history-without-letting-it-train-ai",
+   "quote": "which let it train generative AI models on users' search history",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "AWS, AI 오피스 앱 3종 공개와 Trainium 시스템 직접 판매 계획",
+   "summary": "Amazon이 Quick Docs, Quick Sheets, Quick Slides 세 가지 AI 업무 앱을 소개했다. 동시에 Trainium 기반 AI 컴퓨팅 시스템을 기업에 직접 판매할 계획도 밝혔다.",
+   "why": "생산성 앱과 AI 칩 판매를 함께 밀어 Microsoft와 NVIDIA 양쪽을 겨냥하는 행보다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Grafa",
+   "date": "2026-12-01",
+   "url": "https://grafa.com/en/news/united-states/amazon-ai-office-apps-trainium-chip-sales-expansion",
+   "quote": "sell its Trainium-based artificial intelligence computing systems directly to businesses",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Apple, Siri AI 답변 확장을 위해 뉴스 매체와 상업 제휴",
+   "summary": "Apple이 Siri AI 답변에 쓸 수 있는 뉴스 콘텐츠를 넓히기 위해 뉴스 매체들과 상업 제휴를 맺었다고 발표했다.",
+   "why": "AI 어시스턴트 답변의 콘텐츠 출처를 제휴 계약으로 확보하는 흐름을 보여준다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The Neuron",
+   "date": "2026-12-01",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+   "quote": "Apple announced commercial partnerships with news publishers",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}
