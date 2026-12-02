@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>로봇+AI 레이더 2026-12-03</title>
+<meta property="og:title" content="로봇+AI 레이더 2026-12-03">
+<meta property="og:description" content="이번 주에는 VR 원격조작 → LeRobot 포맷 시연 수집 파이프라인(iCub-LeRobot)과 중국 휴머노이드 업체 엔진AI의 전신 원격조작·VLA 공개가 연구와 가장 가까웠고, NVIDIA GR00T 2 공개와 휴머노이드 하드웨어·수출 규제 소식이 뒤를 이었다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:#F8FAFB; --ink:#1D2B3A; --pencil:#2F5D8C; --graphite:#5E6873;
+  --rule:#DCE3E9; --marker:#FFE36E; --ok:#2E7D4F; --grid:rgba(47,93,140,.07); color-scheme:light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#121A22; --ink:#E4EAF0; --pencil:#8DB6E2; --graphite:#9AA6B2;
+          --rule:#2A3644; --marker:#6B5A12; --ok:#7CC79A; --grid:rgba(141,182,226,.06); color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+html {
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; min-height:100%;
+}
+body {
+  margin:0; color:var(--ink); background:transparent;
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px; line-height:1.7; word-break:keep-all; overflow-wrap:anywhere;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+main { max-width:42rem; margin:0 auto; padding:2.75rem 1.25rem 4rem; }
+.kind { color:var(--pencil); font-weight:600; margin:0; }
+h1 { font-family:"Gowun Batang",serif; font-size:2.4rem; line-height:1.2; margin:.15rem 0 0; }
+.verdict { border-left:3px solid var(--pencil); padding:.1rem 0 .1rem 1rem; margin:1.6rem 0 2.4rem; font-size:1.05rem; }
+h3.group { font-size:.95rem; color:var(--graphite); font-weight:600; margin:2.2rem 0 .2rem; }
+article { padding:1.3rem 0; border-top:1px solid var(--rule); }
+article h2 { font-size:1.12rem; line-height:1.5; margin:0 0 .35rem; }
+article h2 a { color:inherit; text-decoration-color:var(--pencil); text-underline-offset:4px; }
+article.hot h2 a { background:linear-gradient(transparent 58%,var(--marker) 58%); }
+.src { font-size:.85rem; color:var(--graphite); margin:0 0 .5rem; }
+p { margin:.35rem 0; }
+.why { color:var(--graphite); }
+.apply { margin-top:.75rem; padding:.6rem .85rem; border:1px dashed var(--pencil); border-radius:4px; }
+.apply strong { color:var(--pencil); }
+blockquote { margin:.7rem 0 0; padding:0 0 0 .9rem; border-left:2px solid var(--rule); font-size:.92rem; }
+blockquote small { display:block; color:var(--graphite); font-size:.8rem; }
+blockquote small.ok { color:var(--ok); }
+.empty { color:var(--graphite); }
+footer { margin-top:2.75rem; font-size:.85rem; color:var(--graphite); }
+footer p { margin:.15rem 0; }
+a { color:var(--pencil); }
+a:focus-visible { outline:2px solid var(--pencil); outline-offset:2px; }
+h2.series { font-family:"Gowun Batang",serif; font-size:1.5rem; margin:2.6rem 0 0; }
+h3.month { font-size:.9rem; color:var(--graphite); font-weight:600; margin:1.2rem 0 .2rem; }
+ul.archive { list-style:none; padding:0; margin:0; }
+ul.archive li { padding:.5rem 0; border-top:1px solid var(--rule); }
+</style>
+</head>
+<body><main>
+<p class="kind">로봇+AI 레이더</p><h1>12월 3일 목요일</h1><p class="verdict">이번 주에는 VR 원격조작 → LeRobot 포맷 시연 수집 파이프라인(iCub-LeRobot)과 중국 휴머노이드 업체 엔진AI의 전신 원격조작·VLA 공개가 연구와 가장 가까웠고, NVIDIA GR00T 2 공개와 휴머노이드 하드웨어·수출 규제 소식이 뒤를 이었다.</p><h3 class="group">꼭 볼 것</h3>
+<article class="hot">
+<h2><a href="https://arxiv.org/pdf/2612.00389" target="_blank" rel="noopener">iCub-LeRobot: Quest 2 VR 원격조작으로 VLA용 시연 데이터셋 생성</a></h2>
+<p class="src">오픈소스 / arXiv / 2026-11-30</p>
+<p>Meta Quest 2 VR 인터페이스와 로봇 실행 계층을 ZeroMQ로 연결하고, LeRobot API로 시연을 자동 기록하는 프레임워크를 arXiv에 공개했다. 실행 계층은 MuJoCo 시뮬레이션 로봇과 실제 로봇 사이에서 전환할 수 있고, 시뮬레이션에서 생성한 데이터로 ACT 정책을 학습해 end-to-end로 검증했다.</p>
+<p class="why">시뮬레이션과 실로봇 백엔드를 같은 VR 수집 코드로 바꿔 쓰고 데이터를 곧바로 LeRobot 포맷으로 남기는 구조라, 시연 수집부터 학습까지 이어지는 파이프라인의 참조 구현이 된다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시연 데이터 수집 단계에서 MuJoCo 기반 VR 수집 → LeRobot 데이터셋 → ACT 학습 구조를 그대로 가져와 쓸 수 있고, 시뮬레이션에서 자가 학습한 정책과 VR 시연으로 학습한 정책의 성능을 같은 파이프라인에서 비교해 사람/로봇 역할 분담 기준을 잡는 데 쓸 수 있다.</div>
+</article>
+<h3 class="group">그 밖에</h3>
+<article>
+<h2><a href="https://www.specialtimes.co.kr/news/articleView.html?idxno=492583" target="_blank" rel="noopener">엔진AI, VLA 모델 Awaken-HI와 전신 원격조작 플랫폼 공개</a></h2>
+<p class="src">로봇모델 / 스페셜타임스 / 2026-12-01</p>
+<p>엔진AI가 선전에서 첫 개발자 콘퍼런스를 열고 로봇 파운데이션 모델 2종(VLA Awaken-HI, 행동 파운데이션 모델 EngineAI-BFM)과 전신 원격조작 플랫폼을 선보였다. Awaken-HI는 5만 시간 규모의 인간 전신 동작 데이터로 사전학습했다고 한다.</p>
+<p class="why">휴머노이드 VLA 사전학습에 인간 전신 동작 데이터를 대규모로 쓰고 전신 원격조작 도구를 함께 내놓아, 시연 데이터 수집과 모델 학습을 한 묶음으로 가져가는 흐름을 보여준다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>사람 시연이 필요한 전신·휴머노이드 과제의 데이터 규모와 수집 방식을 가늠하는 참고 사례로 쓸 수 있다. 다만 기사만으로는 모델·플랫폼의 공개 범위와 라이선스를 확인할 수 없으니 공식 저장소 확인이 먼저다.</div>
+<blockquote>“VLA 모델 Awaken-HI는 5만 시간 규모의 인간 전신 동작 데이터 세트를 사전 학습에 사용했다.”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://que.com/nvidias-robot-brain-goes-open-gr00t-2-a-safety-certified-chip-and-chinas-export-squeeze-arrive-on-the-same-day/" target="_blank" rel="noopener">NVIDIA GR00T 2 공개 모델 제공 개시, 안전 인증 IGX Thor 발표 (2차 출처)</a></h2>
+<p class="src">로봇모델 / QUE.com / 2026-12-02</p>
+<p>GR00T 2는 11월 CoRL에서 처음 공개됐고, 12월 1일 GTC Washington에서 공개 모델로 제공 가능하다고 발표됐으며 코드는 12월 중 공개될 예정이라고 한다. 안전 규격을 충족하는 IGX Thor도 함께 발표됐다. 이 내용은 2차 매체 보도 기반이라 NVIDIA 공식 발표로 확인이 필요하다.</p>
+<p class="why">Isaac Lab 3.0·Isaac OS와 같은 NVIDIA 스택에 오픈 VLA/파운데이션 모델이 붙으면, 시뮬레이션 학습부터 배포 하드웨어까지 한 계열로 연결할 수 있다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>코드가 공개되면 시뮬레이션 과제 학습의 베이스라인 VLA로 GR00T 2를 Isaac Lab 환경에서 미세조정해 보고, 자가 학습 과제와 시연이 필요한 과제의 경계를 비교할 수 있다. 공식 출처에서 공개 범위를 먼저 확인해야 한다.</div>
+<blockquote>“GR00T 2 was first shown at the Conference on Robot Learning in November”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://androidheadlines.com/2026/12/lg-bipedal-cloid-humanoid-robot-ces-2027.html" target="_blank" rel="noopener">LG, Jetson Thor 기반 이족 보행 CLOiD를 CES 2027에서 공개 예고</a></h2>
+<p class="src">엣지AI / Android Headlines / 2026-12-01</p>
+<p>LG전자가 2027년 1월 5일 CES 프레스 콘퍼런스에서 Nvidia Jetson Thor와 자사 EXAONE 모델로 구동되는 이족 보행 CLOiD를 선보일 예정이라고 보도됐다. 손 조작 능력을 높인 3가지 크기를 개발 중이라는 업계 전언도 있다.</p>
+<p class="why">상용 휴머노이드가 온보드 추론 플랫폼으로 Jetson Thor를 채택하는 사례로, 엣지 추론 환경의 사실상 표준 방향을 보여준다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 배포·추론 단계에서 Jetson Thor를 타깃으로 모델을 최적화할 때 업계 동향 참고용으로만 쓸 수 있다.</div>
+</article><footer><p>이번 실행 비용 약 $0.53, 이번 달 누적 약 $1.59</p><p><a href="../index.html">지난 리포트 모아보기</a></p></footer>
+</main></body></html>

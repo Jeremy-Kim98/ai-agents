@@ -435,6 +435,21 @@
    "date": "2026-11-28",
    "titles": [],
    "urls": []
+  },
+  {
+   "date": "2026-12-03",
+   "titles": [
+    "iCub-LeRobot: Quest 2 VR 원격조작으로 VLA용 시연 데이터셋 생성",
+    "엔진AI, VLA 모델 Awaken-HI와 전신 원격조작 플랫폼 공개",
+    "NVIDIA GR00T 2 공개 모델 제공 개시, 안전 인증 IGX Thor 발표 (2차 출처)",
+    "LG, Jetson Thor 기반 이족 보행 CLOiD를 CES 2027에서 공개 예고"
+   ],
+   "urls": [
+    "https://arxiv.org/pdf/2612.00389",
+    "https://www.specialtimes.co.kr/news/articleView.html?idxno=492583",
+    "https://que.com/nvidias-robot-brain-goes-open-gr00t-2-a-safety-certified-chip-and-chinas-export-squeeze-arrive-on-the-same-day/",
+    "https://androidheadlines.com/2026/12/lg-bipedal-cloid-humanoid-robot-ces-2027.html"
+   ]
   }
  ]
 }

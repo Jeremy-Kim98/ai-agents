@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-03",
+ "headline": "이번 주에는 VR 원격조작 → LeRobot 포맷 시연 수집 파이프라인(iCub-LeRobot)과 중국 휴머노이드 업체 엔진AI의 전신 원격조작·VLA 공개가 연구와 가장 가까웠고, NVIDIA GR00T 2 공개와 휴머노이드 하드웨어·수출 규제 소식이 뒤를 이었다.",
+ "items": [
+  {
+   "title": "iCub-LeRobot: Quest 2 VR 원격조작으로 VLA용 시연 데이터셋 생성",
+   "summary": "Meta Quest 2 VR 인터페이스와 로봇 실행 계층을 ZeroMQ로 연결하고, LeRobot API로 시연을 자동 기록하는 프레임워크를 arXiv에 공개했다. 실행 계층은 MuJoCo 시뮬레이션 로봇과 실제 로봇 사이에서 전환할 수 있고, 시뮬레이션에서 생성한 데이터로 ACT 정책을 학습해 end-to-end로 검증했다.",
+   "why": "시뮬레이션과 실로봇 백엔드를 같은 VR 수집 코드로 바꿔 쓰고 데이터를 곧바로 LeRobot 포맷으로 남기는 구조라, 시연 수집부터 학습까지 이어지는 파이프라인의 참조 구현이 된다.",
+   "apply": "시연 데이터 수집 단계에서 MuJoCo 기반 VR 수집 → LeRobot 데이터셋 → ACT 학습 구조를 그대로 가져와 쓸 수 있고, 시뮬레이션에서 자가 학습한 정책과 VR 시연으로 학습한 정책의 성능을 같은 파이프라인에서 비교해 사람/로봇 역할 분담 기준을 잡는 데 쓸 수 있다.",
+   "category": "오픈소스",
+   "source": "arXiv",
+   "date": "2026-11-30",
+   "url": "https://arxiv.org/pdf/2612.00389",
+   "quote": "",
+   "importance": 3,
+   "quote_status": "removed",
+   "linear_id": "KIM-18",
+   "linear_url": "https://linear.app/kimjuseung/issue/KIM-18/레이더-icub-lerobot-quest-2-vr-원격조작으로-vla용-시연-데이터셋-생성"
+  },
+  {
+   "title": "엔진AI, VLA 모델 Awaken-HI와 전신 원격조작 플랫폼 공개",
+   "summary": "엔진AI가 선전에서 첫 개발자 콘퍼런스를 열고 로봇 파운데이션 모델 2종(VLA Awaken-HI, 행동 파운데이션 모델 EngineAI-BFM)과 전신 원격조작 플랫폼을 선보였다. Awaken-HI는 5만 시간 규모의 인간 전신 동작 데이터로 사전학습했다고 한다.",
+   "why": "휴머노이드 VLA 사전학습에 인간 전신 동작 데이터를 대규모로 쓰고 전신 원격조작 도구를 함께 내놓아, 시연 데이터 수집과 모델 학습을 한 묶음으로 가져가는 흐름을 보여준다.",
+   "apply": "사람 시연이 필요한 전신·휴머노이드 과제의 데이터 규모와 수집 방식을 가늠하는 참고 사례로 쓸 수 있다. 다만 기사만으로는 모델·플랫폼의 공개 범위와 라이선스를 확인할 수 없으니 공식 저장소 확인이 먼저다.",
+   "category": "로봇모델",
+   "source": "스페셜타임스",
+   "date": "2026-12-01",
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492583",
+   "quote": "VLA 모델 Awaken-HI는 5만 시간 규모의 인간 전신 동작 데이터 세트를 사전 학습에 사용했다.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "NVIDIA GR00T 2 공개 모델 제공 개시, 안전 인증 IGX Thor 발표 (2차 출처)",
+   "summary": "GR00T 2는 11월 CoRL에서 처음 공개됐고, 12월 1일 GTC Washington에서 공개 모델로 제공 가능하다고 발표됐으며 코드는 12월 중 공개될 예정이라고 한다. 안전 규격을 충족하는 IGX Thor도 함께 발표됐다. 이 내용은 2차 매체 보도 기반이라 NVIDIA 공식 발표로 확인이 필요하다.",
+   "why": "Isaac Lab 3.0·Isaac OS와 같은 NVIDIA 스택에 오픈 VLA/파운데이션 모델이 붙으면, 시뮬레이션 학습부터 배포 하드웨어까지 한 계열로 연결할 수 있다.",
+   "apply": "코드가 공개되면 시뮬레이션 과제 학습의 베이스라인 VLA로 GR00T 2를 Isaac Lab 환경에서 미세조정해 보고, 자가 학습 과제와 시연이 필요한 과제의 경계를 비교할 수 있다. 공식 출처에서 공개 범위를 먼저 확인해야 한다.",
+   "category": "로봇모델",
+   "source": "QUE.com",
+   "date": "2026-12-02",
+   "url": "https://que.com/nvidias-robot-brain-goes-open-gr00t-2-a-safety-certified-chip-and-chinas-export-squeeze-arrive-on-the-same-day/",
+   "quote": "GR00T 2 was first shown at the Conference on Robot Learning in November",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "LG, Jetson Thor 기반 이족 보행 CLOiD를 CES 2027에서 공개 예고",
+   "summary": "LG전자가 2027년 1월 5일 CES 프레스 콘퍼런스에서 Nvidia Jetson Thor와 자사 EXAONE 모델로 구동되는 이족 보행 CLOiD를 선보일 예정이라고 보도됐다. 손 조작 능력을 높인 3가지 크기를 개발 중이라는 업계 전언도 있다.",
+   "why": "상용 휴머노이드가 온보드 추론 플랫폼으로 Jetson Thor를 채택하는 사례로, 엣지 추론 환경의 사실상 표준 방향을 보여준다.",
+   "apply": "직접 연관 낮음. 배포·추론 단계에서 Jetson Thor를 타깃으로 모델을 최적화할 때 업계 동향 참고용으로만 쓸 수 있다.",
+   "category": "엣지AI",
+   "source": "Android Headlines",
+   "date": "2026-12-01",
+   "url": "https://androidheadlines.com/2026/12/lg-bipedal-cloid-humanoid-robot-ces-2027.html",
+   "quote": "",
+   "importance": 1,
+   "quote_status": "removed"
+  }
+ ]
+}
