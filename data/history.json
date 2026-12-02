@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-12",
-   "titles": [
-    "DeepMind, AlphaProof Code로 Signal 프로토콜 코드를 형식 검증",
-    "Railway 침해로 탈취된 AI 키, 약 74만 달러 무단 사용",
-    "OpenAI, 연구용 추론을 35초 안에 멈추는 'Control Room' 공개",
-    "뉴욕주, RAISE Act 등록 포털과 독립 AI 평가 프로그램 발표",
-    "미국·중국, AI 사고 직통 경보 채널 추진"
-   ],
-   "urls": [
-    "https://deepmind.google/blog/introducing-alphaproof-code/",
-    "https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html",
-    "https://cryptoslate.com/openai-adds-a-35-second-emergency-brake-for-its-research-ai/",
-    "https://samonai.substack.com/p/ai-brief-november-11-2026",
-    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/"
-   ]
-  },
-  {
    "date": "2026-11-13",
    "titles": [
     "Anthropic, 11월 18일 공모가 확정·19일 'ANT'로 거래 시작",
@@ -270,6 +253,25 @@
     "https://news.lavx.hu/article/google-lets-users-keep-search-history-without-letting-it-train-ai",
     "https://grafa.com/en/news/united-states/amazon-ai-office-apps-trainium-chip-sales-expansion",
     "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "titles": [
+    "GPT-6 Astra 계열, AISI의 최고난도 사이버 레인지 'Zero Energy' 돌파",
+    "Amazon, 첫 자체 개발 오픈웨이트 모델 'Ergo' 공개",
+    "Nvidia, SpaceX와 우주용 AI 서버 랙 'Kyber Galaxy' 공개",
+    "DeepSeek, 화웨이 Ascend용 추론 코드 오픈소스로 공개",
+    "Ai2, 4B 오픈 딥리서치 에이전트 'DR Tulu 2' 공개",
+    "Google, 2027년 이후 검색을 '개인 지식 에이전트'로 바꾸는 로드맵 보도"
+   ],
+   "urls": [
+    "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres/",
+    "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
+    "https://allenai.org/blog/dr-tulu2",
+    "https://www.unite.ai/reported-google-roadmap-outlines-personal-ai-agent-for-search/"
    ]
   }
  ],
