@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-04",
+ "headline": "Claude가 수학 난제 반례를 내놓고 NSA가 암호 전환을 재촉했으며, OpenAI와 Google은 에이전트·음성 모델을 넓혔다.",
+ "items": [
+  {
+   "title": "Anthropic, Claude가 만든 '불변 부분공간 문제' 반례를 Lean 증명과 함께 공개",
+   "summary": "Anthropic의 formal-math 저장소에 ℓ² 위의 유계 연산자가 자명하지 않은 닫힌 불변 부분공간을 갖지 않는다는 Lean 4 형식화가 12월 2일 올라왔다. 이 결과대로라면 힐베르트 공간의 불변 부분공간 문제는 부정적으로 답이 나온다.",
+   "why": "AI가 쓴 논문과 기계 검증 증명이 함께 나온 사례다.",
+   "apply": "",
+   "category": "모델",
+   "source": "GitHub (anthropics/formal-math)",
+   "date": "2026-12-02",
+   "url": "https://github.com/anthropics/formal-math",
+   "quote": "a bounded operator on ℓ² whose only closed invariant subspaces are {0} and ℓ²",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "NSA, AI 연구소 발견을 이유로 양자내성암호 전환 가속 촉구",
+   "summary": "NSA가 수요일 기업들에게 양자내성암호(PQC) 전환을 서두르라고 촉구했다. AI 연구소들이 양자 시대의 보안에 영향을 줄 수 있는 암호학적 발견을 했다는 이유를 들었다.",
+   "why": "정보기관이 AI 연구소의 발견을 근거로 공개 권고를 낸 것이다.",
+   "apply": "",
+   "category": "보안",
+   "source": "CNBC",
+   "date": "2026-12-02",
+   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+   "quote": "The NSA said the discoveries pose no immediate or widespread threat.",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, 상시 가동 에이전트 'Dots'를 ChatGPT Plus로 확대",
+   "summary": "9월에 처음 나온 Dots를 Plus 구독자도 쓸 수 있게 됐고, 비즈니스·프리미엄 요금제에도 풀린다. 1Password로 대신 로그인하고, 미국 Plus 사용자는 ChatGPT Wallet으로 결제도 맡길 수 있다.",
+   "why": "에이전트가 로그인과 결제까지 맡는 단계로 넘어갔다.",
+   "apply": "",
+   "category": "모델",
+   "source": "TechCrunch",
+   "date": "2026-12-02",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "quote": "subscribers to ChatGPT Plus will be able to use its Dots agent",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Google, 실시간 음성 모델 'Gemini 4 Live'와 'Live Translate' 공개",
+   "summary": "더 빠르고 자연스러운 실시간 음성 대화와 음성 번역을 내세운 모델이다. Live Translate는 70개 이상 언어를 지원하고 Google Translate와 Meet에 적용된다. Antigravity의 음성 모드와 Gemini Live API도 이 모델을 쓴다.",
+   "why": "개발자가 Live API로 자기 에이전트에 같은 음성 계층을 붙일 수 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Google Blog",
+   "date": "2026-12-03",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "quote": "reduces wait times for live speech translation across more than 70 languages",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "미 하원 의원 \"젠슨 황이 일부 Nvidia 칩의 중국 유입을 선서 하에 인정\"",
+   "summary": "Meeks 의원은 황 CEO가 선서 하에 일부 Nvidia 칩이 중국으로 빼돌려졌다고 인정했다고 주장한다. 이 내용은 하원 외교위원회 자료를 인용한 것이다.",
+   "why": "의원 측의 주장이며 Nvidia 쪽 입장은 이 페이지에서 확인되지 않는다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Clear Intelligence (Daily Circuit)",
+   "date": "2026-12-02",
+   "url": "https://clearintelligence.substack.com/p/daily-circuit-december-3-2026",
+   "quote": "Meeks says Huang admitted under oath some Nvidia chips were diverted to China",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "AWS, AI 에이전트 도구 호출에 수리논리로 기업 정책을 강제하는 프리뷰 서비스 출시",
+   "summary": "AWS가 AI 에이전트의 도구 호출에 수학적 논리로 회사 정책을 강제하는 프리뷰 서비스를 시작했다.",
+   "why": "",
+   "apply": "",
+   "category": "보안",
+   "source": "Rio Rundown",
+   "date": "2026-12-03",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-03-2026-biotech-ai-breakthroughs",
+   "quote": "using mathematical logic to enforce company policies on AI agent tool calls",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}

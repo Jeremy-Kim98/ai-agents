@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-13",
-   "titles": [
-    "Anthropic, 11월 18일 공모가 확정·19일 'ANT'로 거래 시작",
-    "OpenAI, $1.25조 가치로 150억 달러 조달 (CNBC 소식통)",
-    "TSMC 이사회, OpenAI·Anthropic에 각 5억 달러씩 최대 10억 달러 투자 승인",
-    "Anthropic, Claude Meetings·Sheets·Whiteboards 공개… 사무 도구 시장 진출",
-    "Fable 5.2, Artificial Analysis 지수 1위… Meta는 초저가 Muse Ember 공개"
-   ],
-   "urls": [
-    "https://finance.yahoo.com/technology/article/anthropic-ipo-claude-maker-to-begin-trading-on-thursday-nov-19-173550865.html",
-    "https://cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-    "https://aiweekly.co/ai-news-today/edition/2026-11-12",
-    "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-    "https://www.pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model/"
-   ]
-  },
-  {
    "date": "2026-11-14",
    "titles": [
     "Google, Gemini 4 Hydrogen 전면 출시… 검색·앱·API 전 티어에 배포",
@@ -272,6 +255,25 @@
     "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
     "https://allenai.org/blog/dr-tulu2",
     "https://www.unite.ai/reported-google-roadmap-outlines-personal-ai-agent-for-search/"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "titles": [
+    "Anthropic, Claude가 만든 '불변 부분공간 문제' 반례를 Lean 증명과 함께 공개",
+    "NSA, AI 연구소 발견을 이유로 양자내성암호 전환 가속 촉구",
+    "OpenAI, 상시 가동 에이전트 'Dots'를 ChatGPT Plus로 확대",
+    "Google, 실시간 음성 모델 'Gemini 4 Live'와 'Live Translate' 공개",
+    "미 하원 의원 \"젠슨 황이 일부 Nvidia 칩의 중국 유입을 선서 하에 인정\"",
+    "AWS, AI 에이전트 도구 호출에 수리논리로 기업 정책을 강제하는 프리뷰 서비스 출시"
+   ],
+   "urls": [
+    "https://github.com/anthropics/formal-math",
+    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://clearintelligence.substack.com/p/daily-circuit-december-3-2026",
+    "https://riorundown.substack.com/p/ai-news-dec-03-2026-biotech-ai-breakthroughs"
    ]
   }
  ],
