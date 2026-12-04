@@ -1,19 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-14",
-   "titles": [
-    "Google, Gemini 4 Hydrogen 전면 출시… 검색·앱·API 전 티어에 배포",
-    "OpenAI, 'ChatGPT Wallet' 공개… dots 에이전트가 대신 결제",
-    "OpenAI, 'Businesses in ChatGPT' 베타 발표… 기업용 허브·채팅·에이전트"
-   ],
-   "urls": [
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "https://openai.com/index/introducing-chatgpt-wallet/",
-    "https://www.forbes.com/sites/lanceeliot/2026/11/13/openais-newest-feature-enables-business-owners-to-set-up-shop-in-chatgpt-and-connect-with-12-billion-prospective-customers/"
-   ]
-  },
-  {
    "date": "2026-11-15",
    "titles": [
     "젠슨 황 사임 후폭풍: 복귀 요구 공개서한 11만 5천 명 돌파",
@@ -275,6 +262,11 @@
     "https://clearintelligence.substack.com/p/daily-circuit-december-3-2026",
     "https://riorundown.substack.com/p/ai-news-dec-03-2026-biotech-ai-breakthroughs"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "titles": [],
+   "urls": []
   }
  ],
  "robot-radar": [
