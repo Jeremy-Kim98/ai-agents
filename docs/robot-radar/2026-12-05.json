@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-05",
+ "headline": "이번 기간(12/1~12/5)에는 검증 가능한 신규 소식이 적고, Jetson Thor 기반 엣지 배포의 실측 데이터와 휴머노이드 상용·군용 동향이 중심이다.",
+ "items": [
+  {
+   "title": "Ultralytics, Jetson·DGX Spark에서 YOLO26 TensorRT 실측 비교 공개",
+   "summary": "Ultralytics가 Jetson 4종(AGX Thor, AGX Orin, Orin NX, Orin Nano Super)에서 YOLO26 전 크기를 TensorRT 엔진으로 돌린 실측 결과를 공개했다. AGX Thor와 DGX Spark에서는 YOLO26n INT8이 FP16보다 느리고 정확도도 낮았다.",
+   "why": "INT8 양자화가 항상 이득이 아니며 하드웨어별로 정밀도 선택을 실측으로 확인해야 함을 보여준다.",
+   "apply": "배포·추론 단계에서 Thor/Orin에 올릴 검출기의 정밀도(FP16 vs INT8)를 가정하지 말고 직접 벤치마크해 정하는 근거로 쓸 수 있다. 측정 조건은 COCO128, 640px 추론 전용이라 우리 조작 장면 데이터로 재측정이 필요하다.",
+   "category": "엣지AI",
+   "source": "Ultralytics Blog",
+   "date": "2026-12-04",
+   "url": "https://www.ultralytics.com/blog/edge-ai-devices",
+   "quote": "a YOLO26n INT8 TensorRT engine was slower than FP16 and less accurate",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Aetina, Jetson Thor 기반 AIE-KT78/KT68 엣지 AI 시스템 출하 개시",
+   "summary": "Aetina가 Jetson Thor 연산, 센서 연결, 결정론적 산업 제어를 한 시스템에 묶은 AIE-KT78/KT68의 일반 출시를 알렸다. KT78은 Jetson T5000(128GB)을 쓰며 JetPack 7, TensorRT, Isaac ROS를 지원한다.",
+   "why": "Thor 모듈을 별도 제어 하드웨어 없이 쓰는 산업용 완제품이 나와 휴머노이드·협동로봇용 온보드 추론 환경 구성이 쉬워진다.",
+   "apply": "직접 연관 낮음. 다만 시뮬레이션에서 학습한 정책을 Thor급 온보드로 배포할 때 참고할 수 있는 상용 하드웨어 선택지다. 광고성 기사(Advertorial)라 사양은 제조사 주장으로 봐야 한다.",
+   "category": "엣지AI",
+   "source": "Automation Magazine (Advertorial)",
+   "date": "2026-12-04",
+   "url": "https://www.automationmagazine.co.uk/aetina-aie-kt78-68-brings-jetson-thor-to-edge-ai/",
+   "quote": "Aetina has announced the general availability of its AIE-KT78 and AIE-KT68 DeviceEdge AI systems",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "중국, 실물 크기 휴머노이드 군용 로봇 첫 공개",
+   "summary": "중국 CCTV 군사 채널이 포복과 모의 폭약 설치 장면을 담은 군용 휴머노이드 영상을 공개했다. 이 로봇은 온보드 통신 노드로 사족 로봇과 정보를 주고받으며 다음 주 주하이 에어쇼에서 공개된다.",
+   "why": "휴머노이드 전신 이동·조작과 이종 로봇 협업이 군사 용도로 제시된 사례다. 기술 세부사항은 보도에 없다.",
+   "apply": "직접 연관 낮음. 모델, 데이터, 시뮬레이션에 대한 정보가 없어 연구 파이프라인에는 거의 적용할 수 없다. 산업 동향 참고용이다.",
+   "category": "로봇모델",
+   "source": "Reuters (US News 전재)",
+   "date": "2026-12-04",
+   "url": "https://www.usnews.com/news/world/articles/2026-12-03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show",
+   "quote": "China on Thursday unveiled a life-size humanoid military robot for the first time",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}

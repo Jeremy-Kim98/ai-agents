@@ -446,6 +446,19 @@
     "https://que.com/nvidias-robot-brain-goes-open-gr00t-2-a-safety-certified-chip-and-chinas-export-squeeze-arrive-on-the-same-day/",
     "https://androidheadlines.com/2026/12/lg-bipedal-cloid-humanoid-robot-ces-2027.html"
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "titles": [
+    "Ultralytics, Jetson·DGX Spark에서 YOLO26 TensorRT 실측 비교 공개",
+    "Aetina, Jetson Thor 기반 AIE-KT78/KT68 엣지 AI 시스템 출하 개시",
+    "중국, 실물 크기 휴머노이드 군용 로봇 첫 공개"
+   ],
+   "urls": [
+    "https://www.ultralytics.com/blog/edge-ai-devices",
+    "https://www.automationmagazine.co.uk/aetina-aie-kt78-68-brings-jetson-thor-to-edge-ai/",
+    "https://www.usnews.com/news/world/articles/2026-12-03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
+   ]
   }
  ]
 }
