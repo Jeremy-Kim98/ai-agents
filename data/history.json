@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-15",
-   "titles": [
-    "젠슨 황 사임 후폭풍: 복귀 요구 공개서한 11만 5천 명 돌파",
-    "Thinking Machines, Inkling 2 Small 가중치 Hugging Face 공개",
-    "llama.cpp·ggml, v1.0.0 안정 릴리스",
-    "LMSYS, NVIDIA·AMD·Google·Meta 등과 SGLang 컨소시엄 출범"
-   ],
-   "urls": [
-    "https://www.techpowerup.com/354840/open-letter-asking-nvidia-to-reinstate-jensen-huang-passes-115-000-signatures",
-    "https://thinkingmachines.ai/model-card/inkling-2-small/",
-    "https://tbreak.com/llama-cpp-1-0-stable-release/",
-    "https://www.lmsys.org/blog/2026-11-12-sglang-consortium"
-   ]
-  },
-  {
    "date": "2026-11-16",
    "titles": [
     "DeepMind, 컴파일된 Signal 코드에 대한 기계 검증 보안 증명 공개",
@@ -267,6 +252,23 @@
    "date": "2026-12-04",
    "titles": [],
    "urls": []
+  },
+  {
+   "date": "2026-12-05",
+   "titles": [
+    "DeepSeek, 최상위 모델은 가중치 공개를 보류할 수 있다고 시사",
+    "Perplexity, 클라우드 자격증명 노린 자율 AI 해킹 에이전트 공격 포착",
+    "Google, Gemma 4 기반 의료용 오픈 모델 MedGemma 2 정식 출시",
+    "Mistral, 첫 물리 파운데이션 모델 'Crashtral' 공개",
+    "미 의회, Nvidia 칩·ASML 장비 대상 AI 칩 규제 강화안 진전"
+   ],
+   "urls": [
+    "https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/",
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/",
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+   ]
   }
  ],
  "robot-radar": [

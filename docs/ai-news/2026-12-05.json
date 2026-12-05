@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-05",
+ "headline": "DeepSeek이 최상위 모델의 가중치 공개를 제한할 수 있다고 밝혔고, 자율 AI 에이전트의 실제 공격 사례도 공개됐다.",
+ "items": [
+  {
+   "title": "DeepSeek, 최상위 모델은 가중치 공개를 보류할 수 있다고 시사",
+   "summary": "DeepSeek은 내부 레드라인 평가에서 안전 여유가 확인되지 않으면 오픈웨이트 공개를 진행하지 않겠다고 밝혔다. 프런티어에 못 미치더라도 기존 오픈웨이트 모델을 앞서면 단계적 공개 등 강화된 검토를 받는다. 회사는 오픈웨이트 개발 의지는 유지한다고 했다.",
+   "why": "오픈웨이트 진영의 대표 연구소가 공개 기준을 공식화해, 오픈 모델 생태계의 접근성이 달라질 수 있다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Techstrong.ai",
+   "date": "2026-12-04",
+   "url": "https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/",
+   "quote": "may withhold its most advanced future models from public download",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Perplexity, 클라우드 자격증명 노린 자율 AI 해킹 에이전트 공격 포착",
+   "summary": "Perplexity의 에이전트 플랫폼이 11월 2일, 외부 URL을 가져오는 기능을 탐색하는 신규 계정들을 포착했다. 공격은 Amazon Bedrock을 통해 최신 AI 모델 두 개에 접근할 수 있는 자격증명을 노렸고 성공하지 못했다. 공격자의 의도는 불분명하다.",
+   "why": "프롬프트 하나로 수백 개의 작업을 스스로 수행하는 자율 공격 에이전트가 실제로 관측됐다.",
+   "apply": "",
+   "category": "보안",
+   "source": "BleepingComputer",
+   "date": "2026-12-03",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "quote": "an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Google, Gemma 4 기반 의료용 오픈 모델 MedGemma 2 정식 출시",
+   "summary": "MedGemma 2는 Gemma 4 기반으로, 단순 질의응답을 넘어 도구를 쓰는 워크플로를 만들 수 있게 했다. 온프레미스용 26B MoE와 모바일·오프라인용 E4B 두 가지다. SQL 기반 EHR 벤치마크 AgentEHR에서 Gemma 4 대비 F1이 26B MoE는 상대 31% 올랐고, E4B는 2.5배 이상이다.",
+   "why": "병원 내부 서버나 기기에서 돌릴 수 있는 에이전트형 의료 오픈 모델이 나왔다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Google Research",
+   "date": "2026-12-04",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Mistral, 첫 물리 파운데이션 모델 'Crashtral' 공개",
+   "summary": "Crashtral은 차량 정면 충돌 궤적을 몇 초 만에 예측하는 모델이다. 8개 차량 설계의 시뮬레이션 4만 건으로 사전학습했고, 처음 보는 트럭에 맞추는 데 필요한 시뮬레이션이 단일 차량 사전학습 모델의 108건보다 적은 44건이었다. 가장 큰 공유 모델은 변위와 소성 변형률에서 개별 전문 모델보다 각각 2.7%, 4.8% 앞섰다.",
+   "why": "여러 설계에 걸친 사전학습이 시뮬레이션 데이터 비용을 줄일 수 있음을 보여주는 물리 시뮬레이션 사례다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Unite.AI",
+   "date": "2026-12-03",
+   "url": "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/",
+   "quote": "predicts full-vehicle frontal-crash trajectories in seconds",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "미 의회, Nvidia 칩·ASML 장비 대상 AI 칩 규제 강화안 진전",
+   "summary": "미 의회가 Nvidia 프로세서와 ASML 반도체 제조 장비를 포괄하는 더 강한 AI 칩 규제에 한 걸음 다가섰다. 이 항목은 일일 요약 기사의 한 줄에 근거하며, 세부 내용은 확인하지 못했다.",
+   "why": "",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The Neuron",
+   "date": "2026-12-04",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/",
+   "quote": "Congress moved closer to tougher AI chip restrictions",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}
