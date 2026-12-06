@@ -1,19 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-16",
-   "titles": [
-    "DeepMind, 컴파일된 Signal 코드에 대한 기계 검증 보안 증명 공개",
-    "Apple CEO 터너스, Siri를 자율 에이전트로 바꾸라며 페더리기 압박",
-    "현대홈쇼핑, 전 과정을 AI로 만든 판매 방송 'AI-REAL' 도입"
-   ],
-   "urls": [
-    "https://samonai.substack.com/p/ai-brief-november-15-2026",
-    "https://aiagentstore.ai/ai-agent-news/this-week",
-    "https://riorundown.substack.com/p/ai-news-nov-15-2026-ai-infrastructure"
-   ]
-  },
-  {
    "date": "2026-11-17",
    "titles": [
     "Anthropic, 18일 IPO 가격 확정·19일 나스닥 'ANT' 거래 개시 예정",
@@ -268,6 +255,25 @@
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
     "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/",
     "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "titles": [
+    "EU, OpenAI·Anthropic 상대 AI Act 공식 절차 준비",
+    "DeepSeek·Moonshot, 로봇 제어용 피지컬 AI 인력 채용",
+    "테슬라 주총: Optimus 프리몬트 라인 가동, 공개 시점은 여전히 미정",
+    "젠슨 황 비공개 증언 녹취록 공개, 모른다는 답변 반복",
+    "Meta, 카메라 달린 AI 에이전트 기기 'Muse Charm' 출시",
+    "Sierra, Codex로 사내 AI 플랫폼 Pinecone 구축"
+   ],
+   "urls": [
+    "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
+    "https://riorundown.substack.com/p/ai-news-dec-05-2026-open-models-and",
+    "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/",
+    "https://cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+    "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-5-2026",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
    ]
   }
  ],
