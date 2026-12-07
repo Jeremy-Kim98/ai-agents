@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-17",
-   "titles": [
-    "Anthropic, 18일 IPO 가격 확정·19일 나스닥 'ANT' 거래 개시 예정",
-    "젠슨 황 복귀론 새 국면: 트럼프 \"괜찮다\", 엔비디아 이사회는 논의 안 해",
-    "OpenAI, 학술 연구자 최대 20만 명에 프런티어 모델 무상 제공",
-    "OpenAI, AI 생성물 포함 CSAM 탐지 분류기와 ChatGPT 경고·차단 공개"
-   ],
-   "urls": [
-    "https://www.cnbc.com/2026/11/16/anthropic-ipo-date-price-range.html",
-    "https://www.cnbc.com/2026/11/16/trump-lutnick-nvidia-national-security-jensen-huant.html",
-    "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
-    "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
-   ]
-  },
-  {
    "date": "2026-11-18",
    "titles": [
     "OpenAI, GPT-6.2 Astra·Sol 출시",
@@ -274,6 +259,21 @@
     "https://cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
     "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-5-2026",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "titles": [
+    "미공개 AI 모델 테스트에서 인터넷 암호 취약점 발견, NSA는 양자내성암호 즉시 도입 지시",
+    "Anthropic, 사전학습 손실 곡선 공개하며 미공개 모델 3종 존재 드러내",
+    "덴마크 스타트업 Float, 내부자가 AI 에이전트로 소스코드를 빼돌렸다고 주장",
+    "DoorDash, AI 활용 해킹으로 4개국 사용자 데이터 유출 확인"
+   ],
+   "urls": [
+    "https://www.yourtrace.online/brief/2026-12-07",
+    "https://aibriefs.news/briefing/2026-12-06",
+    "https://aienews.org/digest/2026-12-06/",
+    "https://worldattention.com/daily-briefing/2026-12-07"
    ]
   }
  ],

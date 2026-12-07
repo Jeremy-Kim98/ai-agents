@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-07",
+ "headline": "AI 모델의 암호 취약점 발견이 NSA 경고로 이어졌고, AI 에이전트를 쓴 해킹·내부 유출 사례도 잇따랐다.",
+ "items": [
+  {
+   "title": "미공개 AI 모델 테스트에서 인터넷 암호 취약점 발견, NSA는 양자내성암호 즉시 도입 지시",
+   "summary": "미공개 모델을 테스트하다 인터넷 데이터를 보호하는 암호의 약점이 드러났다. OpenAI와 Anthropic은 당장 대중에 위협은 없다고 밝혔고, NSA는 12월 2일 국가안보시스템에 양자내성암호를 즉시 도입하라고 지시했다.",
+   "why": "AI 모델의 능력이 기존 암호 체계의 전환 일정을 앞당기는 요인으로 거론되기 시작했다.",
+   "apply": "",
+   "category": "보안",
+   "source": "yourtrace (CNBC Top News 등 2곳 종합)",
+   "date": "2026-12-07",
+   "url": "https://www.yourtrace.online/brief/2026-12-07",
+   "quote": "Testing unreleased models revealed weaknesses in cryptography that protects internet data",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, 사전학습 손실 곡선 공개하며 미공개 모델 3종 존재 드러내",
+   "summary": "Jared Kaplan의 글이 Claude 1부터 미공개 내부 모델 3종까지의 사전학습 손실을 보여준다. 최상위 내부 모델은 Anthropic 능력 지수 186.3으로, Fable 5.2의 179.4보다 높다.",
+   "why": "Anthropic은 2026년 Claude 대부분이 1e26 FLOPs 미만으로 학습됐고 SB 53 제안 기준선 아래라고 밝혔다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AIBriefs",
+   "date": "2026-12-06",
+   "url": "https://aibriefs.news/briefing/2026-12-06",
+   "quote": "Jared Kaplan's post plots pretraining loss from Claude 1 through three unreleased internal models",
+   "importance": 3,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "덴마크 스타트업 Float, 내부자가 AI 에이전트로 소스코드를 빼돌렸다고 주장",
+   "summary": "코펜하겐의 4인 에너지 스타트업 Float는 내부자가 AI 에이전트를 써서 소스코드를 가져가고 그 흔적을 숨겼다고 밝혔다. 이 내용은 Bloomberg 보도를 TNW가 전한 것이다.",
+   "why": "",
+   "apply": "",
+   "category": "보안",
+   "source": "AI News (aienews.org, TNW 인용)",
+   "date": "2026-12-06",
+   "url": "https://aienews.org/digest/2026-12-06/",
+   "quote": "an insider used an AI agent to take its source code",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "DoorDash, AI 활용 해킹으로 4개국 사용자 데이터 유출 확인",
+   "summary": "DoorDash가 AI를 활용한 해킹으로 4개국 사용자 데이터가 유출됐다고 확인했다. 세부 수법과 피해 규모는 확인한 페이지에 나와 있지 않다.",
+   "why": "",
+   "apply": "",
+   "category": "보안",
+   "source": "WorldAttention",
+   "date": "2026-12-07",
+   "url": "https://worldattention.com/daily-briefing/2026-12-07",
+   "quote": "DoorDash Confirms AI-Powered Hack Leaks User Data in Four Countries",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
