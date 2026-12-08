@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-08",
+ "headline": "OpenAI의 4차원 푸앵카레 반증 주장이 소프트웨어 검증을 통과했고, Apple·Meta·DeepMind는 에이전트와 형식수학 쪽 움직임을 보였다.",
+ "items": [
+  {
+   "title": "OpenAI '이국적 4차원 구' 증명, 독립 소프트웨어 검증 통과",
+   "summary": "OpenAI는 내부 AI 모델이 일반 구와 위상은 같지만 매끄러운 구조가 다른 4차원 구를 찾았다고 밝혔다. 소프트웨어 검증기 3종이 그중 하나의 증명을 받아들였고, 프리프린트는 서로 다른 이국적 4차원 구가 무한히 많다고도 주장한다.",
+   "why": "예시가 하나만 확정돼도 매끄러운 4차원 푸앵카레 추측이 반증되지만, 이 주장은 아직 OpenAI 쪽 발표다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Winbuzzer",
+   "date": "2026-12-07",
+   "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/",
+   "quote": "Three software checkers accepted OpenAI’s proof of one such sphere",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Apple, AI 에이전트 전용 App Store 내부 논의",
+   "summary": "Bloomberg의 Mark Gurman은 Apple이 AI 에이전트만 다루는 App Store를 내부에서 논의했다고 전했다. 한 시나리오에서는 iPhone 앱을 내려받으면 그 앱의 AI 에이전트도 함께 자동 설치된다.",
+   "why": "내부 논의 단계라 공식 발표도 출시일도 없고, Apple 자체 에이전트는 빨라야 2027년 말로 전해진다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "PhoneArena",
+   "date": "2026-12-07",
+   "url": "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388",
+   "quote": "Apple has discussed building an App Store for AI agents",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "Meta FAIR, AI 연구실 업무를 에이전트에 맡기는 벤치마크 공개",
+   "summary": "Meta FAIR와 대학 4곳은 프런티어 에이전트 8종에게 사전학습, 튜닝, 에이전트 구축, 서빙 등 연구실 실무 29개 과제를 두 번씩 맡겼다. 가장 좋은 에이전트도 전문가 기준을 넘긴 비율이 3.4%였고, 벤치마크는 MIT 라이선스로 공개됐다.",
+   "why": "명세가 분명한 엔지니어링에는 강하지만 목표가 모호한 개방형 구축 작업에는 약하다는 결과다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "DEV Community",
+   "date": "2026-12-07",
+   "url": "https://dev.to/shakeelahmed/meta-let-ai-agents-run-an-ai-lab-the-best-one-passed-just-34-of-the-work-4h2c",
+   "quote": "cleared the expert bar in just 3.4% of its attempts",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "DeepMind, AI가 Lean 4로 옮긴 논문 2만 건 이상 조용히 공개",
+   "summary": "Google DeepMind가 논문을 Lean 4 증명 언어로 옮긴 'Formal Papers' 저장소를 GitHub에 올렸다. 12월 2~4일 사이 블로그나 논문 없이 올라왔고, 메타데이터에는 Gemini 4가 대부분의 형식화를 맡은 모델로 적혀 있다. 12월 5일 집계는 27,939편이었다가 이후 25,051편으로 줄었다.",
+   "why": "Lean 커널 검증은 코드의 내적 일관성만 확인할 뿐 원 논문을 충실히 옮겼는지까지 보증하지는 않는다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Dealroom",
+   "date": "2026-12-06",
+   "url": "https://app.dealroom.co/news/note/deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4",
+   "quote": "Google DeepMind has published Formal Papers, an open GitHub collection",
+   "importance": 2,
+   "quote_status": "unknown"
+  }
+ ]
+}
