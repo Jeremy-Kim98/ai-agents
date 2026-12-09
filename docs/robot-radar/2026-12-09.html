@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>로봇+AI 레이더 2026-12-09</title>
+<meta property="og:title" content="로봇+AI 레이더 2026-12-09">
+<meta property="og:description" content="이번 기간에는 새 학습 기법보다 시뮬레이션 스택 인수합병, 휴머노이드 상용화·수출 규제, 오픈 로봇 모델 비교 같은 생태계 소식이 중심이었다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:#F8FAFB; --ink:#1D2B3A; --pencil:#2F5D8C; --graphite:#5E6873;
+  --rule:#DCE3E9; --marker:#FFE36E; --ok:#2E7D4F; --grid:rgba(47,93,140,.07); color-scheme:light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#121A22; --ink:#E4EAF0; --pencil:#8DB6E2; --graphite:#9AA6B2;
+          --rule:#2A3644; --marker:#6B5A12; --ok:#7CC79A; --grid:rgba(141,182,226,.06); color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+html {
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; min-height:100%;
+}
+body {
+  margin:0; color:var(--ink); background:transparent;
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px; line-height:1.7; word-break:keep-all; overflow-wrap:anywhere;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+main { max-width:42rem; margin:0 auto; padding:2.75rem 1.25rem 4rem; }
+.kind { color:var(--pencil); font-weight:600; margin:0; }
+h1 { font-family:"Gowun Batang",serif; font-size:2.4rem; line-height:1.2; margin:.15rem 0 0; }
+.verdict { border-left:3px solid var(--pencil); padding:.1rem 0 .1rem 1rem; margin:1.6rem 0 2.4rem; font-size:1.05rem; }
+h3.group { font-size:.95rem; color:var(--graphite); font-weight:600; margin:2.2rem 0 .2rem; }
+article { padding:1.3rem 0; border-top:1px solid var(--rule); }
+article h2 { font-size:1.12rem; line-height:1.5; margin:0 0 .35rem; }
+article h2 a { color:inherit; text-decoration-color:var(--pencil); text-underline-offset:4px; }
+article.hot h2 a { background:linear-gradient(transparent 58%,var(--marker) 58%); }
+.src { font-size:.85rem; color:var(--graphite); margin:0 0 .5rem; }
+p { margin:.35rem 0; }
+.why { color:var(--graphite); }
+.apply { margin-top:.75rem; padding:.6rem .85rem; border:1px dashed var(--pencil); border-radius:4px; }
+.apply strong { color:var(--pencil); }
+blockquote { margin:.7rem 0 0; padding:0 0 0 .9rem; border-left:2px solid var(--rule); font-size:.92rem; }
+blockquote small { display:block; color:var(--graphite); font-size:.8rem; }
+blockquote small.ok { color:var(--ok); }
+.empty { color:var(--graphite); }
+footer { margin-top:2.75rem; font-size:.85rem; color:var(--graphite); }
+footer p { margin:.15rem 0; }
+a { color:var(--pencil); }
+a:focus-visible { outline:2px solid var(--pencil); outline-offset:2px; }
+h2.series { font-family:"Gowun Batang",serif; font-size:1.5rem; margin:2.6rem 0 0; }
+h3.month { font-size:.9rem; color:var(--graphite); font-weight:600; margin:1.2rem 0 .2rem; }
+ul.archive { list-style:none; padding:0; margin:0; }
+ul.archive li { padding:.5rem 0; border-top:1px solid var(--rule); }
+</style>
+</head>
+<body><main>
+<p class="kind">로봇+AI 레이더</p><h1>12월 9일 수요일</h1><p class="verdict">이번 기간에는 새 학습 기법보다 시뮬레이션 스택 인수합병, 휴머노이드 상용화·수출 규제, 오픈 로봇 모델 비교 같은 생태계 소식이 중심이었다.</p><article>
+<h2><a href="https://gregreport.substack.com/p/morning-tap-2027-december-8-2026" target="_blank" rel="noopener">AMD, 폴란드 로보틱스 시뮬레이션 기업 Robotec.ai 인수</a></h2>
+<p class="src">시뮬레이션 / greg report (Morning Tap, 2차 출처) / 2026-12-08</p>
+<p>AMD가 바르샤바 기반 Robotec.ai를 인수했다고 보도되었다. 임원은 개발자가 설계를 확정하기 전에 여러 AMD 하드웨어에서 소프트웨어를 평가할 수 있다고 설명했다.</p>
+<p class="why">GPU 벤더가 로봇 시뮬레이션 소프트웨어를 직접 확보하면서 NVIDIA 중심이던 시뮬레이션·물리 AI 스택에 대안이 생길 수 있다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>가상환경 구축 단계에서 Isaac Sim/Lab 외 대안 백엔드를 검토할 근거가 된다. 다만 지원 시뮬레이터 범위와 공개 일정은 확인하지 못했으므로, 후속 발표에서 조작(manipulation) 과제 지원 여부를 확인해야 한다.</div>
+<blockquote>“AMD has acquired Warsaw-based Robotec.ai”<small class="">사이트 접근 제한으로 자동 확인을 못 했습니다. 링크에서 직접 확인하세요</small></blockquote>
+</article>
+<article>
+<h2><a href="https://iotdigitaltwinplm.com/robot-foundation-model-leaderboard-december-2026-spirit-v1-8-pi0-5-gr00t-xiaomi-robotics-benchmarks-compared/" target="_blank" rel="noopener">Spirit AI, Spirit v1.8 공개: Moz1 로봇 제로샷 성공률 40.4% 주장</a></h2>
+<p class="src">로봇모델 / iotdigitaltwinplm.com (2차 출처) / 2026-12-02</p>
+<p>Spirit AI가 12월 2일 Spirit v1.8을 발표했다. 970회 시행 기준 Moz1 로봇에서 제로샷 성공률 40.4%를 내세웠고, Xiaomi-Robotics-1은 16.0%, pi0.5는 12.0%로 비교했다.</p>
+<p class="why">오픈 웨이트 로봇 파운데이션 모델을 같은 실로봇 조건에서 비교한 수치라 현재 VLA 수준을 가늠할 지표가 된다. 다만 자체 발표 수치이고, 이 글만으로는 평가 조건을 검증하지 못했다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>사람/로봇 역할 분담에서 제로샷으로 풀리는 과제와 시연이 필요한 과제를 가르는 기준선 후보로 쓸 수 있다. 우리 과제에서 재현했을 때 성공률이 낮게 나오는 과제를 시연 수집 우선순위로 삼는 방식이다. 1차 출처(논문·모델 카드)는 아직 확인하지 못했다.</div>
+<blockquote>“On December 2, 2026, Spirit AI published Spirit v1.8”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/" target="_blank" rel="noopener">NVIDIA, 20억 파라미터 VLA와 월드 액션 모델 등 로봇 모델 오픈 (12/8경)</a></h2>
+<p class="src">로봇모델 / QUE.COM (2차 출처) / 2026-12-08</p>
+<p>NVIDIA가 12월 8일 무렵 20억 파라미터 VLA 모델과 월드 액션 모델을 Nemotron·Cosmos 모델과 함께 개발자에게 공개했다고 보도되었다. 모델명과 라이선스 등 세부 내용은 확인하지 못했다.</p>
+<p class="why">작은 규모의 오픈 VLA와 월드 모델이 함께 나오면 실로봇 파인튜닝과 시뮬레이션 기반 평가·데이터 증강을 한 생태계에서 묶을 수 있다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시연 데이터로 파인튜닝할 베이스라인 VLA 후보이고, 월드 액션 모델은 시뮬레이션 과제 평가나 합성 데이터에 쓸 후보다. 이전 리포트의 GR00T 2 항목과 같은 발표일 수 있으므로 모델명과 공식 문서로 먼저 확인해야 한다.</div>
+<blockquote>“NVIDIA opened several robotics models for developers around December 8”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://dailybeirut.com/en/technology-and-science/samsung-to-unveil-first-humanoid-robot-at-ces-2027/" target="_blank" rel="noopener">삼성전자, CES 2027에서 첫 휴머노이드 시제품 공개 예정 — 손 조작 중심</a></h2>
+<p class="src">로봇모델 / Daily Beirut (Reuters·Yonhap 보도 인용, 2차 출처) / 2026-12-06</p>
+<p>삼성전자가 2027년 1월 CES에서 첫 휴머노이드 시제품을 공개할 예정이라고 보도되었다. 공장 자동화용이며 정밀한 손 조작에 초점을 둔 것으로 알려졌다. 삼성이 공식 확인한 내용은 아니다.</p>
+<p class="why">휴머노이드 경쟁의 초점이 보행에서 손 조작 신뢰성으로 옮겨가고 있음을 보여주는 사례다. 다만 공개된 사양은 없다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 다만 손 조작 중심 하드웨어가 늘면 다지(dexterous) 조작용 시연 수집 인터페이스(VR 핸드 트래킹 등)의 수요가 커질 수 있어 CES 공개 후 사양을 확인할 만하다.</div>
+<blockquote>“Samsung plans to debut its first humanoid robot prototype at CES 2027”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid" target="_blank" rel="noopener">중국, 첨단 휴머노이드 기술의 해외 유출 제한 추진</a></h2>
+<p class="src">로봇모델 / Superhuman AI (뉴스레터, 2차 출처) / 2026-12-05</p>
+<p>중국이 가장 앞선 휴머노이드 기술 일부의 해외 반출을 제한하려는 움직임을 보여 업계가 긴장하고 있다고 12월 5일 뉴스레터가 전했다. 구체적인 대상과 시행 시점은 이 글에서 확인하지 못했다.</p>
+<p class="why">중국산 휴머노이드와 핵심 부품의 수급·가격에 영향을 줄 수 있는 공급망 변수다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 중국산 휴머노이드나 매니퓰레이터를 실험 플랫폼으로 구매할 계획이 있다면 수출 규제 세부 내용을 확인해야 한다.</div>
+<blockquote>“China has the industry on alert after moving to restrict some of its”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article><footer><p>이번 실행 비용 약 $0.87, 이번 달 누적 약 $6.52</p><p><a href="../index.html">지난 리포트 모아보기</a></p></footer>
+</main></body></html>

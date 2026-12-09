@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-09",
+ "headline": "이번 기간에는 새 학습 기법보다 시뮬레이션 스택 인수합병, 휴머노이드 상용화·수출 규제, 오픈 로봇 모델 비교 같은 생태계 소식이 중심이었다.",
+ "items": [
+  {
+   "title": "AMD, 폴란드 로보틱스 시뮬레이션 기업 Robotec.ai 인수",
+   "summary": "AMD가 바르샤바 기반 Robotec.ai를 인수했다고 보도되었다. 임원은 개발자가 설계를 확정하기 전에 여러 AMD 하드웨어에서 소프트웨어를 평가할 수 있다고 설명했다.",
+   "why": "GPU 벤더가 로봇 시뮬레이션 소프트웨어를 직접 확보하면서 NVIDIA 중심이던 시뮬레이션·물리 AI 스택에 대안이 생길 수 있다.",
+   "apply": "가상환경 구축 단계에서 Isaac Sim/Lab 외 대안 백엔드를 검토할 근거가 된다. 다만 지원 시뮬레이터 범위와 공개 일정은 확인하지 못했으므로, 후속 발표에서 조작(manipulation) 과제 지원 여부를 확인해야 한다.",
+   "category": "시뮬레이션",
+   "source": "greg report (Morning Tap, 2차 출처)",
+   "date": "2026-12-08",
+   "url": "https://gregreport.substack.com/p/morning-tap-2027-december-8-2026",
+   "quote": "AMD has acquired Warsaw-based Robotec.ai",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "Spirit AI, Spirit v1.8 공개: Moz1 로봇 제로샷 성공률 40.4% 주장",
+   "summary": "Spirit AI가 12월 2일 Spirit v1.8을 발표했다. 970회 시행 기준 Moz1 로봇에서 제로샷 성공률 40.4%를 내세웠고, Xiaomi-Robotics-1은 16.0%, pi0.5는 12.0%로 비교했다.",
+   "why": "오픈 웨이트 로봇 파운데이션 모델을 같은 실로봇 조건에서 비교한 수치라 현재 VLA 수준을 가늠할 지표가 된다. 다만 자체 발표 수치이고, 이 글만으로는 평가 조건을 검증하지 못했다.",
+   "apply": "사람/로봇 역할 분담에서 제로샷으로 풀리는 과제와 시연이 필요한 과제를 가르는 기준선 후보로 쓸 수 있다. 우리 과제에서 재현했을 때 성공률이 낮게 나오는 과제를 시연 수집 우선순위로 삼는 방식이다. 1차 출처(논문·모델 카드)는 아직 확인하지 못했다.",
+   "category": "로봇모델",
+   "source": "iotdigitaltwinplm.com (2차 출처)",
+   "date": "2026-12-02",
+   "url": "https://iotdigitaltwinplm.com/robot-foundation-model-leaderboard-december-2026-spirit-v1-8-pi0-5-gr00t-xiaomi-robotics-benchmarks-compared/",
+   "quote": "On December 2, 2026, Spirit AI published Spirit v1.8",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "NVIDIA, 20억 파라미터 VLA와 월드 액션 모델 등 로봇 모델 오픈 (12/8경)",
+   "summary": "NVIDIA가 12월 8일 무렵 20억 파라미터 VLA 모델과 월드 액션 모델을 Nemotron·Cosmos 모델과 함께 개발자에게 공개했다고 보도되었다. 모델명과 라이선스 등 세부 내용은 확인하지 못했다.",
+   "why": "작은 규모의 오픈 VLA와 월드 모델이 함께 나오면 실로봇 파인튜닝과 시뮬레이션 기반 평가·데이터 증강을 한 생태계에서 묶을 수 있다.",
+   "apply": "시연 데이터로 파인튜닝할 베이스라인 VLA 후보이고, 월드 액션 모델은 시뮬레이션 과제 평가나 합성 데이터에 쓸 후보다. 이전 리포트의 GR00T 2 항목과 같은 발표일 수 있으므로 모델명과 공식 문서로 먼저 확인해야 한다.",
+   "category": "로봇모델",
+   "source": "QUE.COM (2차 출처)",
+   "date": "2026-12-08",
+   "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
+   "quote": "NVIDIA opened several robotics models for developers around December 8",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "삼성전자, CES 2027에서 첫 휴머노이드 시제품 공개 예정 — 손 조작 중심",
+   "summary": "삼성전자가 2027년 1월 CES에서 첫 휴머노이드 시제품을 공개할 예정이라고 보도되었다. 공장 자동화용이며 정밀한 손 조작에 초점을 둔 것으로 알려졌다. 삼성이 공식 확인한 내용은 아니다.",
+   "why": "휴머노이드 경쟁의 초점이 보행에서 손 조작 신뢰성으로 옮겨가고 있음을 보여주는 사례다. 다만 공개된 사양은 없다.",
+   "apply": "직접 연관 낮음. 다만 손 조작 중심 하드웨어가 늘면 다지(dexterous) 조작용 시연 수집 인터페이스(VR 핸드 트래킹 등)의 수요가 커질 수 있어 CES 공개 후 사양을 확인할 만하다.",
+   "category": "로봇모델",
+   "source": "Daily Beirut (Reuters·Yonhap 보도 인용, 2차 출처)",
+   "date": "2026-12-06",
+   "url": "https://dailybeirut.com/en/technology-and-science/samsung-to-unveil-first-humanoid-robot-at-ces-2027/",
+   "quote": "Samsung plans to debut its first humanoid robot prototype at CES 2027",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "중국, 첨단 휴머노이드 기술의 해외 유출 제한 추진",
+   "summary": "중국이 가장 앞선 휴머노이드 기술 일부의 해외 반출을 제한하려는 움직임을 보여 업계가 긴장하고 있다고 12월 5일 뉴스레터가 전했다. 구체적인 대상과 시행 시점은 이 글에서 확인하지 못했다.",
+   "why": "중국산 휴머노이드와 핵심 부품의 수급·가격에 영향을 줄 수 있는 공급망 변수다.",
+   "apply": "직접 연관 낮음. 중국산 휴머노이드나 매니퓰레이터를 실험 플랫폼으로 구매할 계획이 있다면 수출 규제 세부 내용을 확인해야 한다.",
+   "category": "로봇모델",
+   "source": "Superhuman AI (뉴스레터, 2차 출처)",
+   "date": "2026-12-05",
+   "url": "https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid",
+   "quote": "China has the industry on alert after moving to restrict some of its",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

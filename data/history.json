@@ -463,6 +463,23 @@
     "https://www.automationmagazine.co.uk/aetina-aie-kt78-68-brings-jetson-thor-to-edge-ai/",
     "https://www.usnews.com/news/world/articles/2026-12-03/china-unveils-humanoid-military-robot-ahead-of-zhuhai-air-show"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "titles": [
+    "AMD, 폴란드 로보틱스 시뮬레이션 기업 Robotec.ai 인수",
+    "Spirit AI, Spirit v1.8 공개: Moz1 로봇 제로샷 성공률 40.4% 주장",
+    "NVIDIA, 20억 파라미터 VLA와 월드 액션 모델 등 로봇 모델 오픈 (12/8경)",
+    "삼성전자, CES 2027에서 첫 휴머노이드 시제품 공개 예정 — 손 조작 중심",
+    "중국, 첨단 휴머노이드 기술의 해외 유출 제한 추진"
+   ],
+   "urls": [
+    "https://gregreport.substack.com/p/morning-tap-2027-december-8-2026",
+    "https://iotdigitaltwinplm.com/robot-foundation-model-leaderboard-december-2026-spirit-v1-8-pi0-5-gr00t-xiaomi-robotics-benchmarks-compared/",
+    "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
+    "https://dailybeirut.com/en/technology-and-science/samsung-to-unveil-first-humanoid-robot-at-ces-2027/",
+    "https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid"
+   ]
   }
  ]
 }
