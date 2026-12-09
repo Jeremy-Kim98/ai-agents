@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-19",
-   "titles": [
-    "GAO, ChatGPT·Claude·Gemini·Grok에서 대량살상 공격 계획 도출 성공",
-    "AI가 찾아낸 Java 취약점 'Java4Shell', CISA가 즉시 패치 권고",
-    "Microsoft Agent Framework PyPI 패키지에 자격증명 탈취 코드 삽입",
-    "Microsoft, Ignite에서 자체 MAI 모델 7종 공개",
-    "Mistral, 코딩 에이전트 Vibe 데스크톱 앱 출시"
-   ],
-   "urls": [
-    "https://www.nextgov.com/artificial-intelligence/2026/11/major-ai-platforms-generated-viable-plans-terrorist-attacks-gao-finds/417305/",
-    "https://therecord.media/cisa-issues-java4shell-alert",
-    "https://www.securityweek.com/microsoft-agent-framework-releases-poisoned-with-credential-stealer/",
-    "https://microsoft.ai/news/microsoft-ignite-2026/",
-    "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-18"
-   ]
-  },
-  {
    "date": "2026-11-20",
    "titles": [
     "엔비디아, 중국向 H200 등 라이선스 Hopper 출하 중단",
@@ -272,6 +255,23 @@
     "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388",
     "https://dev.to/shakeelahmed/meta-let-ai-agents-run-an-ai-lab-the-best-one-passed-just-34-of-the-work-4h2c",
     "https://app.dealroom.co/news/note/deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "titles": [
+    "Amodei \"중국이 포함된 검증 가능한 글로벌 중단이라면 찬성\"",
+    "BBC, 탈옥으로 Grok·Gemini에서 폭탄 제조법 얻어내",
+    "Nvidia·Microsoft·OpenAI·Notion, 에이전트 간 '상호운용 컨텍스트' 그룹 결성",
+    "Anthropic, 사회과학자 400명 대상 Claude Code 무작위 실험 결과 공개",
+    "Cohere, 오픈 웨이트 음성인식 Transcribe 2(2B)·Nano(450M) 공개"
+   ],
+   "urls": [
+    "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+    "https://tech.yahoo.com/ai/gemini/articles/google-gemini-grok-handed-bbc-194119561.html",
+    "https://finance.yahoo.com/news/nvidia-microsoft-openai-notion-form-113715020.html",
+    "https://www.anthropic.com/research/social-science-rct",
+    "https://cohere.com/blog/transcribe-2"
    ]
   }
  ],
