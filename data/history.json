@@ -1,17 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-20",
-   "titles": [
-    "엔비디아, 중국向 H200 등 라이선스 Hopper 출하 중단",
-    "Google, Gemini 4 Neon 출시… Carbon급 성능을 더 빠르고 싸게"
-   ],
-   "urls": [
-    "https://www.businessday.co.za/companies/2026-11-18-nvidia-stops-shipping-us-approved-ai-chips-to-china/",
-    "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
-   ]
-  },
-  {
    "date": "2026-11-21",
    "titles": [
     "Anthropic, 나스닥 상장… 공모가 $83, 시초가 $111.50",
@@ -272,6 +261,19 @@
     "https://finance.yahoo.com/news/nvidia-microsoft-openai-notion-form-113715020.html",
     "https://www.anthropic.com/research/social-science-rct",
     "https://cohere.com/blog/transcribe-2"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "titles": [
+    "Claude, 공개 망원경 자료에서 왜소행성 후보 발견",
+    "Meta, 가장 작고 저렴한 멀티모달 모델 Muse Ember 1.1 공개",
+    "Microsoft 브래드 스미스 \"인류가 AI 통제권을 잃었다\""
+   ],
+   "urls": [
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+    "https://killtheai.com/news/top-10-ai-news-today-december-9-2026/"
    ]
   }
  ],

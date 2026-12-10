@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-10",
+ "headline": "Claude가 공개 망원경 자료에서 왜소행성 후보를 찾았고, Meta는 더 싼 소형 에이전트 모델을 내놨으며, Microsoft는 AI 안전 법제화를 촉구했다.",
+ "items": [
+  {
+   "title": "Claude, 공개 망원경 자료에서 왜소행성 후보 발견",
+   "summary": "토론토대 박사과정생 Nolan Koblischke가 Claude로 공개 망원경 아카이브를 탐색해 5시간이 채 안 되어 밝은 왜소행성 후보를 찾았다. 이 후보는 MIT 연구팀도 따로 찾았고, 추정 크기로는 알려진 왜소행성과 후보 중 20위 안팎이다.",
+   "why": "AI 에이전트가 이미 공개된 과학 데이터에서 새 발견을 하는 사례다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Anthropic",
+   "date": "2026-12-09",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "quote": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate.",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Meta, 가장 작고 저렴한 멀티모달 모델 Muse Ember 1.1 공개",
+   "summary": "Muse Ember 1.1은 Muse Code와 Meta Model API에 들어갔다. 100만 토큰당 가격은 입력 $0.07, 출력 $0.35이고, 12월 15일(PST)까지 무료로 써볼 수 있다.",
+   "why": "큰 모델이 계획을 맡고 작은 모델이 하위 작업을 병렬 실행하는 에이전트 구성을 겨냥했고, 가격이 이전 버전보다 낮아졌다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Meta for Developers",
+   "date": "2026-12-08",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "quote": "a 30% decrease in costs over Muse Ember 1.0",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Microsoft 브래드 스미스 \"인류가 AI 통제권을 잃었다\"",
+   "summary": "Microsoft 사장 Brad Smith가 인류가 AI에 대한 통제를 잃었다고 말하며, 2027년 중반까지 구속력 있는 미국 AI 안전법을 요구했다.",
+   "why": "주요 빅테크 경영진이 구체적인 시한을 두고 법제화를 요구했다는 점이 눈에 띈다.",
+   "apply": "",
+   "category": "인물",
+   "source": "Kill The AI",
+   "date": "2026-12-09",
+   "url": "https://killtheai.com/news/top-10-ai-news-today-december-9-2026/",
+   "quote": "called for binding US safety laws by mid-2027.",
+   "importance": 2,
+   "quote_status": "ok"
+  }
+ ]
+}
