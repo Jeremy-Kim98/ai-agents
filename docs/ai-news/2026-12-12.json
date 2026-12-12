@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-12",
+ "headline": "OpenAI가 GPT-6.3 Astra로 반등을 노리는 한편, Anthropic은 내부 Model 7이 AI R&D 자동화 경고선을 넘었다며 위험 등급을 올렸다.",
+ "items": [
+  {
+   "title": "OpenAI, 플래그십 GPT-6.3 Astra 공개",
+   "summary": "OpenAI가 GPT-6.3 Astra를 '가장 어려운 작업을 위한 새 플래그십'으로 소개했고, 오늘부터 ChatGPT와 Codex의 유료 플랜 사용자에게 순차 제공한다. 프로젝트의 기존 코드·테스트 관행을 더 잘 따르며, API 서빙 속도는 표준·fast 모드 모두 25% 올렸다.",
+   "why": "11월 GPT-6.2 Astra 이후 약 한 달 만에 나온 후속 모델이라 코딩 에이전트 품질이 어떻게 달라졌는지 바로 확인해볼 만하다.",
+   "apply": "",
+   "category": "모델",
+   "source": "9to5Mac",
+   "date": "2026-12-11",
+   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+   "quote": "rolling out starting today in ChatGPT and Codex for Plus, Pro, Business",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, 내부 Model 7 근거로 'AI 연구 자동화' 위험 등급을 '불확실'로 상향",
+   "summary": "Anthropic은 내부 Model 7이 관측된 진전만으로 자동화 AI 연구 경고선을 넘었다고 밝혔다. 이에 해당 위험 등급을 '낮음'에서 '불확실'로 올렸고, 정렬 위험은 공식 등급을 '낮음'으로 유지하되 8월보다 높아졌다고 했다. 다음 플래그십 사전학습은 1월까지 미루지만 연구 자체를 멈추지는 않는다.",
+   "why": "프런티어 연구소가 '예측이 아니라 관측'을 근거로 AI R&D 자동화 임계선을 넘었다고 공개 인정한 사례다.",
+   "apply": "",
+   "category": "모델",
+   "source": "The Decoder",
+   "date": "2026-12-10",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "quote": "Anthropic is delaying pretraining for its next flagship model until January",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic 경제팀, 'AI 역량 가속' 모델링 논문 공개",
+   "summary": "Anthropic이 Epoch Capabilities Index의 자체 버전(AECI)으로 AI 역량 진전의 가속을 모델링한 글을 냈다. 최신 추정으로는 AI가 Anthropic의 전체 역량 진전 속도를 두 배로 높이고 있을 수 있고, 시나리오 219개에서 향후 2년간 2026년보다 빠르게 개선된다. 글쓴이들의 견해이며 Anthropic의 공식 입장은 아니라고 밝혔다.",
+   "why": "같은 날 나온 위험 등급 상향 소식의 배경이 되는 정량 분석이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Anthropic",
+   "date": "2026-12-10",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "quote": "The latest estimates suggest that AI may now be doubling",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "젠슨 황 \"지역 클라우드에 공급한 시스템 소유권 유지\"",
+   "summary": "황은 미 하원 정보위 비공개 청문회용 발언문에서, 지역 클라우드 업체에 공급하는 컴퓨터 시스템의 소유권을 엔비디아가 유지하겠다고 밝혔다. 이 틀로 모든 시스템의 위치와 사용자를 파악할 수 있게 된다고 한다. 황은 칩 밀반출 우려를 확인해주는 보도가 있는 것으로 보인다고 인정했다.",
+   "why": "칩을 파는 방식에서 소유·임대 방식으로 바꾸는 것이어서, 수출 통제와 밀반출 대응의 사업 모델이 달라질 수 있다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The Verge",
+   "date": "2026-12-10",
+   "url": "https://alto.gab.com/feed/the-verge/item/509655",
+   "quote": "Nvidia will \"retain ownership\" of the computer systems it supplies",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "영국 항소법원, Getty 패소… Stable Diffusion 가중치는 '침해 복제물' 아니다",
+   "summary": "영국 항소법원은 Getty Images가 Stability AI를 상대로 낸 저작권 항소를 만장일치로 기각했다. 가중치에 학습 자료의 사본이 들어 있지 않으므로 침해 복제물이 될 수 없다는 판단이다.",
+   "why": "오픈 웨이트 배포가 영국에서 저작권 침해 복제물 유통으로 취급되지 않는다는 판례가 하나 더해졌다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "The Decoder",
+   "date": "2026-12-10",
+   "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "엔비디아 연구진, AI가 쓴 CUDA 커널 약 17개 중 1개에 메모리 안전 결함",
+   "summary": "엔비디아 연구진이 AI 모델 8종을 CUDA 커널 벤치마크로 시험했다. 테스트를 통과한 커널 2,876개 중 5.9%에서 버퍼 오버런, 스레드 레이스 같은 메모리 안전 위반이 확인됐다.",
+   "why": "출력 테스트만 통과했다고 AI가 생성한 저수준 코드를 믿으면 안 된다는 실증이다.",
+   "apply": "",
+   "category": "보안",
+   "source": "AI Weekly",
+   "date": "2026-12-11",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+   "quote": "carried confirmed memory-safety violations such as buffer overruns and thread races",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "애리조나 코치스 카운티, SpaceX 500억 달러·6GW AI 캠퍼스 승인",
+   "summary": "코치스 카운티가 SpaceX의 500억 달러, 6GW 규모 애리조나 AI 캠퍼스를 승인했다.",
+   "why": "",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Slicast",
+   "date": "2026-12-11",
+   "url": "https://slicast.com/brief/2026-12-11",
+   "quote": "Cochise County approved SpaceX's $50 billion, 6 GW AI campus in Arizona",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

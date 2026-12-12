@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-22",
-   "titles": [
-    "Claude가 리만 증명을 했다는 주장, 몇 시간 뒤 인간 증명 제안 등장",
-    "Tesla, FSD v15 첫 고객 배포 시작… 비전 인코더를 Optimus와 공유",
-    "Dragos의 HD Moore, 카나리 프롬프트 200만 개로 AI 제공사 3곳 침해 확인",
-    "Google, AI 구독자에게 Mac용 Gemini 컴퓨터 사용 기능 배포",
-    "Apple, 단안 메트릭 깊이 모델 Depth Pro 2 오픈웨이트 공개"
-   ],
-   "urls": [
-    "https://artificiallyintimidating.com/p/ai-brief-november-21-2026",
-    "https://fourweekmba.com/ai-tesla-starts-fsd-v15-rollout-claims-25x-safety-gain/",
-    "https://aiweekly.co/ai-news-today",
-    "https://ai.info/daily/2026-11-21",
-    "https://github.com/diclogic/ai-daily-digest/issues/220"
-   ]
-  },
-  {
    "date": "2026-11-23",
    "titles": [
     "아마존, AI 스타트업 Decart를 75억 달러에 인수 임박"
@@ -278,6 +261,27 @@
     "https://daily.rclabs.in/day/2026-12-10",
     "https://dailyai.report/archive/2026-12-10",
     "https://dev.to/autonomous/ai-news-2026-12-10-4ecm"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "titles": [
+    "OpenAI, 플래그십 GPT-6.3 Astra 공개",
+    "Anthropic, 내부 Model 7 근거로 'AI 연구 자동화' 위험 등급을 '불확실'로 상향",
+    "Anthropic 경제팀, 'AI 역량 가속' 모델링 논문 공개",
+    "젠슨 황 \"지역 클라우드에 공급한 시스템 소유권 유지\"",
+    "영국 항소법원, Getty 패소… Stable Diffusion 가중치는 '침해 복제물' 아니다",
+    "엔비디아 연구진, AI가 쓴 CUDA 커널 약 17개 중 1개에 메모리 안전 결함",
+    "애리조나 코치스 카운티, SpaceX 500억 달러·6GW AI 캠퍼스 승인"
+   ],
+   "urls": [
+    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+    "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "https://alto.gab.com/feed/the-verge/item/509655",
+    "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+    "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+    "https://slicast.com/brief/2026-12-11"
    ]
   }
  ],
