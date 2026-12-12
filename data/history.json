@@ -490,6 +490,25 @@
     "https://dailybeirut.com/en/technology-and-science/samsung-to-unveil-first-humanoid-robot-at-ces-2027/",
     "https://www.superhuman.ai/p/robotics-special-openmind-puts-the-human-in-humanoid"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "titles": [
+    "AWS: VR 원격조작 디지털 트윈 시연을 다양한 외형으로 렌더링하는 2단계 데이터 생성 파이프라인",
+    "NVIDIA SRL: ICLR 2027 로봇 VLA/WAM 연구 현황 정리 (오픈 데이터·오픈 모델 연산량 비교 포함)",
+    "GemNav: Jetson Thor/Orin에서 VLA 내비게이션을 온보드 실시간 구동, 양자화는 지연 개선이 아니라고 실측",
+    "청두 휴머노이드 로봇 혁신센터, 2m·페이로드 50kg급 Honghu II 공개",
+    "Matic, 가정 정리용 소형 휴머노이드 'Droid' 티저",
+    "Apple Silicon용 ROS 2 Humble/Jazzy/Kilted Homebrew 사전 빌드 갱신 (커뮤니티)"
+   ],
+   "urls": [
+    "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
+    "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/",
+    "https://arxiv.org/pdf/2612.12066",
+    "https://tech.news.am/en/news/8300",
+    "https://technewsreel.com/semiconductors-and-chips/matic-teases-droid-humanoid-robot-to-tackle-home-clutter",
+    "https://discourse.openrobotics.org/t/prebuilt-ros-2-humble-jazzy-and-kilted-for-macos-apple-silicon-via-homebrew-new-release/60803"
+   ]
   }
  ]
 }

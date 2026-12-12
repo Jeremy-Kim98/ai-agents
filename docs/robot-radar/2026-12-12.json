@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-12",
+ "headline": "이번 4일은 VR 시연 데이터를 시각 증강으로 확장하는 파이프라인과 Jetson 엣지 VLA 배포의 양자화 실측이 눈에 띄었고, 나머지는 휴머노이드 하드웨어 발표 위주였다.",
+ "items": [
+  {
+   "title": "AWS: VR 원격조작 디지털 트윈 시연을 다양한 외형으로 렌더링하는 2단계 데이터 생성 파이프라인",
+   "summary": "Meta Quest의 Unity 앱에서 SO-101 로봇 디지털 트윈을 VR로 원격조작해 궤적을 JSON으로 기록한다. 이후 Blender 재구성과 AWS GPU 렌더링으로 같은 궤적을 여러 외형의 학습 샘플로 만든다. (게시일은 약 8일 전으로 기간 밖, 날짜는 추정)",
+   "why": "로봇 거동 수집과 시각 렌더링을 분리해 시연 1회를 외형 다양성으로 증폭하므로, 시연 수집 비용 대비 데이터 효율이 높아진다.",
+   "apply": "시연 데이터 수집 단계에서 VR 시연은 관절 궤적만 기록하고 외형은 Blender/도메인 랜덤화로 증강하는 구조를 그대로 차용할 수 있다. 사람 시연이 필요한 과제에 한해 시연 수를 최소화하는 역할 분담 설계에도 참고가 된다.",
+   "category": "시뮬레이션",
+   "source": "AWS Physical AI Blog",
+   "date": "2026-12-04",
+   "url": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
+   "quote": "a single demonstration can be rendered into many visually distinct training samples",
+   "importance": 3,
+   "quote_status": "ok",
+   "linear_id": "KIM-19",
+   "linear_url": "https://linear.app/kimjuseung/issue/KIM-19/레이더-aws-vr-원격조작-디지털-트윈-시연을-다양한-외형으로-렌더링하는-2단계-데이터-생성-파이프라인"
+  },
+  {
+   "title": "NVIDIA SRL: ICLR 2027 로봇 VLA/WAM 연구 현황 정리 (오픈 데이터·오픈 모델 연산량 비교 포함)",
+   "summary": "NVIDIA Seattle Robotics Lab의 Moritz Reuss가 VLA와 월드 액션 모델(WAM)을 아우르는 로봇 파운데이션 모델(RFM) 연구를 수치로 정리했다. 2025년 10월~2026년 11월 공개 학습 데이터셋 목록과, MolmoAct2·RLDX-1-PT 같은 오픈 웨이트 모델의 학습 연산량 및 RL 롤아웃 사용 여부 표가 들어 있다. (검색 결과로 확인된 범위는 일부 발췌뿐)",
+   "why": "연구자가 직접 정리한 서베이로, 공개 데이터 규모와 순수 BC(RL 롤아웃 0) 중심의 학습 방식을 한눈에 볼 수 있다. WAM이 VLA의 대안으로 자리 잡았다는 관점도 담겨 있다.",
+   "apply": "과제 학습과 역할 분담 단계에서, 공개 데이터로 이미 커버되는 과제와 직접 시연 수집이 필요한 과제를 가르는 기준 자료로 쓸 수 있다. 오픈 웨이트 모델 다수가 RL 없이 BC로만 학습됐다는 점은 시뮬레이션 RL 과제 설계의 차별점 근거가 된다. (본문 전체는 직접 열어 확인 필요)",
+   "category": "로봇모델",
+   "source": "NVIDIA Research (SRL)",
+   "date": "2026-12-12",
+   "url": "https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/",
+   "quote": "Since WAMs have matured as a full alternative to VLAs",
+   "importance": 3,
+   "quote_status": "ok",
+   "linear_id": "KIM-20",
+   "linear_url": "https://linear.app/kimjuseung/issue/KIM-20/레이더-nvidia-srl-iclr-2027-로봇-vlawam-연구-현황-정리-오픈-데이터오픈-모델-연산량-비교-포함"
+  },
+  {
+   "title": "GemNav: Jetson Thor/Orin에서 VLA 내비게이션을 온보드 실시간 구동, 양자화는 지연 개선이 아니라고 실측",
+   "summary": "단일 forward 이산 read-out과 strongly-typed TensorRT export로 Jetson Thor에서 틱당 261ms, Orin에서 398ms를 달성했다. Jetson에서 정수 양자화는 메모리만 줄이고 지연·에너지·정확도는 오히려 나빠졌다고 보고한다. (제출일은 arXiv ID로 추정)",
+   "why": "데스크톱 GPU 기준 양자화 가속 결과가 Jetson에서는 반대로 나온다는 점과, TensorRT 변환 실패가 조용히 발생(엔진이 돌아도 한 모달리티를 못 봄)한다는 점을 실측으로 보인다.",
+   "apply": "배포·추론 단계에서 시뮬레이션 학습 정책을 Jetson에 올릴 때, 양자화를 지연 단축 수단으로 가정하지 말고 TensorRT 버전별 엔진 출력 검증 절차를 넣어야 한다. 논문은 내비게이션 과제라 조작 정책에는 직접 적용되지 않고 방법론만 참고할 수 있다.",
+   "category": "엣지AI",
+   "source": "arXiv",
+   "date": "2026-12-11",
+   "url": "https://arxiv.org/pdf/2612.12066",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "청두 휴머노이드 로봇 혁신센터, 2m·페이로드 50kg급 Honghu II 공개",
+   "summary": "신장 2m, 무게 약 100kg, 최대 50kg 하중을 드는 대형 휴머노이드로, 산업·중공업 작업용으로 설계됐다. 전자 피부와 정밀 파지, 자율 판단을 결합했다고 개발 측이 설명한다. (2차 출처, 개발사 주장)",
+   "why": "촉각 전자 피부를 단 중량물 취급용 휴머노이드로, 접촉 풍부 조작용 센서 구성의 한 사례다. 성능 수치는 검증되지 않았다.",
+   "apply": "직접 연관 낮음. 촉각 센서를 쓰는 조작 과제에서는 시뮬레이션 접촉 모델링과 시연 수집(촉각 포함 텔레오퍼레이션) 난도가 올라간다는 점을 참고할 수 있다.",
+   "category": "로봇모델",
+   "source": "tech.news.am",
+   "date": "2026-12-09",
+   "url": "https://tech.news.am/en/news/8300",
+   "quote": "it weighs about 100 kg and can carry loads of up to 50 kg",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Matic, 가정 정리용 소형 휴머노이드 'Droid' 티저",
+   "summary": "로봇청소기 업체 Matic이 아이 크기에 집게형 손을 가진 가정용 휴머노이드 코드명 'Droid'를 예고했다. 정식 공개와 제품명 발표는 2027년 봄으로 예정돼 있다. (The Verge 보도를 인용한 2차 출처)",
+   "why": "청소기에서 탁상·선반 높이의 물체 조작으로 확장하려는 시도라, 가정 조작 시장이 로봇 학습 데이터 수요를 키우는 신호다. 기술 정보는 없다.",
+   "apply": "직접 연관 낮음. 가정 정리 과제는 BEHAVIOR류 벤치마크의 과제 범주와 겹치므로 과제 선정 시 시장 동향 참고용 정도다.",
+   "category": "로봇모델",
+   "source": "TechNewsReel",
+   "date": "2026-12-11",
+   "url": "https://technewsreel.com/semiconductors-and-chips/matic-teases-droid-humanoid-robot-to-tackle-home-clutter",
+   "quote": "",
+   "importance": 1,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Apple Silicon용 ROS 2 Humble/Jazzy/Kilted Homebrew 사전 빌드 갱신 (커뮤니티)",
+   "summary": "12/10 갱신으로 humble 1,900개, jazzy 1,866개, kilted 1,440개 패키지가 맥용으로 제공된다. 이전 게시글들에는 Gazebo·Nav2·MoveIt2 포함 언급이 있다. (공식 ROS 릴리스가 아닌 개인 유지보수 패키지)",
+   "why": "ROS 2를 macOS(Apple Silicon)에서 네이티브로 쓸 수 있는 경로이며, 시뮬레이터·내비게이션 스택이 함께 제공된다.",
+   "apply": "직접 연관 낮음. 맥북에서 ROS 2 기반 원격조작 노드나 인터페이스를 개발·디버깅할 때 쓸 수 있으나, GPU 시뮬레이션(Isaac 등)에는 해당하지 않는다.",
+   "category": "오픈소스",
+   "source": "Open Robotics Discourse",
+   "date": "2026-12-10",
+   "url": "https://discourse.openrobotics.org/t/prebuilt-ros-2-humble-jazzy-and-kilted-for-macos-apple-silicon-via-homebrew-new-release/60803",
+   "quote": "ros2-kilted 26.12.10.29: 1,440 packages",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

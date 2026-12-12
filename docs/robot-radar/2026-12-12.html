@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>로봇+AI 레이더 2026-12-12</title>
+<meta property="og:title" content="로봇+AI 레이더 2026-12-12">
+<meta property="og:description" content="이번 4일은 VR 시연 데이터를 시각 증강으로 확장하는 파이프라인과 Jetson 엣지 VLA 배포의 양자화 실측이 눈에 띄었고, 나머지는 휴머노이드 하드웨어 발표 위주였다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:#F8FAFB; --ink:#1D2B3A; --pencil:#2F5D8C; --graphite:#5E6873;
+  --rule:#DCE3E9; --marker:#FFE36E; --ok:#2E7D4F; --grid:rgba(47,93,140,.07); color-scheme:light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#121A22; --ink:#E4EAF0; --pencil:#8DB6E2; --graphite:#9AA6B2;
+          --rule:#2A3644; --marker:#6B5A12; --ok:#7CC79A; --grid:rgba(141,182,226,.06); color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+html {
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; min-height:100%;
+}
+body {
+  margin:0; color:var(--ink); background:transparent;
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px; line-height:1.7; word-break:keep-all; overflow-wrap:anywhere;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+main { max-width:42rem; margin:0 auto; padding:2.75rem 1.25rem 4rem; }
+.kind { color:var(--pencil); font-weight:600; margin:0; }
+h1 { font-family:"Gowun Batang",serif; font-size:2.4rem; line-height:1.2; margin:.15rem 0 0; }
+.verdict { border-left:3px solid var(--pencil); padding:.1rem 0 .1rem 1rem; margin:1.6rem 0 2.4rem; font-size:1.05rem; }
+h3.group { font-size:.95rem; color:var(--graphite); font-weight:600; margin:2.2rem 0 .2rem; }
+article { padding:1.3rem 0; border-top:1px solid var(--rule); }
+article h2 { font-size:1.12rem; line-height:1.5; margin:0 0 .35rem; }
+article h2 a { color:inherit; text-decoration-color:var(--pencil); text-underline-offset:4px; }
+article.hot h2 a { background:linear-gradient(transparent 58%,var(--marker) 58%); }
+.src { font-size:.85rem; color:var(--graphite); margin:0 0 .5rem; }
+p { margin:.35rem 0; }
+.why { color:var(--graphite); }
+.apply { margin-top:.75rem; padding:.6rem .85rem; border:1px dashed var(--pencil); border-radius:4px; }
+.apply strong { color:var(--pencil); }
+blockquote { margin:.7rem 0 0; padding:0 0 0 .9rem; border-left:2px solid var(--rule); font-size:.92rem; }
+blockquote small { display:block; color:var(--graphite); font-size:.8rem; }
+blockquote small.ok { color:var(--ok); }
+.empty { color:var(--graphite); }
+footer { margin-top:2.75rem; font-size:.85rem; color:var(--graphite); }
+footer p { margin:.15rem 0; }
+a { color:var(--pencil); }
+a:focus-visible { outline:2px solid var(--pencil); outline-offset:2px; }
+h2.series { font-family:"Gowun Batang",serif; font-size:1.5rem; margin:2.6rem 0 0; }
+h3.month { font-size:.9rem; color:var(--graphite); font-weight:600; margin:1.2rem 0 .2rem; }
+ul.archive { list-style:none; padding:0; margin:0; }
+ul.archive li { padding:.5rem 0; border-top:1px solid var(--rule); }
+</style>
+</head>
+<body><main>
+<p class="kind">로봇+AI 레이더</p><h1>12월 12일 토요일</h1><p class="verdict">이번 4일은 VR 시연 데이터를 시각 증강으로 확장하는 파이프라인과 Jetson 엣지 VLA 배포의 양자화 실측이 눈에 띄었고, 나머지는 휴머노이드 하드웨어 발표 위주였다.</p><h3 class="group">꼭 볼 것</h3>
+<article class="hot">
+<h2><a href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/" target="_blank" rel="noopener">AWS: VR 원격조작 디지털 트윈 시연을 다양한 외형으로 렌더링하는 2단계 데이터 생성 파이프라인</a></h2>
+<p class="src">시뮬레이션 / AWS Physical AI Blog / 2026-12-04</p>
+<p>Meta Quest의 Unity 앱에서 SO-101 로봇 디지털 트윈을 VR로 원격조작해 궤적을 JSON으로 기록한다. 이후 Blender 재구성과 AWS GPU 렌더링으로 같은 궤적을 여러 외형의 학습 샘플로 만든다. (게시일은 약 8일 전으로 기간 밖, 날짜는 추정)</p>
+<p class="why">로봇 거동 수집과 시각 렌더링을 분리해 시연 1회를 외형 다양성으로 증폭하므로, 시연 수집 비용 대비 데이터 효율이 높아진다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시연 데이터 수집 단계에서 VR 시연은 관절 궤적만 기록하고 외형은 Blender/도메인 랜덤화로 증강하는 구조를 그대로 차용할 수 있다. 사람 시연이 필요한 과제에 한해 시연 수를 최소화하는 역할 분담 설계에도 참고가 된다.</div>
+<blockquote>“a single demonstration can be rendered into many visually distinct training samples”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article class="hot">
+<h2><a href="https://research.nvidia.com/labs/srl/projects/vla-iclr-2027/" target="_blank" rel="noopener">NVIDIA SRL: ICLR 2027 로봇 VLA/WAM 연구 현황 정리 (오픈 데이터·오픈 모델 연산량 비교 포함)</a></h2>
+<p class="src">로봇모델 / NVIDIA Research (SRL) / 2026-12-12</p>
+<p>NVIDIA Seattle Robotics Lab의 Moritz Reuss가 VLA와 월드 액션 모델(WAM)을 아우르는 로봇 파운데이션 모델(RFM) 연구를 수치로 정리했다. 2025년 10월~2026년 11월 공개 학습 데이터셋 목록과, MolmoAct2·RLDX-1-PT 같은 오픈 웨이트 모델의 학습 연산량 및 RL 롤아웃 사용 여부 표가 들어 있다. (검색 결과로 확인된 범위는 일부 발췌뿐)</p>
+<p class="why">연구자가 직접 정리한 서베이로, 공개 데이터 규모와 순수 BC(RL 롤아웃 0) 중심의 학습 방식을 한눈에 볼 수 있다. WAM이 VLA의 대안으로 자리 잡았다는 관점도 담겨 있다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>과제 학습과 역할 분담 단계에서, 공개 데이터로 이미 커버되는 과제와 직접 시연 수집이 필요한 과제를 가르는 기준 자료로 쓸 수 있다. 오픈 웨이트 모델 다수가 RL 없이 BC로만 학습됐다는 점은 시뮬레이션 RL 과제 설계의 차별점 근거가 된다. (본문 전체는 직접 열어 확인 필요)</div>
+<blockquote>“Since WAMs have matured as a full alternative to VLAs”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<h3 class="group">그 밖에</h3>
+<article>
+<h2><a href="https://arxiv.org/pdf/2612.12066" target="_blank" rel="noopener">GemNav: Jetson Thor/Orin에서 VLA 내비게이션을 온보드 실시간 구동, 양자화는 지연 개선이 아니라고 실측</a></h2>
+<p class="src">엣지AI / arXiv / 2026-12-11</p>
+<p>단일 forward 이산 read-out과 strongly-typed TensorRT export로 Jetson Thor에서 틱당 261ms, Orin에서 398ms를 달성했다. Jetson에서 정수 양자화는 메모리만 줄이고 지연·에너지·정확도는 오히려 나빠졌다고 보고한다. (제출일은 arXiv ID로 추정)</p>
+<p class="why">데스크톱 GPU 기준 양자화 가속 결과가 Jetson에서는 반대로 나온다는 점과, TensorRT 변환 실패가 조용히 발생(엔진이 돌아도 한 모달리티를 못 봄)한다는 점을 실측으로 보인다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>배포·추론 단계에서 시뮬레이션 학습 정책을 Jetson에 올릴 때, 양자화를 지연 단축 수단으로 가정하지 말고 TensorRT 버전별 엔진 출력 검증 절차를 넣어야 한다. 논문은 내비게이션 과제라 조작 정책에는 직접 적용되지 않고 방법론만 참고할 수 있다.</div>
+</article>
+<article>
+<h2><a href="https://tech.news.am/en/news/8300" target="_blank" rel="noopener">청두 휴머노이드 로봇 혁신센터, 2m·페이로드 50kg급 Honghu II 공개</a></h2>
+<p class="src">로봇모델 / tech.news.am / 2026-12-09</p>
+<p>신장 2m, 무게 약 100kg, 최대 50kg 하중을 드는 대형 휴머노이드로, 산업·중공업 작업용으로 설계됐다. 전자 피부와 정밀 파지, 자율 판단을 결합했다고 개발 측이 설명한다. (2차 출처, 개발사 주장)</p>
+<p class="why">촉각 전자 피부를 단 중량물 취급용 휴머노이드로, 접촉 풍부 조작용 센서 구성의 한 사례다. 성능 수치는 검증되지 않았다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 촉각 센서를 쓰는 조작 과제에서는 시뮬레이션 접촉 모델링과 시연 수집(촉각 포함 텔레오퍼레이션) 난도가 올라간다는 점을 참고할 수 있다.</div>
+<blockquote>“it weighs about 100 kg and can carry loads of up to 50 kg”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://technewsreel.com/semiconductors-and-chips/matic-teases-droid-humanoid-robot-to-tackle-home-clutter" target="_blank" rel="noopener">Matic, 가정 정리용 소형 휴머노이드 &#x27;Droid&#x27; 티저</a></h2>
+<p class="src">로봇모델 / TechNewsReel / 2026-12-11</p>
+<p>로봇청소기 업체 Matic이 아이 크기에 집게형 손을 가진 가정용 휴머노이드 코드명 &#x27;Droid&#x27;를 예고했다. 정식 공개와 제품명 발표는 2027년 봄으로 예정돼 있다. (The Verge 보도를 인용한 2차 출처)</p>
+<p class="why">청소기에서 탁상·선반 높이의 물체 조작으로 확장하려는 시도라, 가정 조작 시장이 로봇 학습 데이터 수요를 키우는 신호다. 기술 정보는 없다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 가정 정리 과제는 BEHAVIOR류 벤치마크의 과제 범주와 겹치므로 과제 선정 시 시장 동향 참고용 정도다.</div>
+</article>
+<article>
+<h2><a href="https://discourse.openrobotics.org/t/prebuilt-ros-2-humble-jazzy-and-kilted-for-macos-apple-silicon-via-homebrew-new-release/60803" target="_blank" rel="noopener">Apple Silicon용 ROS 2 Humble/Jazzy/Kilted Homebrew 사전 빌드 갱신 (커뮤니티)</a></h2>
+<p class="src">오픈소스 / Open Robotics Discourse / 2026-12-10</p>
+<p>12/10 갱신으로 humble 1,900개, jazzy 1,866개, kilted 1,440개 패키지가 맥용으로 제공된다. 이전 게시글들에는 Gazebo·Nav2·MoveIt2 포함 언급이 있다. (공식 ROS 릴리스가 아닌 개인 유지보수 패키지)</p>
+<p class="why">ROS 2를 macOS(Apple Silicon)에서 네이티브로 쓸 수 있는 경로이며, 시뮬레이터·내비게이션 스택이 함께 제공된다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 맥북에서 ROS 2 기반 원격조작 노드나 인터페이스를 개발·디버깅할 때 쓸 수 있으나, GPU 시뮬레이션(Isaac 등)에는 해당하지 않는다.</div>
+<blockquote>“ros2-kilted 26.12.10.29: 1,440 packages”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article><footer><p>이번 실행 비용 약 $0.63, 이번 달 누적 약 $9.11</p><p><a href="../index.html">지난 리포트 모아보기</a></p></footer>
+</main></body></html>
