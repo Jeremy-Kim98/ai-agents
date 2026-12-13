@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-13",
+ "headline": "OpenAI가 수학 난제 증명을 주장하는 프리프린트 12편을 한꺼번에 공개했고, 검증은 이제부터다.",
+ "items": [
+  {
+   "title": "OpenAI, abc·Schanuel·확장 리만 가설 증명 주장 프리프린트 12편 GitHub 공개",
+   "summary": "OpenAI가 12월 12일 openai/math 저장소에 AI가 쓴 프리프린트 12편을 올렸다. abc 추측, Schanuel 추측, Dedekind 제타 함수의 확장 리만 가설 증명을 주장하며, 비공개 내부 모델의 결과로 소개됐다.",
+   "why": "핵심 결과의 약 42%만 Lean으로 형식화돼 있어 외부 검증이 관건이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AI Weekly",
+   "date": "2026-12-12",
+   "url": "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs",
+   "quote": "About 42% of top-line results are formalized in Lean",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "미 정부·주요 AI 기업 '소프트 국유화' 논의 보도, 트럼프는 AI 시대 사이버 방어 각서 서명",
+   "summary": "한 요약 매체에 따르면 12월 12일 미국 정부와 주요 AI 기업 사이에 '소프트 국유화'를 논의했다는 보도가 나왔다. 같은 날 트럼프 대통령은 AI 시대의 사이버 방어에 관한 각서에 서명했다.",
+   "why": "정부가 AI 개발과 보안에 직접 관여하는 흐름이 보도되고 있다. 세부 내용은 1차 출처로 추가 확인이 필요하다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "note.com (Hiroki Miyano)",
+   "date": "2026-12-12",
+   "url": "https://note.com/hirokimiyano/n/n2a82c9fddfdf?hl=en",
+   "quote": "President Trump signed a memorandum on cyber defense in the AI era",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, 상하이에 100% 자회사 등록했다는 보도",
+   "summary": "중국 기업 등기 기록에 하드웨어와 공급망을 다루는 상하이 법인이 나타났고, OpenAI의 첫 중국 자회사로 설명된다. 해당 요약 페이지는 OpenAI의 공식 확인은 없다고 적었다.",
+   "why": "OpenAI가 하드웨어와 공급망 쪽으로 움직이는 신호일 수 있지만 아직 미확인이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "AGI HUNT",
+   "date": "2026-12-12",
+   "url": "https://agihunt.info/en/daily/2026-12-12",
+   "quote": "OpenAI shows up in a Shanghai business registry",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

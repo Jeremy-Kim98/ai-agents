@@ -1,15 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-23",
-   "titles": [
-    "아마존, AI 스타트업 Decart를 75억 달러에 인수 임박"
-   ],
-   "urls": [
-    "https://riorundown.substack.com/p/ai-news-nov-22-2026-autonomous-systems"
-   ]
-  },
-  {
    "date": "2026-11-24",
    "titles": [
     "Anthropic, PR 리뷰·수정·승인을 맡는 'Claude Ship' 공개",
@@ -282,6 +273,19 @@
     "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
     "https://aiweekly.co/ai-news-today/edition/2026-12-11",
     "https://slicast.com/brief/2026-12-11"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "titles": [
+    "OpenAI, abc·Schanuel·확장 리만 가설 증명 주장 프리프린트 12편 GitHub 공개",
+    "미 정부·주요 AI 기업 '소프트 국유화' 논의 보도, 트럼프는 AI 시대 사이버 방어 각서 서명",
+    "OpenAI, 상하이에 100% 자회사 등록했다는 보도"
+   ],
+   "urls": [
+    "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs",
+    "https://note.com/hirokimiyano/n/n2a82c9fddfdf?hl=en",
+    "https://agihunt.info/en/daily/2026-12-12"
    ]
   }
  ],
