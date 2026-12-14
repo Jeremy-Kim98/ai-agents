@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-14",
+ "headline": "큰 모델 출시 없이 조용한 날: 엔비디아의 '전력망에 맞춰 AI를 늦추는' 데이터센터, 학교의 구글 AI 요약 차단, Claude Code 업데이트",
+ "items": [
+  {
+   "title": "엔비디아 96MW 'Aurora' 데이터센터, 전력망 부담 땐 AI 연산을 늦춘다",
+   "summary": "버지니아 매너서스에 짓는 96MW급 엔비디아 AI 데이터센터는 Dominion Energy나 PJM의 신호가 오면 Emerald AI 소프트웨어로 작업을 멈추거나 늦추고 GPU 전력을 제한해 전력 수요를 약 20% 줄이도록 설계됐다. 이 소프트웨어는 256-GPU 클러스터에서 피크 시간대 3시간 동안 전력 사용을 25% 줄였다는 논문 결과가 인용됐다.",
+   "why": "전력 확보가 AI 인프라의 병목이 된 상황에서, 발전기나 저장장치 없이 연산 조절만으로 전력망에 유연성을 제공하는 방식이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "MLQ.ai",
+   "date": "2026-12-13",
+   "url": "https://mlq.ai/news/nvidias-96-mw-aurora-data-center-will-throttle-ai-for-the-grid-in-2027/",
+   "quote": "Aurora, a 96 MW Nvidia AI data center in Manassas, Virginia",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "미국 학교들, 학생 Chromebook에서 구글 AI 요약 차단… 교육단체는 개선 요구",
+   "summary": "샌프란시스코 통합교육구는 학생용 Chromebook에서 구글의 AI Overviews와 AI Mode를 끄고 일반 검색 결과만 남겼다고 Newsweek에 밝혔다. 구글은 Gemini 독립 제품 없이 검색만 켤 수는 있다고 설명했지만, 관리자 제어로는 검색에 내장된 AI 기능만 따로 끌 수 없다.",
+   "why": "AI 기능이 검색에 내장되면서 교육 현장에서는 AI만 선택적으로 끄기 어려워졌다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Newsweek (Yahoo News)",
+   "date": "2026-12-13",
+   "url": "https://www.yahoo.com/news/politics/articles/school-districts-block-google-ai-225934826.html",
+   "quote": "disabled Google's AI Overviews and AI Mode on district-issued Chromebooks",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Claude, VS Code 빌드 실패 원인을 터미널 복사 없이 질문 가능… Claude Code 세션 연속성 추가",
+   "summary": "12월 13일자 릴리스 노트에 VS Code 빌드가 실패한 이유를 터미널 출력 복사 없이 Claude에게 물을 수 있게 됐다는 항목이 올랐다. 12월 12일에는 Claude Code 세션 연속성과 Claude Code·Desktop용 서드파티 관리자 제어가 추가됐다.",
+   "why": "코딩 에이전트가 개발 환경의 컨텍스트를 직접 읽어오는 방향의 점진적 개선이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Releasebot (Anthropic Release Notes)",
+   "date": "2026-12-13",
+   "url": "https://releasebot.io/updates/anthropic",
+   "quote": "Claude now lets you ask why a VS Code build failed without copying terminal output",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

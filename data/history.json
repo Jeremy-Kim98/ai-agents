@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-24",
-   "titles": [
-    "Anthropic, PR 리뷰·수정·승인을 맡는 'Claude Ship' 공개",
-    "DeepMind, Gemini 4 에이전트가 찾은 양자 알고리즘 검증 프레임워크 오픈소스화",
-    "Google, 검색 AI 모드 'Personal Intelligence'에 Drive·Wallet 연동 확대",
-    "OpenAI, 소상공인 AI 도입을 돕는 'OpenWorks' 시작",
-    "에이전트 워크플로 엔진 Flyto2 Core, CVSS 10.0 취약점 공개"
-   ],
-   "urls": [
-    "https://claude.com/product/claude-ship",
-    "https://thenewstack.io/deepmind-lean-quantum-verification/",
-    "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
-    "https://x.com/OpenAI/status/2124922133545714160",
-    "https://thehackerwire.com/weekly-vulnerability-roundup-nov-23-2026-apex-cves-ai-breakout-cisa-kev"
-   ]
-  },
-  {
    "date": "2026-11-25",
    "titles": [],
    "urls": []
@@ -286,6 +269,19 @@
     "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs",
     "https://note.com/hirokimiyano/n/n2a82c9fddfdf?hl=en",
     "https://agihunt.info/en/daily/2026-12-12"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "titles": [
+    "엔비디아 96MW 'Aurora' 데이터센터, 전력망 부담 땐 AI 연산을 늦춘다",
+    "미국 학교들, 학생 Chromebook에서 구글 AI 요약 차단… 교육단체는 개선 요구",
+    "Claude, VS Code 빌드 실패 원인을 터미널 복사 없이 질문 가능… Claude Code 세션 연속성 추가"
+   ],
+   "urls": [
+    "https://mlq.ai/news/nvidias-96-mw-aurora-data-center-will-throttle-ai-for-the-grid-in-2027/",
+    "https://www.yahoo.com/news/politics/articles/school-districts-block-google-ai-225934826.html",
+    "https://releasebot.io/updates/anthropic"
    ]
   }
  ],
