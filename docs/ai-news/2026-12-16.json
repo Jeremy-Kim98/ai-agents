@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-16",
+ "headline": "Anthropic의 상장 이후 자금·수급 이슈가 이어지고, 미국에서는 AI 칩 수출 제한과 NSA 암호 권고가 나왔다",
+ "items": [
+  {
+   "title": "Anthropic 첫 락업 해제일… 공동창업자 등 대주주는 2027년 말까지 묶여 있어",
+   "summary": "Anthropic의 첫 락업이 만료됐다. 집계 페이지에 따르면 최대 주주인 공동창업자들은 2027년 말까지 락업이 유지되고, 12월 21일 나스닥100 편입이 보도됐다.",
+   "why": "락업 해제로 풀리는 물량이 제한적이라는 점이 이 페이지의 핵심 논점이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "AI Daily Digest (GitHub)",
+   "date": "2026-12-15",
+   "url": "https://github.com/diclogic/ai-daily-digest/issues/244",
+   "quote": "largest holders, including the co-founders, stay locked until late 2027",
+   "importance": 2,
+   "quote_status": "ok"
+  }
+ ]
+}

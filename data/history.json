@@ -1,11 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-25",
-   "titles": [],
-   "urls": []
-  },
-  {
    "date": "2026-11-26",
    "titles": [
     "AI 방어 도구 Artex, CIA·FinCEN 침해에 공격용으로 쓰였다는 의혹",
@@ -282,6 +277,15 @@
     "https://mlq.ai/news/nvidias-96-mw-aurora-data-center-will-throttle-ai-for-the-grid-in-2027/",
     "https://www.yahoo.com/news/politics/articles/school-districts-block-google-ai-225934826.html",
     "https://releasebot.io/updates/anthropic"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "titles": [
+    "Anthropic 첫 락업 해제일… 공동창업자 등 대주주는 2027년 말까지 묶여 있어"
+   ],
+   "urls": [
+    "https://github.com/diclogic/ai-daily-digest/issues/244"
    ]
   }
  ],
