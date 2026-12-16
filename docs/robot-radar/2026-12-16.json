@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-16",
+ "headline": "이번 기간은 확인된 신규 소식이 CES 2027 휴머노이드 공개 예고(Agility Digit 5, WIRobotics ALLEX-02)뿐이며, 검색 한도 초과로 모델·시뮬레이터·데이터 분야는 확인하지 못했다.",
+ "items": [
+  {
+   "title": "Agility Robotics, CES 2027에서 차세대 휴머노이드 Digit 5 월드 프리미어",
+   "summary": "Agility는 CES 2027(1/6~9, 라스베이거스)에서 Digit 5를 공개하고 현장 시연을 진행한다고 12/15 발표했다. Digit 5는 9월에 처음 발표됐고, 이번 공지는 행사 참가와 시연 일정 중심이다.",
+   "why": "상용 물류 휴머노이드의 차세대 기종이 실제 시연으로 검증될 예정이라 휴머노이드 조작 성능의 현재 수준을 가늠할 기회지만, 공지에는 기술 사양이 없다.",
+   "apply": "직접 연관 낮음. 1월 시연에서 어떤 과제를 자율로 수행하고 어떤 과제를 원격조작·시연 기반으로 처리하는지 보면 사람/로봇 역할 분담 사례로 참고할 수 있다.",
+   "category": "로봇모델",
+   "source": "GlobeNewswire (Agility Robotics 보도자료)",
+   "date": "2026-12-15",
+   "url": "https://globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+   "quote": "will host the world premiere of Digit® 5, its next-generation humanoid robot",
+   "importance": 1,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "WIRobotics, 52자유도 바퀴형 휴머노이드 ALLEX-02를 CES 2027에서 첫 공개",
+   "summary": "WIRobotics는 12/14 새로 설계한 ALLEX 상체에 하체와 바퀴를 결합한 모바일 휴머노이드 ALLEX-02를 CES 2027에서 처음 공개한다고 밝혔다. 52자유도이며, 팔은 최대 3kg 물체를 다루고 외력에 유연하게 반응하도록 설계됐다.",
+   "why": "외력에 유연하게 반응하는 팔로 물체 조작과 사람과의 물리적 상호작용을 겨냥한 한국산 모바일 매니퓰레이터 플랫폼이다.",
+   "apply": "직접 연관 낮음. 힘 반응형 팔과 52자유도 구조라 고자유도 조작 과제의 시연 수집(원격조작 매핑)을 설계할 때 비교 플랫폼으로 볼 수 있다. 데이터 수집이나 학습 방식은 기사에 없어 후속 공개를 확인해야 한다.",
+   "category": "로봇모델",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-14",
+   "url": "https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot",
+   "quote": "ALLEX-02 combines a newly designed ALLEX upper body with a lower body and wheels.",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
