@@ -1,19 +1,58 @@
 {
  "date": "2026-12-16",
- "headline": "Anthropic의 상장 이후 자금·수급 이슈가 이어지고, 미국에서는 AI 칩 수출 제한과 NSA 암호 권고가 나왔다",
+ "headline": "OpenAI는 Mac을 실시간으로 조작하는 Skydive를, 구글은 전화·쇼핑을 하는 Gemini 에이전트를 내놓으며 컴퓨터 사용 에이전트 경쟁이 한층 뜨거워졌다.",
  "items": [
   {
-   "title": "Anthropic 첫 락업 해제일… 공동창업자 등 대주주는 2027년 말까지 묶여 있어",
-   "summary": "Anthropic의 첫 락업이 만료됐다. 집계 페이지에 따르면 최대 주주인 공동창업자들은 2027년 말까지 락업이 유지되고, 12월 21일 나스닥100 편입이 보도됐다.",
-   "why": "락업 해제로 풀리는 물량이 제한적이라는 점이 이 페이지의 핵심 논점이다.",
+   "title": "OpenAI, Mac을 음성·텍스트로 실시간 조작하는 'Skydive' 출시",
+   "summary": "ChatGPT가 Mac 화면을 보며 실시간으로 조작하는 기능으로, 기존 ChatGPT의 컴퓨터 사용 기능보다 10배 넘게 빠르다고 OpenAI는 밝혔다. GPT-6 계열의 컴퓨터 사용 속도·정확도 개선을 기반으로 하며, EEA·영국·스위스를 제외한 Pro 사용자와 전 세계 Business Premium 사용자에게 제공된다.",
+   "why": "컴퓨터 사용 에이전트가 '단계별 대기'에서 실시간 상호작용 방식으로 넘어가고 있음을 보여준다.",
    "apply": "",
-   "category": "빅테크",
-   "source": "AI Daily Digest (GitHub)",
-   "date": "2026-12-15",
-   "url": "https://github.com/diclogic/ai-daily-digest/issues/244",
-   "quote": "largest holders, including the co-founders, stay locked until late 2027",
+   "category": "모델",
+   "source": "OpenAI",
+   "date": "2026-12-14",
+   "url": "https://openai.com/index/meet-skydive/",
+   "quote": "",
+   "importance": 3,
+   "quote_status": "removed"
+  },
+  {
+   "title": "구글, Gemini 에이전트 개편… 전화 통화·쇼핑·가격 모니터링 지원",
+   "summary": "구글은 월요일 재설계한 Gemini 에이전트를 공개했다. 전화 걸기, 온라인 쇼핑, 가격 모니터링, 웹사이트 로그인을 할 수 있고, 이메일·캘린더 등 연결된 앱의 정보도 먼저 알려준다. 미국·캐나다·호주·한국에서 무료로 제공되며, 사용자가 예산을 정해주면 그 한도 안에서 구매를 맡길 수 있다.",
+   "why": "한국이 첫 출시 국가에 포함되어 국내 사용자도 바로 써볼 수 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "CNBC",
+   "date": "2026-12-14",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "quote": "rolling out for free in the U.S., Canada, Australia and South Korea",
    "importance": 2,
    "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, 시드니 데이터센터 15년 임대 계약 (Macquarie Technology)",
+   "summary": "집계 사이트 Slicast는 Reuters를 인용해, Macquarie Technology가 Anthropic과 7억 950만 달러 규모 시드니 데이터센터에 대해 15년 임대 계약을 맺었고 주가가 급등했다고 전했다.",
+   "why": "프런티어 연구소가 호주 현지 연산 용량을 장기 계약으로 확보하는 흐름이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Slicast (Reuters 인용)",
+   "date": "2026-12-15",
+   "url": "https://slicast.com/brief/2026-12-15",
+   "quote": "signed a 15-year lease with Anthropic for a $709.5 million data centre in Sydney",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Kling 영상 생성 45초로 확대, DeepSeek는 에이전트 작업 속도 개선 업데이트",
+   "summary": "The Neuron의 12월 15일자 요약에 따르면 Kling이 한 번에 생성하는 AI 영상 길이를 45초까지 늘렸고, DeepSeek는 에이전트 작업을 더 빨리 끝내도록 모델을 업데이트했다. 이 페이지에는 세부 사양이 없어, 자세한 내용은 별도 확인이 필요하다.",
+   "why": "",
+   "apply": "",
+   "category": "모델",
+   "source": "The Neuron",
+   "date": "2026-12-15",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/",
+   "quote": "Kling has extended AI-generated videos to 45 seconds per generation",
+   "importance": 1,
+   "quote_status": "unknown"
   }
  ]
 }

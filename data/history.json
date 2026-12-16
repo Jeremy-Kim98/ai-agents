@@ -1,19 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-26",
-   "titles": [
-    "AI 방어 도구 Artex, CIA·FinCEN 침해에 공격용으로 쓰였다는 의혹",
-    "Anthropic, Claude 아티팩트를 데스크톱 앱으로 설치하는 'Install as App' 베타 공개",
-    "OpenAI, GPT-6의 단백질 설계 능력 시연"
-   ],
-   "urls": [
-    "https://dev.to/magnus_ferm/dev-news-digest-25-nov-2026-1800-4ddi",
-    "https://siliconangle.com/2026/11/24/anthropic-is-trying-to-kill-traditional-desktop-apps-with-claude-generated-desktop-apps/",
-    "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026"
-   ]
-  },
-  {
    "date": "2026-11-27",
    "titles": [
     "FCC, SpaceX의 100만 기 궤도 데이터센터 위성 승인",
@@ -286,6 +273,21 @@
    ],
    "urls": [
     "https://github.com/diclogic/ai-daily-digest/issues/244"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "titles": [
+    "OpenAI, Mac을 음성·텍스트로 실시간 조작하는 'Skydive' 출시",
+    "구글, Gemini 에이전트 개편… 전화 통화·쇼핑·가격 모니터링 지원",
+    "Anthropic, 시드니 데이터센터 15년 임대 계약 (Macquarie Technology)",
+    "Kling 영상 생성 45초로 확대, DeepSeek는 에이전트 작업 속도 개선 업데이트"
+   ],
+   "urls": [
+    "https://openai.com/index/meet-skydive/",
+    "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+    "https://slicast.com/brief/2026-12-15",
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
    ]
   }
  ],
