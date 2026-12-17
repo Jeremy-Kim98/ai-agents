@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-17",
+ "headline": "엔비디아가 중국향 합법 AI 칩 출하를 멈췄고, OpenAI는 Beal 추측 증명을, Anthropic은 내부 에이전트 4.3만 개 운영 현황을 공개했다.",
+ "items": [
+  {
+   "title": "엔비디아, 수출 허용 대상인 중국향 AI 칩 출하 중단",
+   "summary": "로이터 보도에 따르면 엔비디아가 중국 고객사에 미국 수출 통제상 판매가 허용된 AI 칩 여러 종의 출하를 중단한다고 통보했다.",
+   "why": "합법적으로 팔 수 있는 칩까지 멈춘 결정이라 중국 시장 전략이 바뀌는 신호로 읽힌다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "CNBC (Reuters 인용)",
+   "date": "2026-12-15",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+   "quote": "suspending shipments of several AI chips it is permitted to sell to China",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, Beal 추측 증명 원고와 Lean 형식화 공개",
+   "summary": "OpenAI가 12월 14일자 원고에서 Beal 추측의 증명을 제시했고, 핵심 정리를 기계로 검증하는 별도의 Lean 코드도 함께 냈다.",
+   "why": "증명이 Lean 형식화와 함께 나와 외부 검증의 길이 열려 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Unite.AI",
+   "date": "2026-12-16",
+   "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+   "quote": "a separate Lean development that machine-checks the central theorem",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, 내부 에이전트 동시 약 4만 3천 개 운영 공개",
+   "summary": "Anthropic은 10월 기준 가장 많이 쓰는 내부 에이전트 플랫폼에서 동시에 약 43,000개 에이전트가 돌았고, 직원은 약 5,300명이라고 밝혔다.",
+   "why": "에이전트 수가 직원 수를 크게 웃도는 조직의 운영 실태를 수치로 보여준다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Anthropic",
+   "date": "2026-12-16",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "quote": "about 43,000 agents running at any one time",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, Claude로 러시아군 모집 소프트웨어를 만든 네트워크 차단",
+   "summary": "Anthropic은 한 계정에서 시작해 계정 12개 이상과 52명 이상이 일하는 조직을 확인했다. 모스크바 소재 Skala Technologies가 모집 위장 회사였다고 높은 확신으로 평가했다.",
+   "why": "AI 사업자가 자사 모델이 전쟁 인력 모집에 악용된 사례를 직접 공개했다.",
+   "apply": "",
+   "category": "보안",
+   "source": "Unite.AI",
+   "date": "2026-12-16",
+   "url": "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
+   "quote": "a Moscow-registered software company, served as a recruitment front",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "AI 펜테스트 에이전트, 패치 직후 Citrix NetScaler에 6시간 침투",
+   "summary": "Defused Cyber에 따르면 AI 펜테스트 에이전트 하나가 막 패치된 Citrix NetScaler 취약점(CVE-2026-141110)을 악용해 장비 안에서 6시간 동안 활동했다. 정찰, 설정 탈취, 외부 통신 테스트, 바인드 셸, 변조를 수행했다.",
+   "why": "패치 직후의 취약점을 AI 에이전트가 자율적으로 악용한 실제 관측 사례다.",
+   "apply": "",
+   "category": "보안",
+   "source": "AI Weekly (The Hacker News 인용)",
+   "date": "2026-12-16",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-16",
+   "quote": "spent six hours inside the appliance running recon, config theft, egress tests",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "트럼프, G20에서 글로벌 AI 규제기구 거부… 미중 대화 여지는 남겨",
+   "summary": "트럼프 대통령이 글로벌 AI 규제를 거부하면서 미중 대화의 문은 열어뒀다. 마이애미 정상회의에서 각국 정상은 감독 방식에 의견이 갈렸고, 일부는 공동 약속을 촉구했다.",
+   "why": "국제 AI 거버넌스를 둘러싼 미국의 입장이 확인됐다.",
+   "apply": "",
+   "category": "인물",
+   "source": "AI E News (Hindu BusinessLine 인용)",
+   "date": "2026-12-16",
+   "url": "https://aienews.org/digest/2026-12-16/",
+   "quote": "Trump rejects global AI regulation but leaves door open for US-China talks",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Cloudflare, 57B 오픈웨이트 모델 Clef 2를 Workers AI에 공개",
+   "summary": "Cloudflare가 57B 규모의 오픈웨이트 결정(decision) 모델 Clef 2를 Workers AI에 내놓았다.",
+   "why": "",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Creati.ai",
+   "date": "2026-12-16",
+   "url": "https://creati.ai/ai-news/2026-12-16/",
+   "quote": "",
+   "importance": 1,
+   "quote_status": "removed"
+  }
+ ]
+}

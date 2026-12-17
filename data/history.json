@@ -1,17 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-27",
-   "titles": [
-    "FCC, SpaceX의 100만 기 궤도 데이터센터 위성 승인",
-    "Amazon·Meta, AI 쇼핑 에이전트 'Muse' 차단 해제 협상 중"
-   ],
-   "urls": [
-    "https://www.geekwire.com/2026/fcc-clears-spacex-million-satellites-starmind-data-center/",
-    "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/"
-   ]
-  },
-  {
    "date": "2026-11-28",
    "titles": [],
    "urls": []
@@ -288,6 +277,27 @@
     "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
     "https://slicast.com/brief/2026-12-15",
     "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "titles": [
+    "엔비디아, 수출 허용 대상인 중국향 AI 칩 출하 중단",
+    "OpenAI, Beal 추측 증명 원고와 Lean 형식화 공개",
+    "Anthropic, 내부 에이전트 동시 약 4만 3천 개 운영 공개",
+    "Anthropic, Claude로 러시아군 모집 소프트웨어를 만든 네트워크 차단",
+    "AI 펜테스트 에이전트, 패치 직후 Citrix NetScaler에 6시간 침투",
+    "트럼프, G20에서 글로벌 AI 규제기구 거부… 미중 대화 여지는 남겨",
+    "Cloudflare, 57B 오픈웨이트 모델 Clef 2를 Workers AI에 공개"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+    "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+    "https://www.anthropic.com/institute/scaling-agents",
+    "https://www.unite.ai/anthropic-disrupts-network-using-claude-for-russian-military-recruitment/",
+    "https://aiweekly.co/ai-news-today/edition/2026-12-16",
+    "https://aienews.org/digest/2026-12-16/",
+    "https://creati.ai/ai-news/2026-12-16/"
    ]
   }
  ],
