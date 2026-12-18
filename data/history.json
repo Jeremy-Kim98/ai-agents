@@ -1,11 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-28",
-   "titles": [],
-   "urls": []
-  },
-  {
    "date": "2026-11-29",
    "titles": [
     "Claude Code 등 에이전트 스킬의 가짜 '개선판'으로 퍼지는 트로이목마 캠페인",
@@ -298,6 +293,25 @@
     "https://aiweekly.co/ai-news-today/edition/2026-12-16",
     "https://aienews.org/digest/2026-12-16/",
     "https://creati.ai/ai-news/2026-12-16/"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "titles": [
+    "4개 주 법무장관, Anthropic·OpenAI·Meta·구글·SpaceX 등 제소",
+    "구글, 사이버 방어 전용 모델 Gemini Titanium 공개",
+    "DeepMind, 보고 듣고 말하는 Gemini Live Duplex 1 공개",
+    "Meta, Muse Video 2·Muse Image 2 공개",
+    "Anthropic, Claude 음성 기능 확대… 말로 입력하는 Quick Write 추가",
+    "Principal CEO \"사이버공격에 AI 관여 가능성\"… 고객 은퇴계좌 12일간 잠겨"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://deepmind.google/models/gemini-audio/live-dialogue/",
+    "https://x.com/AIatMeta/status/2133323393197887676",
+    "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "https://democracynow.org/2026/12/17/headlines"
    ]
   }
  ],

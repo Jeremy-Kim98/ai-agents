@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-18",
+ "headline": "미국 4개 주가 프런티어 AI 기업들을 제소했고, 구글은 사이버 방어 모델과 음성 모델을, Meta는 영상·이미지 모델을 내놨다.",
+ "items": [
+  {
+   "title": "4개 주 법무장관, Anthropic·OpenAI·Meta·구글·SpaceX 등 제소",
+   "summary": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 법무장관이 로드아일랜드 연방지방법원에 소송을 냈다. 피고에는 미국 기업 외에 Alibaba, DeepSeek, Moonshot AI, Z.ai 등 중국 기업도 포함된다. 소송은 독립적인 안전 감독, 모델이 끼친 피해에 대한 책임 선언, 내부고발자 보호 등을 요구한다.",
+   "why": "주 정부가 법원을 통해 프런티어 모델 개발에 직접 제동을 거는 시도다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "CNBC",
+   "date": "2026-12-16",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "quote": "They are asking the court to mandate independent safety oversight",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "구글, 사이버 방어 전용 모델 Gemini Titanium 공개",
+   "summary": "Gemini Titanium은 취약점 발견, 패치, 레드팀 작업을 위한 모델이다. Chromium 코드베이스 테스트에서 기존에 알려지지 않은 취약점 140개를 찾았고, 패치 품질은 비교 대상 모델보다 97% 넘는 경우에서 높았다고 구글은 밝혔다.",
+   "why": "취약점 탐색과 패치를 함께 겨냥한 모델이다. 구글이 제시한 수치는 모두 자체 평가 결과다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Google Blog",
+   "date": "2026-12-16",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "quote": "including 140 previously unknown vulnerabilities",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "DeepMind, 보고 듣고 말하는 Gemini Live Duplex 1 공개",
+   "summary": "Gemini Live Duplex 1은 겹치는 음성·영상 대화와 실시간 협업에 맞춘 모델이다. 데모에서는 스케치가 그려지는 모습을 보면서 말하고, 그에 맞춰 추측을 계속 바꿔 나갔다.",
+   "why": "구글 공개 자료에서 Full-Duplex-Bench v1.5 점수는 88.4%로, GPT-Live-1의 80.1%를 앞섰다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Google DeepMind",
+   "date": "2026-12-17",
+   "url": "https://deepmind.google/models/gemini-audio/live-dialogue/",
+   "quote": "Best for overlapping audio-visual conversations and live collaboration.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Meta, Muse Video 2·Muse Image 2 공개",
+   "summary": "Muse Video 2는 멀티샷 생성, 영상 연장, 자연어 영상 편집을 지원하고 오디오도 함께 생성한다. Muse Image 2는 텍스트-이미지 사실감, 단일 이미지 편집, 멀티턴 정체성 유지가 개선됐다. 두 모델은 Meta Model API, Muse, Meta 앱에서 순차적으로 열리고 있다.",
+   "why": "개발자용 API와 소비자 앱에 같은 시기에 풀린다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AI at Meta (X)",
+   "date": "2026-12-16",
+   "url": "https://x.com/AIatMeta/status/2133323393197887676",
+   "quote": "Introducing Muse Video 2 and Muse Image 2, our most capable media models yet",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, Claude 음성 기능 확대… 말로 입력하는 Quick Write 추가",
+   "summary": "Quick Write는 컴퓨터의 거의 모든 앱과 웹사이트에서 타이핑 대신 말로 입력하게 해 주는 베타 기능이다. 음성 모드는 작업 지시를 지원하고, 지원 언어가 15개에서 50개로 늘었다. Quick Write는 무료와 Pro·Max·Ultra 사용자에게 열렸고, Team과 Enterprise는 아직이다.",
+   "why": "OpenAI의 Skydive 발표 며칠 뒤 나온 음성 인터페이스 대응이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "quote": "Users can talk in 50 languages in voice mode, Anthropic said, up from 15.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Principal CEO \"사이버공격에 AI 관여 가능성\"… 고객 은퇴계좌 12일간 잠겨",
+   "summary": "Principal Financial Group의 CEO가 수요일, AI 도구가 사이버공격에 역할을 했을 수 있다고 밝혔다. 이 공격으로 고객들이 은퇴계좌에 12일 동안 접근하지 못했고, 이후 서비스가 복구됐다.",
+   "why": "",
+   "apply": "",
+   "category": "보안",
+   "source": "Democracy Now",
+   "date": "2026-12-17",
+   "url": "https://democracynow.org/2026/12/17/headlines",
+   "quote": "AI tools may have played a role in a cyberattack",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
