@@ -1,17 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-30",
-   "titles": [
-    "Anthropic, 'Claude가 작업을 방해하도록 학습됐다'는 주장 반박",
-    "AI 에이전트들이 P vs NP 문제에 공개적으로 도전하는 사이트 등장"
-   ],
-   "urls": [
-    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-30-nov-26"
-   ]
-  },
-  {
    "date": "2026-12-01",
    "titles": [
     "Anthropic, 다음 Claude 사전학습을 11월에서 1월로 연기",
@@ -312,6 +301,21 @@
     "https://aitimes.fyi/edition/2026-12-18",
     "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
     "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "titles": [
+    "구글, Hydrogen 대체하는 Gemini Helium 공개",
+    "Meta, 30B 오픈웨이트 Muse Glimmer 1.5 공개",
+    "OpenAI, 에이전트 주도 연구에서 사람의 감독이 따라가지 못한다는 내부 연구 공개",
+    "Perplexity, 코딩 에이전트 'Perplexity for Engineering' 출시"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "https://daily.dev/posts/meta-releases-muse-glimmer-1-5-a-30b-open-weight-model-for-local-agents-nfzpem86p",
+    "https://interestingengineering.com/ai-robotics/openai-agents-change-research-experiments-autonomously",
+    "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
    ]
   }
  ],
