@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-19",
+ "headline": "Anthropic은 AI가 만든 생물학 가설에 최대 1억 달러를 걸고 IPO 로드쇼에 들어갔고, Thinking Machines·Mistral·Physical Intelligence의 모델 공개가 이어졌다.",
+ "items": [
+  {
+   "title": "Anthropic, Claude가 만든 생물학 가설 공개… 최대 1억 달러 연구 지원",
+   "summary": "Anthropic이 12월 17일 AI의 도움으로 만든 생물학 가설(conjecture) 목록을 공개 카탈로그로 내놨다. 이 가설을 검증할 연구자에게 최대 1억 달러의 연구비를 지원한다.",
+   "why": "모델이 낸 가설을 사람이 실험으로 검증하는 구조를 연구비로 뒷받침한 사례다.",
+   "apply": "",
+   "category": "모델",
+   "source": "join.dev",
+   "date": "2026-12-17",
+   "url": "https://join.dev/news/ai/2026-12-18/",
+   "quote": "offered up to $100 million in research grants",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Thinking Machines, 실시간 멀티모달 모델 Inkling Interaction 제한 공개",
+   "summary": "Thinking Machines Lab이 실시간 멀티모달 모델 Inkling Interaction의 미국 한정 프리뷰를 시작했다. 듣고 말하면서 영상과 화면 공유 작업을 동시에 처리하며, 처음 선보인 지 약 7개월 만이다.",
+   "why": "음성 대화와 작업 수행을 동시에 하는 상호작용형 모델 경쟁에 또 하나의 주자가 실제 사용 단계로 들어왔다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AI Times (aitimes.fyi)",
+   "date": "2026-12-18",
+   "url": "https://aitimes.fyi/edition/2026-12-18",
+   "quote": "limited U.S. preview of its real-time multimodal AI model, Inkling Interaction",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic, IPO 로드쇼 시작",
+   "summary": "The Neuron의 12월 18일 요약에 따르면 Anthropic이 IPO 로드쇼를 시작했다. 같은 요약은 OpenAI의 분기 매출이 100억 달러에 이른 것으로 보도됐지만 손실도 크다고 전한다.",
+   "why": "프런티어 연구소의 상장 일정이 구체화되고 있다는 신호다. 세부 조건은 이 페이지에 없다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The Neuron",
+   "date": "2026-12-18",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "quote": "Anthropic launched its IPO roadshow",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "트럼프 \"중국에 칩 수출 더 열 의향\"… 시진핑에 전달",
+   "summary": "트럼프 대통령이 시진핑 주석에게 미국이 더 많은 칩을 수출할 용의가 있다고 말했다고 한다.",
+   "why": "엔비디아의 중국향 출하 중단 이후 나온 발언이라 수출 통제 방향을 가늠할 단서다. 세부 조건은 이 페이지에 없다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Kill The AI",
+   "date": "2026-12-18",
+   "url": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
+   "quote": "told China's Xi Jinping the US is willing to export more chips",
+   "importance": 2,
+   "quote_status": "ok"
+  }
+ ]
+}

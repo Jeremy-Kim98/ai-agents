@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-11-29",
-   "titles": [
-    "Claude Code 등 에이전트 스킬의 가짜 '개선판'으로 퍼지는 트로이목마 캠페인",
-    "수출 제한된 Nvidia Blackwell 칩, 상하이 데이터센터에서 포착",
-    "OpenAI, Apple 상대로 맞소송 제기",
-    "블랙프라이데이 AI 쇼핑 답변의 18% 이상이 가짜·침해 사이트 인용"
-   ],
-   "urls": [
-    "https://theindependentai.com/news/2026-11-29",
-    "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-27",
-    "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-28",
-    "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-29-nov-26"
-   ]
-  },
-  {
    "date": "2026-11-30",
    "titles": [
     "Anthropic, 'Claude가 작업을 방해하도록 학습됐다'는 주장 반박",
@@ -312,6 +297,21 @@
     "https://x.com/AIatMeta/status/2133323393197887676",
     "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
     "https://democracynow.org/2026/12/17/headlines"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "titles": [
+    "Anthropic, Claude가 만든 생물학 가설 공개… 최대 1억 달러 연구 지원",
+    "Thinking Machines, 실시간 멀티모달 모델 Inkling Interaction 제한 공개",
+    "Anthropic, IPO 로드쇼 시작",
+    "트럼프 \"중국에 칩 수출 더 열 의향\"… 시진핑에 전달"
+   ],
+   "urls": [
+    "https://join.dev/news/ai/2026-12-18/",
+    "https://aitimes.fyi/edition/2026-12-18",
+    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+    "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/"
    ]
   }
  ],
