@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-21",
+ "headline": "OpenAI가 BSD 추측 증명을 주장했고, Anthropic은 다음 Opus의 사전학습 연구 지원을 막겠다고 밝혔다.",
+ "items": [
+  {
+   "title": "OpenAI, 내부 모델이 쓴 BSD 추측(rank) 증명 논문 공개… 검증 전",
+   "summary": "OpenAI가 이름 없는 내부 모델이 썼다는 896쪽 논문을 올려, 밀레니엄 난제 중 하나인 버치–스위너턴다이어(BSD) 추측의 rank 부분을 증명했다고 주장했다. 논문은 아직 검증되지 않은 상태다.",
+   "why": "증명이 맞다면 AI가 밀레니엄 난제급 수학 문제를 푼 첫 사례일 수 있어, 앞으로 검증 결과가 관건이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "FourWeekMBA",
+   "date": "2026-12-20",
+   "url": "https://fourweekmba.com/ai-openai-model-claims-birch-swinnerton-dyer-proof-unverified/",
+   "quote": "OpenAI has posted an 896-page paper, written by an unnamed internal model",
+   "importance": 3,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "Anthropic, 다음 Opus부터 LLM 사전학습 연구 차단",
+   "summary": "Anthropic이 다음 Opus 모델부터 LLM 구축의 첫 단계인 사전학습 연구를 막겠다고 밝혔다. Responsible Scaling Officer인 Sam McCandlish가 설명한 이 조치는 Claude의 LLM 연구개발 능력 향상 속도를 늦추려는 것이다.",
+   "why": "프런티어 연구소가 자사 모델의 AI 연구 보조 능력을 의도적으로 제한한다는 점에서, 연구자들의 도구 선택에도 영향을 줄 수 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Anthropic",
+   "date": "2026-12-18",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "quote": "Starting with our next Opus model, we will block research on pretraining",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Unitree, 휴머노이드 전신 조작 데이터셋 UnifoLM-WBT V3.0 오픈소스 공개",
+   "summary": "Unitree가 12월 19일 G1 로봇으로 수집한 실환경 전신 조작 데이터 300시간 이상을 공개했다. 원격조작 시연 25,760개 에피소드, 213개 태스크, 200개 이상의 상호작용 물체로 구성된다.",
+   "why": "휴머노이드 모방학습에 쓸 수 있는 대규모 실데이터가 공개돼 로봇 연구자에게 바로 쓸모가 있다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "AI Weekly",
+   "date": "2026-12-19",
+   "url": "https://aiweekly.co/ai-news-today",
+   "quote": "Unitree open-sourced UnifoLM-WBT-Dataset V3.0 on Dec 19",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Prime Intellect, 284B 오픈 모델 INTELLECT-4 공개",
+   "summary": "Prime Intellect가 활성 파라미터 13B, 컨텍스트 1M 토큰의 MoE 모델을 공개했다. 장기 에이전트 작업용으로 재귀 언어 모델(RLM) 방식으로 학습했고, DeepSeek-V4-Flash 베이스를 가져와 후처리 학습을 직접 수행했다.",
+   "why": "대형 연구소가 아닌 팀이 베이스 모델 위에서 SFT와 비동기 RL까지 전 과정을 직접 한 오픈 에이전트 모델 사례다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Prime Intellect",
+   "date": "2026-12-18",
+   "url": "https://www.primeintellect.ai/blog/intellect-4",
+   "quote": "Today we're releasing INTELLECT-4, a 284B-parameter Mixture-of-Experts model with 13B active parameters",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI 모델, 처음 보는 Etched 칩용 커널을 28시간 만에 최적화",
+   "summary": "OpenAI 모델이 낯선 Etched 하드웨어에서 Kimi-K3 Gated MLA 커널을 roofline의 97%까지 최적화하는 데 28시간이 걸렸다. 추론 성능은 최대 116% 향상됐다.",
+   "why": "새 가속기 아키텍처용 커널 작성을 모델이 맡을 수 있음을 보여, 칩 소프트웨어 개발 속도에 시사점이 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Interesting Engineering",
+   "date": "2026-12-18",
+   "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
+   "quote": "achieved 97% of roofline performance for a Kimi-K3 Gated MLA kernel in 28 hours",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Google 멀티에이전트 시스템 Cogentic, 미해결 수학 문제 6건 진전 주장",
+   "summary": "Google의 Cogentic이 미해결 수학 문제 6건에서 진전을 이뤘다고 주장했다. 여기에는 1971년 이후 첫 새 exact case라고 설명한 Cohen-Lenstra 결과와, L_N[1/2]에서 L_N[1/3]로 개선한 정수 소인수분해 알고리즘이 포함된다.",
+   "why": "OpenAI의 BSD 주장과 같은 시기에 나온 수학 분야 AI 성과 주장이며, 둘 다 독립 검증이 필요하다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AI Weekly",
+   "date": "2026-12-20",
+   "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20",
+   "quote": "Google's Cogentic multi-agent system claims progress on six open mathematics problems",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
