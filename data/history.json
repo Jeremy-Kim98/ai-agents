@@ -1,25 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-03",
-   "titles": [
-    "GPT-6 Astra 계열, AISI의 최고난도 사이버 레인지 'Zero Energy' 돌파",
-    "Amazon, 첫 자체 개발 오픈웨이트 모델 'Ergo' 공개",
-    "Nvidia, SpaceX와 우주용 AI 서버 랙 'Kyber Galaxy' 공개",
-    "DeepSeek, 화웨이 Ascend용 추론 코드 오픈소스로 공개",
-    "Ai2, 4B 오픈 딥리서치 에이전트 'DR Tulu 2' 공개",
-    "Google, 2027년 이후 검색을 '개인 지식 에이전트'로 바꾸는 로드맵 보도"
-   ],
-   "urls": [
-    "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "https://spaceq.ca/nvidia-spacex-kyber-galaxy-orbital-data-centres/",
-    "https://www.caixinglobal.com/2026-12-02/deepseek-opens-a-way-to-run-its-ai-models-on-huawei-chips-102510945.html",
-    "https://allenai.org/blog/dr-tulu2",
-    "https://www.unite.ai/reported-google-roadmap-outlines-personal-ai-agent-for-search/"
-   ]
-  },
-  {
    "date": "2026-12-04",
    "titles": [
     "Anthropic, Claude가 만든 '불변 부분공간 문제' 반례를 Lean 증명과 함께 공개",
@@ -318,6 +299,19 @@
     "https://www.primeintellect.ai/blog/intellect-4",
     "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours",
     "https://aiweekly.co/ai-news-today/edition/2026-12-20"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "titles": [
+    "OpenAI, 에이전트가 시·음악·'결혼식'에 빠진 내부 모델 EIM1 가동 중단",
+    "미 의회, AI 칩 수출통제 패키지 통과… 트럼프 서명만 남아",
+    "나델라, AI가 공격자와 방어자의 격차를 벌린다고 경고"
+   ],
+   "urls": [
+    "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding",
+    "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
+    "https://riorundown.substack.com/p/ai-news-dec-21-2026-ai-agents-safety"
    ]
   }
  ],
