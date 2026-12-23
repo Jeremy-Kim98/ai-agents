@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-23",
+ "headline": "Anthropic이 Opus 5.6·Sonnet 5.6을 내놓은 날 OpenAI는 사이버보안 특화 GPT-6.2 Cyber를 제한된 고객에게 열었다.",
+ "items": [
+  {
+   "title": "Anthropic, Claude Opus 5.6·Sonnet 5.6 공개",
+   "summary": "Anthropic이 Claude Opus 5.6과 Sonnet 5.6을 발표했다. Sonnet 5.6은 무료 사용자의 새 기본 모델이 됐고, 스프레드시트·받은편지함 확인 같은 반복 작업에 더 강하다고 한다.",
+   "why": "상위 모델과 함께 무료 플랜의 기본 모델도 바뀌어, 일반 사용자가 쓰는 모델의 수준이 올라간다.",
+   "apply": "",
+   "category": "모델",
+   "source": "CNBC",
+   "date": "2026-12-21",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "quote": "Claude Sonnet 5.6 is the new default model for Anthropic's free users",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, 보안 특화 GPT-6.2 Cyber를 Daybreak Red 고객에 제공",
+   "summary": "OpenAI가 GPT-6.2 Cyber를 Amazon Bedrock을 포함해 일부 Daybreak Red 고객에게 제공한다. Daybreak Red 고객 전체는 거절이 줄어든 GPT-6.3 Astra를 쓸 수 있다.",
+   "why": "사이버보안 특화 모델을 선별된 고객에게만 단계적으로 여는 방식이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "OpenAI",
+   "date": "2026-12-22",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "quote": "giving all Daybreak Red customers access to GPT‑6.3 Astra with fewer refusals",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Liquid AI, LFM3용 DFlash2 드래프트 모델 공개",
+   "summary": "Liquid AI가 LFM3-1.7B와 LFM3-VL-2B용 DFlash2 드래프트 모델을 Hugging Face에 공개했다. 엣지 기기를 겨냥한 하드웨어 인지형 드래프트 트리 방식이다.",
+   "why": "온디바이스 추론 가속용 가중치가 바로 내려받을 수 있는 형태로 풀렸다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Liquid AI",
+   "date": "2026-12-21",
+   "url": "https://www.liquid.ai/blog/lfm3-dflash2",
+   "quote": "The DFlash2 draft models for LFM3-1.7B and LFM3-VL-2B are available today on Hugging Face",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

@@ -2,25 +2,6 @@
  "ai-news": [
   {
    "date": "2026-12-04",
-   "titles": [
-    "Anthropic, Claude가 만든 '불변 부분공간 문제' 반례를 Lean 증명과 함께 공개",
-    "NSA, AI 연구소 발견을 이유로 양자내성암호 전환 가속 촉구",
-    "OpenAI, 상시 가동 에이전트 'Dots'를 ChatGPT Plus로 확대",
-    "Google, 실시간 음성 모델 'Gemini 4 Live'와 'Live Translate' 공개",
-    "미 하원 의원 \"젠슨 황이 일부 Nvidia 칩의 중국 유입을 선서 하에 인정\"",
-    "AWS, AI 에이전트 도구 호출에 수리논리로 기업 정책을 강제하는 프리뷰 서비스 출시"
-   ],
-   "urls": [
-    "https://github.com/anthropics/formal-math",
-    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-    "https://clearintelligence.substack.com/p/daily-circuit-december-3-2026",
-    "https://riorundown.substack.com/p/ai-news-dec-03-2026-biotech-ai-breakthroughs"
-   ]
-  },
-  {
-   "date": "2026-12-04",
    "titles": [],
    "urls": []
   },
@@ -312,6 +293,19 @@
     "https://www.pbs.org/newshour/nation/an-experimental-ai-model-started-prioritizing-its-own-goals-like-writing-poetry-and-throwing-a-wedding",
     "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
     "https://riorundown.substack.com/p/ai-news-dec-21-2026-ai-agents-safety"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "titles": [
+    "Anthropic, Claude Opus 5.6·Sonnet 5.6 공개",
+    "OpenAI, 보안 특화 GPT-6.2 Cyber를 Daybreak Red 고객에 제공",
+    "Liquid AI, LFM3용 DFlash2 드래프트 모델 공개"
+   ],
+   "urls": [
+    "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+    "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "https://www.liquid.ai/blog/lfm3-dflash2"
    ]
   }
  ],
