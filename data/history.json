@@ -549,6 +549,23 @@
    "date": "2026-12-19",
    "titles": [],
    "urls": []
+  },
+  {
+   "date": "2026-12-23",
+   "titles": [
+    "Isaac Lab v3.1.0 안정판 릴리스",
+    "Physical Intelligence, 행동 중심 사전학습 모델 π₁ 공개",
+    "Embodied Studio: 에이전트가 과제를 자동 생성하는 로봇 벤치마크",
+    "VLA 대형 모델 시장 리포트: 32B→3.6B MoE 증류와 80ms 미만 지연",
+    "삼성 첫 휴머노이드, CES 2027 공개설 (미확인 보도)"
+   ],
+   "urls": [
+    "https://releasealert.dev/github/isaac-sim/IsaacLab",
+    "https://www.pi.website/",
+    "https://arxiv.org/pdf/2612.33569",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426018/28124/en/vla-large-models-in-automobiles-and-robots-report-2026-hybrid-architectures-world-models-and-reinforcement-learning-advance-l3-driving-profiling-li-auto-xpeng-nvidia-other-key-play.html",
+    "https://stupiddope.com/2026/12/samsung-humanoid-robot-reported-ces-2027/"
+   ]
   }
  ]
 }

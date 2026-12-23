@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-23",
+ "headline": "시뮬레이션 쪽에서는 Isaac Lab 3.1.0 릴리스와 에이전트 기반 과제 자동 생성 벤치마크가 나왔고, 로봇 모델 쪽에서는 PI의 π₁이 행동을 사전학습 단계부터 하나의 모달리티로 다루는 방식을 내놓았다.",
+ "items": [
+  {
+   "title": "Isaac Lab v3.1.0 안정판 릴리스",
+   "summary": "isaac-sim/IsaacLab 저장소에 v3.1.0 안정판이 2026-12-19에 올라왔다. 직전 안정판은 10월 19일의 v3.0.0이다. 이번 릴리스의 변경 내용은 확인하지 못했다.",
+   "why": "Isaac Lab 3.0 GA는 비전 정책 배포용 LEAPP 내보내기 확장과 관측 지연·시간 순서 히스토리 설정 같은 기능을 담았고, 3.1.0은 그 위의 첫 마이너 업데이트다.",
+   "apply": "가상환경 구축과 과제 학습에 직접 쓰는 시뮬레이터라 버전을 올리기 전에 릴리스 노트에서 API 변경과 RL 워크플로 변경을 확인해야 한다. 변경 내용은 이 조사에서 확인하지 못했으므로 노트를 직접 읽어야 한다.",
+   "category": "시뮬레이션",
+   "source": "releasealert.dev (GitHub isaac-sim/IsaacLab 릴리스 추적)",
+   "date": "2026-12-19",
+   "url": "https://releasealert.dev/github/isaac-sim/IsaacLab",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Physical Intelligence, 행동 중심 사전학습 모델 π₁ 공개",
+   "summary": "PI가 12월 16일에 π₁을 발표했다. 행동을 언어·이미지·영상과 같은 층위의 모달리티로 사전학습 단계부터 다루며, 장기 과제 추론과 정밀 조작을 겨냥한다. 2차 보도에 따르면 백본은 8B급 Qwen 계열이고 API로만 제공되며 가중치는 공개되지 않았다.",
+   "why": "VLM을 먼저 만들고 행동을 나중에 붙이던 방식에서 벗어나 사전학습 단계에서 행동을 함께 다룬다는 점에서 π₀ 계열과 다르다. 2차 보도에서는 데모가 환경 내부 데이터에 의존한다는 비판도 있었다.",
+   "apply": "사람/로봇 역할 분담 연구에서 재현 가능한 기준선으로 쓰기는 어렵다. 가중치가 비공개라 직접 파인튜닝이 불가능하기 때문이다. 어떤 과제에 환경 내 시연이 필요한지를 가르는 근거로는 참고할 만하다.",
+   "category": "로봇모델",
+   "source": "Physical Intelligence (pi.website)",
+   "date": "2026-12-16",
+   "url": "https://www.pi.website/",
+   "quote": "Action-native pre-training for long-horizon reasoning and dexterous control",
+   "importance": 2,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "Embodied Studio: 에이전트가 과제를 자동 생성하는 로봇 벤치마크",
+   "summary": "arXiv에 12월 20일 올라온 논문이다. 저작 에이전트가 장면, 물리 메커니즘, 로봇 제어, 채점 함수까지 과제의 모든 구성요소를 만들어 낸다. 이를 이용해 40개 과제로 이뤄진 RoboCha-40 벤치마크를 구성했다.",
+   "why": "벤치마크 과제를 사람이 손으로 짜지 않고 능력 단위로 설계해 자동 생성하며, 승인된 과제는 평가용 패키지와 변형 과제의 시작점으로 내보낸다.",
+   "apply": "시뮬레이션 과제를 자동 생성하고 채점 함수까지 만드는 구조를 참고할 수 있다. 과제별로 로봇 자가학습이 가능한지, 시연이 필요한지를 가르는 실험을 설계하는 데 쓸 만하다. 논문 대상은 로봇 사용 에이전트 평가여서 정책 학습 파이프라인에 그대로 쓰기는 어렵다.",
+   "category": "시뮬레이션",
+   "source": "arXiv",
+   "date": "2026-12-20",
+   "url": "https://arxiv.org/pdf/2612.33569",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "VLA 대형 모델 시장 리포트: 32B→3.6B MoE 증류와 80ms 미만 지연",
+   "summary": "12월 22일 보도자료 형태의 시장 리포트다. 차량·로봇용 VLA가 3.6B부터 40B 규모까지 있고, Li Auto는 32B MindVLA를 3.6B MoE로 증류했다고 정리한다. 최대 2,000TOPS 플랫폼에서 80ms 미만 지연을 내는 시스템도 있다고 한다.",
+   "why": "대형 VLA를 증류해 온보드 규모로 줄이는 흐름과 월드 모델·강화학습 결합 구성이 업계 표준 구성으로 자리 잡는다는 점을 보여 준다. 다만 유료 리서치 요약이고 주로 자율주행 쪽이어서 검증 가능한 1차 수치는 아니다.",
+   "apply": "직접 연관 낮음. 자율주행 중심의 2차 자료라 시연 수집이나 시뮬레이션 학습에는 쓸 수 없다. 배포·추론 단계에서 증류 모델 크기와 지연 목표를 잡을 때 동향 참고로만 쓴다.",
+   "category": "엣지AI",
+   "source": "GlobeNewswire",
+   "date": "2026-12-22",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3426018/28124/en/vla-large-models-in-automobiles-and-robots-report-2026-hybrid-architectures-world-models-and-reinforcement-learning-advance-l3-driving-profiling-li-auto-xpeng-nvidia-other-key-play.html",
+   "quote": "",
+   "importance": 1,
+   "quote_status": "none"
+  },
+  {
+   "title": "삼성 첫 휴머노이드, CES 2027 공개설 (미확인 보도)",
+   "summary": "삼성 이사회가 11월 26일 90분짜리 시연을 본 뒤 CES 2027 공개를 승인했다는 보도다. 공장용이고 손에 모터가 약 40개 들어간다는 소문이다. 삼성은 아직 확인하지 않았다.",
+   "why": "손 자유도를 앞세운 공장용 휴머노이드가 CES에 대거 등장할 전망이라는 흐름을 보여 준다. 다만 기술 사양은 전부 미확인이다.",
+   "apply": "직접 연관 낮음. 기술 정보가 없는 루머 단계다. 공식 발표가 나오면 손 원격조작이나 시연 인터페이스 지원 여부만 확인하면 된다.",
+   "category": "로봇모델",
+   "source": "stupiddope.com",
+   "date": "2026-12-23",
+   "url": "https://stupiddope.com/2026/12/samsung-humanoid-robot-reported-ces-2027/",
+   "quote": "Samsung has not commented.",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}

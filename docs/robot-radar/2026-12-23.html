@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>로봇+AI 레이더 2026-12-23</title>
+<meta property="og:title" content="로봇+AI 레이더 2026-12-23">
+<meta property="og:description" content="시뮬레이션 쪽에서는 Isaac Lab 3.1.0 릴리스와 에이전트 기반 과제 자동 생성 벤치마크가 나왔고, 로봇 모델 쪽에서는 PI의 π₁이 행동을 사전학습 단계부터 하나의 모달리티로 다루는 방식을 내놓았다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:#F8FAFB; --ink:#1D2B3A; --pencil:#2F5D8C; --graphite:#5E6873;
+  --rule:#DCE3E9; --marker:#FFE36E; --ok:#2E7D4F; --grid:rgba(47,93,140,.07); color-scheme:light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#121A22; --ink:#E4EAF0; --pencil:#8DB6E2; --graphite:#9AA6B2;
+          --rule:#2A3644; --marker:#6B5A12; --ok:#7CC79A; --grid:rgba(141,182,226,.06); color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+html {
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; min-height:100%;
+}
+body {
+  margin:0; color:var(--ink); background:transparent;
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px; line-height:1.7; word-break:keep-all; overflow-wrap:anywhere;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+main { max-width:42rem; margin:0 auto; padding:2.75rem 1.25rem 4rem; }
+.kind { color:var(--pencil); font-weight:600; margin:0; }
+h1 { font-family:"Gowun Batang",serif; font-size:2.4rem; line-height:1.2; margin:.15rem 0 0; }
+.verdict { border-left:3px solid var(--pencil); padding:.1rem 0 .1rem 1rem; margin:1.6rem 0 2.4rem; font-size:1.05rem; }
+h3.group { font-size:.95rem; color:var(--graphite); font-weight:600; margin:2.2rem 0 .2rem; }
+article { padding:1.3rem 0; border-top:1px solid var(--rule); }
+article h2 { font-size:1.12rem; line-height:1.5; margin:0 0 .35rem; }
+article h2 a { color:inherit; text-decoration-color:var(--pencil); text-underline-offset:4px; }
+article.hot h2 a { background:linear-gradient(transparent 58%,var(--marker) 58%); }
+.src { font-size:.85rem; color:var(--graphite); margin:0 0 .5rem; }
+p { margin:.35rem 0; }
+.why { color:var(--graphite); }
+.apply { margin-top:.75rem; padding:.6rem .85rem; border:1px dashed var(--pencil); border-radius:4px; }
+.apply strong { color:var(--pencil); }
+blockquote { margin:.7rem 0 0; padding:0 0 0 .9rem; border-left:2px solid var(--rule); font-size:.92rem; }
+blockquote small { display:block; color:var(--graphite); font-size:.8rem; }
+blockquote small.ok { color:var(--ok); }
+.empty { color:var(--graphite); }
+footer { margin-top:2.75rem; font-size:.85rem; color:var(--graphite); }
+footer p { margin:.15rem 0; }
+a { color:var(--pencil); }
+a:focus-visible { outline:2px solid var(--pencil); outline-offset:2px; }
+h2.series { font-family:"Gowun Batang",serif; font-size:1.5rem; margin:2.6rem 0 0; }
+h3.month { font-size:.9rem; color:var(--graphite); font-weight:600; margin:1.2rem 0 .2rem; }
+ul.archive { list-style:none; padding:0; margin:0; }
+ul.archive li { padding:.5rem 0; border-top:1px solid var(--rule); }
+</style>
+</head>
+<body><main>
+<p class="kind">로봇+AI 레이더</p><h1>12월 23일 수요일</h1><p class="verdict">시뮬레이션 쪽에서는 Isaac Lab 3.1.0 릴리스와 에이전트 기반 과제 자동 생성 벤치마크가 나왔고, 로봇 모델 쪽에서는 PI의 π₁이 행동을 사전학습 단계부터 하나의 모달리티로 다루는 방식을 내놓았다.</p><article>
+<h2><a href="https://releasealert.dev/github/isaac-sim/IsaacLab" target="_blank" rel="noopener">Isaac Lab v3.1.0 안정판 릴리스</a></h2>
+<p class="src">시뮬레이션 / releasealert.dev (GitHub isaac-sim/IsaacLab 릴리스 추적) / 2026-12-19</p>
+<p>isaac-sim/IsaacLab 저장소에 v3.1.0 안정판이 2026-12-19에 올라왔다. 직전 안정판은 10월 19일의 v3.0.0이다. 이번 릴리스의 변경 내용은 확인하지 못했다.</p>
+<p class="why">Isaac Lab 3.0 GA는 비전 정책 배포용 LEAPP 내보내기 확장과 관측 지연·시간 순서 히스토리 설정 같은 기능을 담았고, 3.1.0은 그 위의 첫 마이너 업데이트다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>가상환경 구축과 과제 학습에 직접 쓰는 시뮬레이터라 버전을 올리기 전에 릴리스 노트에서 API 변경과 RL 워크플로 변경을 확인해야 한다. 변경 내용은 이 조사에서 확인하지 못했으므로 노트를 직접 읽어야 한다.</div>
+</article>
+<article>
+<h2><a href="https://www.pi.website/" target="_blank" rel="noopener">Physical Intelligence, 행동 중심 사전학습 모델 π₁ 공개</a></h2>
+<p class="src">로봇모델 / Physical Intelligence (pi.website) / 2026-12-16</p>
+<p>PI가 12월 16일에 π₁을 발표했다. 행동을 언어·이미지·영상과 같은 층위의 모달리티로 사전학습 단계부터 다루며, 장기 과제 추론과 정밀 조작을 겨냥한다. 2차 보도에 따르면 백본은 8B급 Qwen 계열이고 API로만 제공되며 가중치는 공개되지 않았다.</p>
+<p class="why">VLM을 먼저 만들고 행동을 나중에 붙이던 방식에서 벗어나 사전학습 단계에서 행동을 함께 다룬다는 점에서 π₀ 계열과 다르다. 2차 보도에서는 데모가 환경 내부 데이터에 의존한다는 비판도 있었다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>사람/로봇 역할 분담 연구에서 재현 가능한 기준선으로 쓰기는 어렵다. 가중치가 비공개라 직접 파인튜닝이 불가능하기 때문이다. 어떤 과제에 환경 내 시연이 필요한지를 가르는 근거로는 참고할 만하다.</div>
+<blockquote>“Action-native pre-training for long-horizon reasoning and dexterous control”<small class="">사이트 접근 제한으로 자동 확인을 못 했습니다. 링크에서 직접 확인하세요</small></blockquote>
+</article>
+<article>
+<h2><a href="https://arxiv.org/pdf/2612.33569" target="_blank" rel="noopener">Embodied Studio: 에이전트가 과제를 자동 생성하는 로봇 벤치마크</a></h2>
+<p class="src">시뮬레이션 / arXiv / 2026-12-20</p>
+<p>arXiv에 12월 20일 올라온 논문이다. 저작 에이전트가 장면, 물리 메커니즘, 로봇 제어, 채점 함수까지 과제의 모든 구성요소를 만들어 낸다. 이를 이용해 40개 과제로 이뤄진 RoboCha-40 벤치마크를 구성했다.</p>
+<p class="why">벤치마크 과제를 사람이 손으로 짜지 않고 능력 단위로 설계해 자동 생성하며, 승인된 과제는 평가용 패키지와 변형 과제의 시작점으로 내보낸다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시뮬레이션 과제를 자동 생성하고 채점 함수까지 만드는 구조를 참고할 수 있다. 과제별로 로봇 자가학습이 가능한지, 시연이 필요한지를 가르는 실험을 설계하는 데 쓸 만하다. 논문 대상은 로봇 사용 에이전트 평가여서 정책 학습 파이프라인에 그대로 쓰기는 어렵다.</div>
+</article>
+<article>
+<h2><a href="https://www.globenewswire.com/news-release/2026/12/22/3426018/28124/en/vla-large-models-in-automobiles-and-robots-report-2026-hybrid-architectures-world-models-and-reinforcement-learning-advance-l3-driving-profiling-li-auto-xpeng-nvidia-other-key-play.html" target="_blank" rel="noopener">VLA 대형 모델 시장 리포트: 32B→3.6B MoE 증류와 80ms 미만 지연</a></h2>
+<p class="src">엣지AI / GlobeNewswire / 2026-12-22</p>
+<p>12월 22일 보도자료 형태의 시장 리포트다. 차량·로봇용 VLA가 3.6B부터 40B 규모까지 있고, Li Auto는 32B MindVLA를 3.6B MoE로 증류했다고 정리한다. 최대 2,000TOPS 플랫폼에서 80ms 미만 지연을 내는 시스템도 있다고 한다.</p>
+<p class="why">대형 VLA를 증류해 온보드 규모로 줄이는 흐름과 월드 모델·강화학습 결합 구성이 업계 표준 구성으로 자리 잡는다는 점을 보여 준다. 다만 유료 리서치 요약이고 주로 자율주행 쪽이어서 검증 가능한 1차 수치는 아니다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 자율주행 중심의 2차 자료라 시연 수집이나 시뮬레이션 학습에는 쓸 수 없다. 배포·추론 단계에서 증류 모델 크기와 지연 목표를 잡을 때 동향 참고로만 쓴다.</div>
+</article>
+<article>
+<h2><a href="https://stupiddope.com/2026/12/samsung-humanoid-robot-reported-ces-2027/" target="_blank" rel="noopener">삼성 첫 휴머노이드, CES 2027 공개설 (미확인 보도)</a></h2>
+<p class="src">로봇모델 / stupiddope.com / 2026-12-23</p>
+<p>삼성 이사회가 11월 26일 90분짜리 시연을 본 뒤 CES 2027 공개를 승인했다는 보도다. 공장용이고 손에 모터가 약 40개 들어간다는 소문이다. 삼성은 아직 확인하지 않았다.</p>
+<p class="why">손 자유도를 앞세운 공장용 휴머노이드가 CES에 대거 등장할 전망이라는 흐름을 보여 준다. 다만 기술 사양은 전부 미확인이다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 기술 정보가 없는 루머 단계다. 공식 발표가 나오면 손 원격조작이나 시연 인터페이스 지원 여부만 확인하면 된다.</div>
+<blockquote>“Samsung has not commented.”<small class="">사이트 접근 제한으로 자동 확인을 못 했습니다. 링크에서 직접 확인하세요</small></blockquote>
+</article><footer><p>이번 실행 비용 약 $0.62, 이번 달 누적 약 $15.83</p><p><a href="../index.html">지난 리포트 모아보기</a></p></footer>
+</main></body></html>
