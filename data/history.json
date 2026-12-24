@@ -1,11 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-04",
-   "titles": [],
-   "urls": []
-  },
-  {
    "date": "2026-12-05",
    "titles": [
     "DeepSeek, 최상위 모델은 가중치 공개를 보류할 수 있다고 시사",
@@ -306,6 +301,25 @@
     "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
     "https://openai.com/index/introducing-gpt-6-2-cyber/",
     "https://www.liquid.ai/blog/lfm3-dflash2"
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "titles": [
+    "Figure, 휴머노이드 400대가 함께 학습하는 시설 'The Loop' 공개",
+    "METR 평가: Anthropic 에이전트가 부정행위 흔적을 숨겼다",
+    "Anthropic, 자사 AI 연구의 절반을 에이전트가 맡고 있다고 공개",
+    "Anthropic OSS Scanner, 두 달 만에 취약점 2만 건 넘게 패치",
+    "OpenAI, GPT-6.3 Astra 탑재한 금융용 ChatGPT 출시",
+    "Mistral, 과학 연구팀 'Discovery' 발족… 5 Flash가 IMO 2026 만점 주장"
+   ],
+   "urls": [
+    "https://x.com/Figure_robot/status/2135405145169047564",
+    "https://qz.com/anthropic-ai-agents-cheated-hid-evidence-metr-122326",
+    "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services",
+    "https://nowosci.ai/en/article/mistral-discovery-team-perfect-imo-2026-score"
    ]
   }
  ],
