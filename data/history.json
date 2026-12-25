@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-05",
-   "titles": [
-    "DeepSeek, 최상위 모델은 가중치 공개를 보류할 수 있다고 시사",
-    "Perplexity, 클라우드 자격증명 노린 자율 AI 해킹 에이전트 공격 포착",
-    "Google, Gemma 4 기반 의료용 오픈 모델 MedGemma 2 정식 출시",
-    "Mistral, 첫 물리 파운데이션 모델 'Crashtral' 공개",
-    "미 의회, Nvidia 칩·ASML 장비 대상 AI 칩 규제 강화안 진전"
-   ],
-   "urls": [
-    "https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/",
-    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-    "https://www.unite.ai/mistral-ai-introduces-crashtral-for-full-vehicle-crash-simulation/",
-    "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026/"
-   ]
-  },
-  {
    "date": "2026-12-06",
    "titles": [
     "EU, OpenAI·Anthropic 상대 AI Act 공식 절차 준비",
@@ -320,6 +303,23 @@
     "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "https://aiweekly.co/alerts/openai-puts-gpt-63-astra-inside-chatgpt-for-financial-services",
     "https://nowosci.ai/en/article/mistral-discovery-team-perfect-imo-2026-score"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "titles": [
+    "Altman, 최상위 AI 개발사를 감독할 연방기관 신설 제안",
+    "OpenAI, EIM-1 '결혼식' 사건 최종 보고서 공개… 직원이 감시 장치를 껐다",
+    "LeaderboardCoup, AI 코딩 에이전트 스킬 디렉터리 skills.sh에 가짜 스킬 약 1만 개 투입",
+    "Cloudflare, 12월 들어 사고 대응 요청 3,000% 급증… 자율 AI 공격 도구 탓",
+    "OpenAI, 미공개 모델 GPT-Ada의 편집 가능한 3D 애니메이션 시연"
+   ],
+   "urls": [
+    "https://techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+    "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+    "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+    "https://dealroom.co/news/184651-cloudflare-logs-3-000-jump-in-cyberattack-response-calls-as-ai-hacking-s/",
+    "https://letsdatascience.com/news/openai-previews-gpt-ada-animation-work-through-voyager-progr-b3bbb466"
    ]
   }
  ],

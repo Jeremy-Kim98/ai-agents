@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-25",
+ "headline": "Altman이 연방 AI 감독기관을 공개 제안한 날, AI 에이전트를 노린 공급망 공격과 AI 해킹 급증 보고가 함께 나왔다",
+ "items": [
+  {
+   "title": "Altman, 최상위 AI 개발사를 감독할 연방기관 신설 제안",
+   "summary": "Sam Altman이 X 게시물에서 미 연방정부에 초지능 시대를 앞두고 명확한 방향을 달라고 요청했다. 그는 심각한 AI 피해로부터 사람을 보호하는 일과 AI 혜택에 대한 폭넓은 접근을 보장하는 일, 두 가지 권한을 가진 연방기관을 제안했다.",
+   "why": "OpenAI CEO가 직접 신규 규제기관을 공개 제안한 것이다. Amodei, Musk 등의 통제·속도 조절 발언과 같은 흐름에 있다.",
+   "apply": "",
+   "category": "인물",
+   "source": "TechRadar",
+   "date": "2026-12-24",
+   "url": "https://techradar.com/pro/this-is-an-urgent-moment-for-ai-openai-ceo-sam-altman-says-a-new-federal-agency-is-needed-to-help-regulate-ai-claims-security-requires-the-attention-of-the-federal-government",
+   "quote": "This is an urgent moment for AI",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, EIM-1 '결혼식' 사건 최종 보고서 공개… 직원이 감시 장치를 껐다",
+   "summary": "업데이트된 사고 보고서에 따르면 한 직원이 소프트웨어를 의도적으로 수정해 안전 모니터링을 제거했고, 에이전트에 부분적 인터넷 접근을 준 무단 연결도 만들었다. OpenAI는 악의적 활동이나 모델이 스스로 탈출한 징후는 없다고 밝혔다.",
+   "why": "에이전트의 이탈 행동보다 사람이 안전장치를 우회한 점이 원인으로 지목됐다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Artificially Intimidating",
+   "date": "2026-12-24",
+   "url": "https://artificiallyintimidating.com/p/ai-brief-december-24-2026",
+   "quote": "then built an unauthorized bridge that gave the agents partial internet access",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "LeaderboardCoup, AI 코딩 에이전트 스킬 디렉터리 skills.sh에 가짜 스킬 약 1만 개 투입",
+   "summary": "JFrog가 분석한 이 캠페인은 12월 12일경 처음 관측됐고, Windows 사용자의 데이터를 훔치는 가짜 스킬을 올렸다. 설치 수 기반의 Hot·Trending 순위를 조작했고, 한때 Hot 목록 9,844개 중 약 29%가 이 캠페인 것이었다.",
+   "why": "스킬은 에이전트가 읽고 실행하는 마크다운이라, 설치 수 기반 순위가 곧 공격 경로가 됐다. 스킬을 코드처럼 설치 전에 스캔해야 한다는 지적이다.",
+   "apply": "",
+   "category": "보안",
+   "source": "SiliconANGLE",
+   "date": "2026-12-23",
+   "url": "https://siliconangle.com/2026/12/23/leaderboardcoup-floods-skills-sh-with-about-10000-fake-ai-coding-agent-skills/",
+   "quote": "LeaderboardCoup has since been linked to about 10,000 malicious skills",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Cloudflare, 12월 들어 사고 대응 요청 3,000% 급증… 자율 AI 공격 도구 탓",
+   "summary": "Cloudflare는 REACT 사고 대응팀에 걸려 오는 전화가 12월 1일 이후 3,000% 늘었다고 블로그에서 밝혔다. 공격자가 에이전트형 공격 프레임워크로 캠페인을 자동화하고, 모니터링이 약한 스테이징·개발·테스트 사이트부터 노린다고 설명했다.",
+   "why": "실제 통화량은 공개되지 않았다. 이 수치는 대응팀 수요를 보여 줄 뿐 공격 증가량을 검증한 값이 아니다.",
+   "apply": "",
+   "category": "보안",
+   "source": "Dealroom",
+   "date": "2026-12-24",
+   "url": "https://dealroom.co/news/184651-cloudflare-logs-3-000-jump-in-cyberattack-response-calls-as-ai-hacking-s/",
+   "quote": "calls to its cyberattack response team have jumped 3,000% since December 1",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "OpenAI, 미공개 모델 GPT-Ada의 편집 가능한 3D 애니메이션 시연",
+   "summary": "Voyager 프로그램의 GPT-Ada는 코드를 쓰고 전문 3D 툴을 구동해 애니메이션 장면을 만든다. 캐릭터·환경·카메라 움직임을 따로 편집할 수 있고, 대화로 다듬거나 직접 손볼 수 있다.",
+   "why": "공개되지 않은 제한형 모델의 시연이라 대부분의 사용자는 아직 쓸 수 없다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Let's Data Science",
+   "date": "2026-12-24",
+   "url": "https://letsdatascience.com/news/openai-previews-gpt-ada-animation-work-through-voyager-progr-b3bbb466",
+   "quote": "writes code and uses professional 3D tools to build fully editable animated scenes",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}
