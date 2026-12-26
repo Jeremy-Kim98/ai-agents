@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>로봇+AI 레이더 2026-12-26</title>
+<meta property="og:title" content="로봇+AI 레이더 2026-12-26">
+<meta property="og:description" content="연말 4일간 새 모델 발표는 드물었고, 시뮬레이터·XR 시연 수집·엣지 배포 도구가 정비되는 흐름이 뚜렷했다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper:#F8FAFB; --ink:#1D2B3A; --pencil:#2F5D8C; --graphite:#5E6873;
+  --rule:#DCE3E9; --marker:#FFE36E; --ok:#2E7D4F; --grid:rgba(47,93,140,.07); color-scheme:light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#121A22; --ink:#E4EAF0; --pencil:#8DB6E2; --graphite:#9AA6B2;
+          --rule:#2A3644; --marker:#6B5A12; --ok:#7CC79A; --grid:rgba(141,182,226,.06); color-scheme:dark; }
+}
+* { box-sizing:border-box; }
+html {
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),
+                   linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px; min-height:100%;
+}
+body {
+  margin:0; color:var(--ink); background:transparent;
+  font-family:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px; line-height:1.7; word-break:keep-all; overflow-wrap:anywhere;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+main { max-width:42rem; margin:0 auto; padding:2.75rem 1.25rem 4rem; }
+.kind { color:var(--pencil); font-weight:600; margin:0; }
+h1 { font-family:"Gowun Batang",serif; font-size:2.4rem; line-height:1.2; margin:.15rem 0 0; }
+.verdict { border-left:3px solid var(--pencil); padding:.1rem 0 .1rem 1rem; margin:1.6rem 0 2.4rem; font-size:1.05rem; }
+h3.group { font-size:.95rem; color:var(--graphite); font-weight:600; margin:2.2rem 0 .2rem; }
+article { padding:1.3rem 0; border-top:1px solid var(--rule); }
+article h2 { font-size:1.12rem; line-height:1.5; margin:0 0 .35rem; }
+article h2 a { color:inherit; text-decoration-color:var(--pencil); text-underline-offset:4px; }
+article.hot h2 a { background:linear-gradient(transparent 58%,var(--marker) 58%); }
+.src { font-size:.85rem; color:var(--graphite); margin:0 0 .5rem; }
+p { margin:.35rem 0; }
+.why { color:var(--graphite); }
+.apply { margin-top:.75rem; padding:.6rem .85rem; border:1px dashed var(--pencil); border-radius:4px; }
+.apply strong { color:var(--pencil); }
+blockquote { margin:.7rem 0 0; padding:0 0 0 .9rem; border-left:2px solid var(--rule); font-size:.92rem; }
+blockquote small { display:block; color:var(--graphite); font-size:.8rem; }
+blockquote small.ok { color:var(--ok); }
+.empty { color:var(--graphite); }
+footer { margin-top:2.75rem; font-size:.85rem; color:var(--graphite); }
+footer p { margin:.15rem 0; }
+a { color:var(--pencil); }
+a:focus-visible { outline:2px solid var(--pencil); outline-offset:2px; }
+h2.series { font-family:"Gowun Batang",serif; font-size:1.5rem; margin:2.6rem 0 0; }
+h3.month { font-size:.9rem; color:var(--graphite); font-weight:600; margin:1.2rem 0 .2rem; }
+ul.archive { list-style:none; padding:0; margin:0; }
+ul.archive li { padding:.5rem 0; border-top:1px solid var(--rule); }
+</style>
+</head>
+<body><main>
+<p class="kind">로봇+AI 레이더</p><h1>12월 26일 토요일</h1><p class="verdict">연말 4일간 새 모델 발표는 드물었고, 시뮬레이터·XR 시연 수집·엣지 배포 도구가 정비되는 흐름이 뚜렷했다.</p><h3 class="group">꼭 볼 것</h3>
+<article class="hot">
+<h2><a href="https://arxiv.org/abs/2612.21978" target="_blank" rel="noopener">SoloXR: 휴머노이드 데이터 수집용 오픈소스 XR 원격조작 파이프라인</a></h2>
+<p class="src">오픈소스 / arXiv / 2026-12-14</p>
+<p>XR 헤드셋 기반 온보드 데이터 수집 파이프라인으로, 컨트롤러·머리 제스처 에피소드 명령과 충돌 인지 리셋을 제공한다. 900개 에피소드 모두에서 테이블 충돌을 피했고, 새 그리퍼 과제를 첫 시연부터 학습·배포까지 3시간 미만에 끝냈다고 보고한다.</p>
+<p class="why">원격조작을 에피소드 단위 수집 워크플로(리셋·종료 명령)로 묶어, 시연 수집의 병목인 사람 개입 시간을 줄인다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시연 데이터 수집 단계에 직접 쓸 수 있다. 헤드셋 제스처 기반 에피소드 제어와 충돌 인지 리셋을 VR 인터페이스 설계에 참고하고, 과제별 &#x27;시연 소요 시간&#x27;을 사람/로봇 역할 분담의 비용 지표로 쓸 수 있다.</div>
+<blockquote>“an open-source, onboard XR data-collection pipeline that combines headset-native episode commands”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<h3 class="group">그 밖에</h3>
+<article>
+<h2><a href="https://www.alphaxiv.org/ko/abs/2612.22941" target="_blank" rel="noopener">VLM을 로봇 사용 에이전트로 학습: 폐루프 물리 데이터 엔진과 실시간 배포 (arXiv 2612.22941)</a></h2>
+<p class="src">로봇모델 / alphaxiv (arXiv 2612.22941) / 2026-12-14</p>
+<p>프런티어 VLM이 로봇을 직접 제어하는 로봇 사용 에이전트(RUA)로 쓰일 수 있다는 흐름에서, 실로봇 궤적과 7개 시뮬레이션 제품군을 재생 검증된 멀티턴 액션 대화로 변환하는 데이터 엔진을 제안한다. 턴당 약 22토큰의 간결한 사고로 학습한 모델이 장황한 사고나 사고 없는 모델보다 나았다고 보고한다.</p>
+<p class="why">실제 궤적과 시뮬레이션 데이터를 재생 검증으로 걸러 하나의 학습 포맷으로 합치는 방식과, 사고 길이를 줄여 지연을 낮추는 설계 근거를 함께 제시한다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시뮬레이션 데이터와 원격조작 시연을 같은 포맷으로 합쳐 검증하는 데이터 파이프라인 설계에 참고할 수 있다. 재생 검증은 품질이 낮은 시연을 걸러내는 기준으로 응용할 수 있다. 다만 요약은 alphaxiv 한국어 페이지 기준이며 원문 세부 수치는 확인하지 못했다.</div>
+</article>
+<article>
+<h2><a href="https://github.com/google-deepmind/mujoco/releases/tag/4.2.0" target="_blank" rel="noopener">MuJoCo 4.2.0: 힘줄 캡스턴 마찰, 변형체 충돌 해석 narrowphase 추가</a></h2>
+<p class="src">시뮬레이션 / GitHub (google-deepmind/mujoco) / 2026-12-16</p>
+<p>공간 힘줄(spatial tendon)에 캡스턴 마찰이 추가됐고, MuJoCo와 MuJoCo Warp에서 박스-사면체 등 변형체 충돌용 해석적 narrowphase가 들어갔다. mjModel.flex_bending 레이아웃이 바뀌어 직접 접근하는 코드는 마이그레이션이 필요하다.</p>
+<p class="why">케이블·로프·천 같은 변형체와 힘줄 구동 모델의 접촉 충실도와 속도를 높여, 변형체 조작 과제를 시뮬레이션에서 학습할 가능성을 넓힌다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>가상환경 구축에서 케이블·천 조작 과제를 시뮬레이션만으로 풀 수 있는지, 아니면 시연이 필요한지 가르는 실험에 쓸 수 있다. flex_bending을 직접 읽는 기존 코드가 있다면 먼저 점검해야 한다.</div>
+<blockquote>“Spatial tendons now support capstan friction”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0" target="_blank" rel="noopener">Isaac Sim 6.3.0 GA 릴리스</a></h2>
+<p class="src">시뮬레이션 / GitHub (isaac-sim/IsaacSim) / 2026-12-18</p>
+<p>Isaac Sim 6.3.0이 GitHub에 정식 릴리스됐다. 같은 시기 Isaac Lab 3.1.0 릴리스 준비 PR이 Isaac Sim 6.3 참조로 갱신됐다.</p>
+<p class="why">Isaac Lab 3.1.0과 짝을 이루는 시뮬레이터 정식판이 확정돼 버전 조합 기준이 정해졌다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>가상환경 구축 단계에서 Isaac Lab 3.1.0과 Isaac Sim 6.3 조합으로 기준 환경을 고정할 때 쓴다. 세부 변경점은 확보한 본문이 짧아 확인하지 못했다.</div>
+<blockquote>“Isaac Sim 6.3.0 GA Release Notes”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://deployedbyai.com/log/def047b183b3/lerobot-v0-7-1/" target="_blank" rel="noopener">LeRobot v0.7.1: Trackio 동기화 기본값, 커스텀 코드 명시적 동의 요구</a></h2>
+<p class="src">오픈소스 / The Deploy Log (Hugging Face LeRobot 릴리스 기록) / 2026-12-10</p>
+<p>LeRobot v0.7.1은 Trackio 동기화를 기본으로 켜고, 커스텀 코드 실행에 명시적 동의를 요구하며, Reachy2 지원을 제거한다. 릴리스는 12월 10일이고 배포 로그에는 12월 22일에 올라왔다.</p>
+<p class="why">외부 정책·데이터셋의 커스텀 코드 실행에 동의 절차가 생겨 재현 환경의 보안 기본값이 바뀌었다. Reachy2를 쓰는 사용자는 호환성이 깨진다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>시연 데이터 수집과 정책 학습 파이프라인을 LeRobot 위에 둔다면 업그레이드 전에 기본값 변경(Trackio 자동 동기화, 코드 동의)을 확인해야 한다. 학습 로그가 외부로 자동 동기화되지 않게 설정할 필요가 있다. 출처는 2차 로그 사이트다.</div>
+<blockquote>“requires explicit consent for custom code, and removes Reachy2 support”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://github.com/topics/jetson-thor" target="_blank" rel="noopener">Jetson Thor용 VLA 실시간 추론·NVFP4 배포 커뮤니티 저장소 활발</a></h2>
+<p class="src">엣지AI / GitHub Topics (jetson-thor) / 2026-12-23</p>
+<p>GitHub jetson-thor 토픽에 pi05, GR00T, 실시간 VLA 태그가 붙은 FlashRT가 12월 23일에 갱신됐다. Qwen3-VL-8B를 TensorRT-Edge-LLM으로 NVFP4 양자화해 Thor에 배포하는 가이드도 있고, 가이드에는 EAGLE-3 추측 디코딩으로 67–92 tok/s라고 적혀 있다.</p>
+<p class="why">Thor에서 VLA의 NVFP4 양자화와 커널 최적화를 시도하는 커뮤니티 사례가 늘고 있다. 다만 개별 저장소의 성능 주장은 제3자 것이다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>배포·추론 단계에서 Thor 위 VLA 지연 목표를 잡을 때 NVFP4 변환과 x86 export, Thor 엔진 빌드의 작업 순서를 참고할 수 있다. 저장소 내용은 토픽 페이지 설명만 확인했고 직접 검증하지 않았다.</div>
+<blockquote>“NVFP4 quantization and ONNX export on x86, native TensorRT engine build on Thor”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article>
+<article>
+<h2><a href="https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/" target="_blank" rel="noopener">X-Humanoid, 바퀴형 휴머노이드 TianYi 3.0 공개</a></h2>
+<p class="src">로봇모델 / Robotics &amp; Automation News / 2026-12-20</p>
+<p>X-Humanoid(베이징 휴머노이드 로봇 혁신센터)가 12월 19일 베이징 행사에서 바퀴형 휴머노이드 TianYi 3.0을 공개했다. 공장·창고·전력설비 점검용이다. 공식 사양서와 독립 측정 성능은 확인되지 않았다.</p>
+<p class="why">바퀴형 하체의 상체 휴머노이드가 산업 현장용으로 계속 나오는 흐름이다. 다만 검증 가능한 성능 데이터가 없다.</p>
+<div class="apply"><strong>내 연구에 적용하면</strong><br>직접 연관 낮음. 사양과 조작 학습 방식이 공개되기 전까지는 동향 파악용이다. 양팔 조작 시연을 수집할 하드웨어 후보로 볼 만하다면 후속 공개를 지켜보면 된다.</div>
+<blockquote>“The new wheeled humanoid is intended for factory work, warehousing, inspection of electrical infrastructure”<small class="ok">원문에서 같은 문구를 자동으로 확인했습니다</small></blockquote>
+</article><footer><p>이번 실행 비용 약 $0.71, 이번 달 누적 약 $18.10</p><p><a href="../index.html">지난 리포트 모아보기</a></p></footer>
+</main></body></html>

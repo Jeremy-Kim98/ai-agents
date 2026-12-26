@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-26",
+ "headline": "연말 4일간 새 모델 발표는 드물었고, 시뮬레이터·XR 시연 수집·엣지 배포 도구가 정비되는 흐름이 뚜렷했다.",
+ "items": [
+  {
+   "title": "SoloXR: 휴머노이드 데이터 수집용 오픈소스 XR 원격조작 파이프라인",
+   "summary": "XR 헤드셋 기반 온보드 데이터 수집 파이프라인으로, 컨트롤러·머리 제스처 에피소드 명령과 충돌 인지 리셋을 제공한다. 900개 에피소드 모두에서 테이블 충돌을 피했고, 새 그리퍼 과제를 첫 시연부터 학습·배포까지 3시간 미만에 끝냈다고 보고한다.",
+   "why": "원격조작을 에피소드 단위 수집 워크플로(리셋·종료 명령)로 묶어, 시연 수집의 병목인 사람 개입 시간을 줄인다.",
+   "apply": "시연 데이터 수집 단계에 직접 쓸 수 있다. 헤드셋 제스처 기반 에피소드 제어와 충돌 인지 리셋을 VR 인터페이스 설계에 참고하고, 과제별 '시연 소요 시간'을 사람/로봇 역할 분담의 비용 지표로 쓸 수 있다.",
+   "category": "오픈소스",
+   "source": "arXiv",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.21978",
+   "quote": "an open-source, onboard XR data-collection pipeline that combines headset-native episode commands",
+   "importance": 3,
+   "quote_status": "ok",
+   "linear_id": "KIM-21",
+   "linear_url": "https://linear.app/kimjuseung/issue/KIM-21/레이더-soloxr-휴머노이드-데이터-수집용-오픈소스-xr-원격조작-파이프라인"
+  },
+  {
+   "title": "VLM을 로봇 사용 에이전트로 학습: 폐루프 물리 데이터 엔진과 실시간 배포 (arXiv 2612.22941)",
+   "summary": "프런티어 VLM이 로봇을 직접 제어하는 로봇 사용 에이전트(RUA)로 쓰일 수 있다는 흐름에서, 실로봇 궤적과 7개 시뮬레이션 제품군을 재생 검증된 멀티턴 액션 대화로 변환하는 데이터 엔진을 제안한다. 턴당 약 22토큰의 간결한 사고로 학습한 모델이 장황한 사고나 사고 없는 모델보다 나았다고 보고한다.",
+   "why": "실제 궤적과 시뮬레이션 데이터를 재생 검증으로 걸러 하나의 학습 포맷으로 합치는 방식과, 사고 길이를 줄여 지연을 낮추는 설계 근거를 함께 제시한다.",
+   "apply": "시뮬레이션 데이터와 원격조작 시연을 같은 포맷으로 합쳐 검증하는 데이터 파이프라인 설계에 참고할 수 있다. 재생 검증은 품질이 낮은 시연을 걸러내는 기준으로 응용할 수 있다. 다만 요약은 alphaxiv 한국어 페이지 기준이며 원문 세부 수치는 확인하지 못했다.",
+   "category": "로봇모델",
+   "source": "alphaxiv (arXiv 2612.22941)",
+   "date": "2026-12-14",
+   "url": "https://www.alphaxiv.org/ko/abs/2612.22941",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "MuJoCo 4.2.0: 힘줄 캡스턴 마찰, 변형체 충돌 해석 narrowphase 추가",
+   "summary": "공간 힘줄(spatial tendon)에 캡스턴 마찰이 추가됐고, MuJoCo와 MuJoCo Warp에서 박스-사면체 등 변형체 충돌용 해석적 narrowphase가 들어갔다. mjModel.flex_bending 레이아웃이 바뀌어 직접 접근하는 코드는 마이그레이션이 필요하다.",
+   "why": "케이블·로프·천 같은 변형체와 힘줄 구동 모델의 접촉 충실도와 속도를 높여, 변형체 조작 과제를 시뮬레이션에서 학습할 가능성을 넓힌다.",
+   "apply": "가상환경 구축에서 케이블·천 조작 과제를 시뮬레이션만으로 풀 수 있는지, 아니면 시연이 필요한지 가르는 실험에 쓸 수 있다. flex_bending을 직접 읽는 기존 코드가 있다면 먼저 점검해야 한다.",
+   "category": "시뮬레이션",
+   "source": "GitHub (google-deepmind/mujoco)",
+   "date": "2026-12-16",
+   "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+   "quote": "Spatial tendons now support capstan friction",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Isaac Sim 6.3.0 GA 릴리스",
+   "summary": "Isaac Sim 6.3.0이 GitHub에 정식 릴리스됐다. 같은 시기 Isaac Lab 3.1.0 릴리스 준비 PR이 Isaac Sim 6.3 참조로 갱신됐다.",
+   "why": "Isaac Lab 3.1.0과 짝을 이루는 시뮬레이터 정식판이 확정돼 버전 조합 기준이 정해졌다.",
+   "apply": "가상환경 구축 단계에서 Isaac Lab 3.1.0과 Isaac Sim 6.3 조합으로 기준 환경을 고정할 때 쓴다. 세부 변경점은 확보한 본문이 짧아 확인하지 못했다.",
+   "category": "시뮬레이션",
+   "source": "GitHub (isaac-sim/IsaacSim)",
+   "date": "2026-12-18",
+   "url": "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+   "quote": "Isaac Sim 6.3.0 GA Release Notes",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "LeRobot v0.7.1: Trackio 동기화 기본값, 커스텀 코드 명시적 동의 요구",
+   "summary": "LeRobot v0.7.1은 Trackio 동기화를 기본으로 켜고, 커스텀 코드 실행에 명시적 동의를 요구하며, Reachy2 지원을 제거한다. 릴리스는 12월 10일이고 배포 로그에는 12월 22일에 올라왔다.",
+   "why": "외부 정책·데이터셋의 커스텀 코드 실행에 동의 절차가 생겨 재현 환경의 보안 기본값이 바뀌었다. Reachy2를 쓰는 사용자는 호환성이 깨진다.",
+   "apply": "시연 데이터 수집과 정책 학습 파이프라인을 LeRobot 위에 둔다면 업그레이드 전에 기본값 변경(Trackio 자동 동기화, 코드 동의)을 확인해야 한다. 학습 로그가 외부로 자동 동기화되지 않게 설정할 필요가 있다. 출처는 2차 로그 사이트다.",
+   "category": "오픈소스",
+   "source": "The Deploy Log (Hugging Face LeRobot 릴리스 기록)",
+   "date": "2026-12-10",
+   "url": "https://deployedbyai.com/log/def047b183b3/lerobot-v0-7-1/",
+   "quote": "requires explicit consent for custom code, and removes Reachy2 support",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Jetson Thor용 VLA 실시간 추론·NVFP4 배포 커뮤니티 저장소 활발",
+   "summary": "GitHub jetson-thor 토픽에 pi05, GR00T, 실시간 VLA 태그가 붙은 FlashRT가 12월 23일에 갱신됐다. Qwen3-VL-8B를 TensorRT-Edge-LLM으로 NVFP4 양자화해 Thor에 배포하는 가이드도 있고, 가이드에는 EAGLE-3 추측 디코딩으로 67–92 tok/s라고 적혀 있다.",
+   "why": "Thor에서 VLA의 NVFP4 양자화와 커널 최적화를 시도하는 커뮤니티 사례가 늘고 있다. 다만 개별 저장소의 성능 주장은 제3자 것이다.",
+   "apply": "배포·추론 단계에서 Thor 위 VLA 지연 목표를 잡을 때 NVFP4 변환과 x86 export, Thor 엔진 빌드의 작업 순서를 참고할 수 있다. 저장소 내용은 토픽 페이지 설명만 확인했고 직접 검증하지 않았다.",
+   "category": "엣지AI",
+   "source": "GitHub Topics (jetson-thor)",
+   "date": "2026-12-23",
+   "url": "https://github.com/topics/jetson-thor",
+   "quote": "NVFP4 quantization and ONNX export on x86, native TensorRT engine build on Thor",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "X-Humanoid, 바퀴형 휴머노이드 TianYi 3.0 공개",
+   "summary": "X-Humanoid(베이징 휴머노이드 로봇 혁신센터)가 12월 19일 베이징 행사에서 바퀴형 휴머노이드 TianYi 3.0을 공개했다. 공장·창고·전력설비 점검용이다. 공식 사양서와 독립 측정 성능은 확인되지 않았다.",
+   "why": "바퀴형 하체의 상체 휴머노이드가 산업 현장용으로 계속 나오는 흐름이다. 다만 검증 가능한 성능 데이터가 없다.",
+   "apply": "직접 연관 낮음. 사양과 조작 학습 방식이 공개되기 전까지는 동향 파악용이다. 양팔 조작 시연을 수집할 하드웨어 후보로 볼 만하다면 후속 공개를 지켜보면 된다.",
+   "category": "로봇모델",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-20",
+   "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/",
+   "quote": "The new wheeled humanoid is intended for factory work, warehousing, inspection of electrical infrastructure",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}

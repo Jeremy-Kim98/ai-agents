@@ -578,6 +578,27 @@
     "https://www.globenewswire.com/news-release/2026/12/22/3426018/28124/en/vla-large-models-in-automobiles-and-robots-report-2026-hybrid-architectures-world-models-and-reinforcement-learning-advance-l3-driving-profiling-li-auto-xpeng-nvidia-other-key-play.html",
     "https://stupiddope.com/2026/12/samsung-humanoid-robot-reported-ces-2027/"
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "titles": [
+    "SoloXR: 휴머노이드 데이터 수집용 오픈소스 XR 원격조작 파이프라인",
+    "VLM을 로봇 사용 에이전트로 학습: 폐루프 물리 데이터 엔진과 실시간 배포 (arXiv 2612.22941)",
+    "MuJoCo 4.2.0: 힘줄 캡스턴 마찰, 변형체 충돌 해석 narrowphase 추가",
+    "Isaac Sim 6.3.0 GA 릴리스",
+    "LeRobot v0.7.1: Trackio 동기화 기본값, 커스텀 코드 명시적 동의 요구",
+    "Jetson Thor용 VLA 실시간 추론·NVFP4 배포 커뮤니티 저장소 활발",
+    "X-Humanoid, 바퀴형 휴머노이드 TianYi 3.0 공개"
+   ],
+   "urls": [
+    "https://arxiv.org/abs/2612.21978",
+    "https://www.alphaxiv.org/ko/abs/2612.22941",
+    "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+    "https://github.com/isaac-sim/IsaacSim/releases/tag/v6.3.0",
+    "https://deployedbyai.com/log/def047b183b3/lerobot-v0-7-1/",
+    "https://github.com/topics/jetson-thor",
+    "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/"
+   ]
   }
  ]
 }
