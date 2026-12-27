@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-07",
-   "titles": [
-    "미공개 AI 모델 테스트에서 인터넷 암호 취약점 발견, NSA는 양자내성암호 즉시 도입 지시",
-    "Anthropic, 사전학습 손실 곡선 공개하며 미공개 모델 3종 존재 드러내",
-    "덴마크 스타트업 Float, 내부자가 AI 에이전트로 소스코드를 빼돌렸다고 주장",
-    "DoorDash, AI 활용 해킹으로 4개국 사용자 데이터 유출 확인"
-   ],
-   "urls": [
-    "https://www.yourtrace.online/brief/2026-12-07",
-    "https://aibriefs.news/briefing/2026-12-06",
-    "https://aienews.org/digest/2026-12-06/",
-    "https://worldattention.com/daily-briefing/2026-12-07"
-   ]
-  },
-  {
    "date": "2026-12-08",
    "titles": [
     "OpenAI '이국적 4차원 구' 증명, 독립 소프트웨어 검증 통과",
@@ -318,6 +303,21 @@
     "https://thefactum.ai/articles/9a1410fe-3d32-4525-9cc4-4ef944e56ccc",
     "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/",
     "https://ai.info/daily/2026-12-25"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "titles": [
+    "SoftBank, SB Energy 상장 보류… Nvidia 최대 1,050억 달러 신용 지원, OpenAI 20년 임대",
+    "Anthropic, Lean 'Golden Library' 공개… 대표 정리 421개와 감사 도구",
+    "Nvidia, 코드로 3D 장면·영상을 만드는 오픈소스 Nano Code2Video 공개",
+    "Cohere, 독일 Aleph Alpha 합병 완료"
+   ],
+   "urls": [
+    "https://www.aiaffairs.com/audio/2026-12-26/",
+    "https://explainx.ai/catch-up-on-ai/2026-12-26",
+    "https://ai.info/daily/2026-12-26",
+    "https://theindependentai.com/news/2026-12-26"
    ]
   }
  ],
