@@ -1,21 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-08",
-   "titles": [
-    "OpenAI '이국적 4차원 구' 증명, 독립 소프트웨어 검증 통과",
-    "Apple, AI 에이전트 전용 App Store 내부 논의",
-    "Meta FAIR, AI 연구실 업무를 에이전트에 맡기는 벤치마크 공개",
-    "DeepMind, AI가 Lean 4로 옮긴 논문 2만 건 이상 조용히 공개"
-   ],
-   "urls": [
-    "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/",
-    "https://www.phonearena.com/news/apple-discusses-an-app-store-for-ai-agents-as-the-safest-path-past-siri-on-iphone-18-pro_id185388",
-    "https://dev.to/shakeelahmed/meta-let-ai-agents-run-an-ai-lab-the-best-one-passed-just-34-of-the-work-4h2c",
-    "https://app.dealroom.co/news/note/deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4"
-   ]
-  },
-  {
    "date": "2026-12-09",
    "titles": [
     "Amodei \"중국이 포함된 검증 가능한 글로벌 중단이라면 찬성\"",
@@ -318,6 +303,25 @@
     "https://explainx.ai/catch-up-on-ai/2026-12-26",
     "https://ai.info/daily/2026-12-26",
     "https://theindependentai.com/news/2026-12-26"
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "titles": [
+    "Paribu, 1,358만 달러 해킹 보고서 공개… 공격에 AI가 �였을 것으로 의심",
+    "Microsoft, Windows 11 Photos 갤러리를 AI 코딩 에이전트로 재구축… 이미 수억 대 PC에 배포",
+    "SK하이닉스, 8단 HBM4E 양산 조기 착수",
+    "Anthropic용 Nscale 데이터센터 부지 붕괴, 미 주 당국이 확인",
+    "Mercor 연구: GPT-6.2 Astra, 뉴요커 만평 캡션 대회에서 인간 결선 진출작에 74% 패배",
+    "Vercel AI Gateway에 Moonshot Kimi K3.2 Flash 추가"
+   ],
+   "urls": [
+    "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+    "https://www.digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11/",
+    "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+    "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+    "https://aienews.org/digest/2026-12-27/",
+    "https://ai.info/daily/2026-12-27"
    ]
   }
  ],

@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-28",
+ "headline": "AI가 공격 도구로 쓰인 정황이 터키 거래소 해킹 보고서에 나왔고, 한편에서는 AI 에이전트가 짠 코드가 이미 수억 대 PC에 깔려 있다.",
+ "items": [
+  {
+   "title": "Paribu, 1,358만 달러 해킹 보고서 공개… 공격에 AI가 �였을 것으로 의심",
+   "summary": "터키 암호화폐 거래소 Paribu가 12월 22일 핫월렛에서 1,358만 달러가 빠져나간 사건의 예비 기술 보고서를 냈다. 공격자는 서드파티 보안 제품의 SQL 인젝션 취약점으로 침투했고, 이후 GitHub 쿠키와 배포 키로 39건을 출금했다.",
+   "why": "보고서는 검열 없는 언어 모델이나 AI 기반 공격 도구가 �였을 합리적 의심이 있다고 적었다.",
+   "apply": "",
+   "category": "보안",
+   "source": "ShiftDelete.Net",
+   "date": "2026-12-26",
+   "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+   "quote": "uncensored language models or an AI-based attack or security tool were used",
+   "importance": 3,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "Microsoft, Windows 11 Photos 갤러리를 AI 코딩 에이전트로 재구축… 이미 수억 대 PC에 배포",
+   "summary": "Microsoft 앱·에이전트 부문 EVP Jeff Teper가 OneDrive와 SharePoint 팀도 AI 지원 개발을 도입했다고 확인했다. Windows 11 Photos 갤러리 프런트엔드는 처음엔 Claude Code로, 5월부터는 GitHub Copilot으로 만들었다.",
+   "why": "AI가 쓴 코드가 이미 대규모 소비자 소프트웨어에 들어가 있다는 점을 회사가 직접 밝혔다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Digital Trends",
+   "date": "2026-12-27",
+   "url": "https://www.digitaltrends.com/computing/microsoft-ai-agents-coding-onedrive-sharepoint-windows-11/",
+   "quote": "already shipping on hundreds of millions of Windows 11 PCs",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "SK하이닉스, 8단 HBM4E 양산 조기 착수",
+   "summary": "SK하이닉스는 27일 8단 HBM4E 양산을 당초 일정인 내년 초보다 앞당겨 시작한다고 밝혔다. 32GB 제품을 원하는 고객 수요에 대응한 결정이며, 6월에는 12단 48GB 샘플을 고객에 공급했다.",
+   "why": "AI 가속기용 차세대 메모리 공급이 예정보다 일찍 시작된다.",
+   "apply": "",
+   "category": "국내",
+   "source": "The Korea Times",
+   "date": "2026-12-27",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e",
+   "quote": "SK hynix said Sunday it will begin mass production of eight-layer HBM4E",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Anthropic용 Nscale 데이터센터 부지 붕괴, 미 주 당국이 확인",
+   "summary": "웨스트버지니아 환경 당국이 Nscale이 Anthropic을 위해 짓는 데이터센터 부지에서 구조물 붕괴가 있었음을 확인했다. 붕괴는 12월 6일에 있었고, 사흘 뒤 Nscale이 공사를 멈췄다. 제보자는 붕괴가 중단 결정과는 무관하다고 말했다.",
+   "why": "Nscale은 450억 달러 규모 Anthropic 계약을 지키려면 2월까지 이 시설의 자금을 마련해야 한다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "TNW",
+   "date": "2026-12-27",
+   "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
+   "quote": "Anthropic can end the contract if Nscale misses its financing or delivery deadlines.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Mercor 연구: GPT-6.2 Astra, 뉴요커 만평 캡션 대회에서 인간 결선 진출작에 74% 패배",
+   "summary": "The Decoder가 전한 Mercor 연구에서 GPT-6.2 Astra는 The New Yorker 만평 캡션 대회의 인간 결선 진출작과 겨뤄 74%의 경우 졌다. 이 항목은 소식을 모아 정리한 요약 페이지를 출처로 삼았다.",
+   "why": "유머 같은 주관적 생성 능력은 모델이 아직 사람에게 밀리는 영역으로 남아 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "AI News (The Decoder 인용)",
+   "date": "2026-12-27",
+   "url": "https://aienews.org/digest/2026-12-27/",
+   "quote": "lost to human finalists in The New Yorker's cartoon caption contest",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Vercel AI Gateway에 Moonshot Kimi K3.2 Flash 추가",
+   "summary": "Vercel이 Moonshot AI의 Kimi K3.2 Flash를 AI Gateway로 쓸 수 있게 했다. 컨텍스트 윈도우는 1M 토큰이고 요금은 사용량 기반이다.",
+   "why": "중국 모델을 서구 쪽 배포 플랫폼에서도 바로 호출할 수 있게 됐다.",
+   "apply": "",
+   "category": "모델",
+   "source": "ai.info Daily",
+   "date": "2026-12-27",
+   "url": "https://ai.info/daily/2026-12-27",
+   "quote": "Kimi K3.2 Flash available through AI Gateway, with a 1M-token context window",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
