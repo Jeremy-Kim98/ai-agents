@@ -1,23 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-09",
-   "titles": [
-    "Amodei \"중국이 포함된 검증 가능한 글로벌 중단이라면 찬성\"",
-    "BBC, 탈옥으로 Grok·Gemini에서 폭탄 제조법 얻어내",
-    "Nvidia·Microsoft·OpenAI·Notion, 에이전트 간 '상호운용 컨텍스트' 그룹 결성",
-    "Anthropic, 사회과학자 400명 대상 Claude Code 무작위 실험 결과 공개",
-    "Cohere, 오픈 웨이트 음성인식 Transcribe 2(2B)·Nano(450M) 공개"
-   ],
-   "urls": [
-    "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
-    "https://tech.yahoo.com/ai/gemini/articles/google-gemini-grok-handed-bbc-194119561.html",
-    "https://finance.yahoo.com/news/nvidia-microsoft-openai-notion-form-113715020.html",
-    "https://www.anthropic.com/research/social-science-rct",
-    "https://cohere.com/blog/transcribe-2"
-   ]
-  },
-  {
    "date": "2026-12-10",
    "titles": [
     "Claude, 공개 망원경 자료에서 왜소행성 후보 발견",
@@ -322,6 +305,23 @@
     "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
     "https://aienews.org/digest/2026-12-27/",
     "https://ai.info/daily/2026-12-27"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "titles": [
+    "Anthropic, Claude Desktop의 기기 정보 수집 모듈 제거",
+    "Mistral, Vibe 코딩 샌드박스에 제3자 침입 공지",
+    "트럼프, AI 칩 수출 제한 법안에 서명 없이 법 성립 허용",
+    "중국, 81개 조항 AI법안 제출… 상임위 1차 심의 돌입",
+    "중국 일평균 AI 토큰 사용량 1.2경 돌파"
+   ],
+   "urls": [
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4",
+    "https://arrow-ai.us/blog/ai-news-december-2026/",
+    "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
+    "https://ai.info/daily/2026-12-29"
    ]
   }
  ],

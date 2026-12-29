@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-29",
+ "headline": "Claude Desktop 기기 수집 모듈 철회와 Mistral Vibe 침입 공지 등 AI 도구의 보안·프라이버시 이슈가 이어졌고, AI 칩 수출 규제와 중국 AI법 논의도 함께 나왔다.",
+ "items": [
+  {
+   "title": "Anthropic, Claude Desktop의 기기 정보 수집 모듈 제거",
+   "summary": "한 연구자가 Claude Desktop에서 'Umber Finch'라는 광범위한 데이터 수집 모듈을 찾아내자, Anthropic이 Windows·macOS용 기기 핑거프린팅 기능을 껐다. Anthropic 엔지니어는 계정 재판매 차단 실험의 일부였다고 확인했고, 20.3155.2 버전에는 모듈이 없으며 Linux 버전에서는 발견되지 않았다.",
+   "why": "사용자에게 알리지 않은 기기 수집이 외부 분석과 반발 끝에 제거된 사례다.",
+   "apply": "",
+   "category": "보안",
+   "source": "BleepingComputer",
+   "date": "2026-12-28",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "quote": "device check module has been removed from both the Windows and macOS versions",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Mistral, Vibe 코딩 샌드박스에 제3자 침입 공지",
+   "summary": "Mistral은 11월 3~4일에 생성된 일부 Vibe 샌드박스에 신원 불명의 제3자가 접근했다고 밝혔다. 영향받은 사용자에게는 12월 24일에 이메일로 알렸고, GitHub 소스코드·업로드 파일·세션 기록·저장된 자격증명이 노출됐을 수 있다.",
+   "why": "에이전트 샌드박스에 GitHub 토큰과 비밀값이 들어 있어, 해당 기간 사용자는 노출 가능성을 점검해야 한다.",
+   "apply": "",
+   "category": "보안",
+   "source": "AI Weekly",
+   "date": "2026-12-28",
+   "url": "https://aiweekly.co/alerts/mistral-says-intruder-accessed-vibe-sandboxes-on-nov-3-4",
+   "quote": "has not published a public security advisory alongside the customer email",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "트럼프, AI 칩 수출 제한 법안에 서명 없이 법 성립 허용",
+   "summary": "트럼프 대통령이 AI 칩 수출 법안에 서명하지 않고 법으로 성립되게 두겠다고 밝혔다는 보도가 나왔다. 같은 정리 페이지에는 12월 28일 싱가포르가 Nvidia AI 칩 서버 건으로 Megaspeed를 기소했다는 소식도 있다.",
+   "why": "AI 칩 수출 통제가 입법과 형사 집행 양쪽에서 동시에 진행되고 있다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Arrow AI (NBC News·BBC 인용)",
+   "date": "2026-12-28",
+   "url": "https://arrow-ai.us/blog/ai-news-december-2026/",
+   "quote": "President Trump will let the AI chip export bill become law unsigned",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "중국, 81개 조항 AI법안 제출… 상임위 1차 심의 돌입",
+   "summary": "중국이 안전 실패에 대한 법적 책임과 핵심 시스템 특별 규정을 담은 81개 조항의 AI법안을 제출했다. 법안은 상임위원회 1차 심의에 들어갔고 추가 검토가 예상된다.",
+   "why": "안전 실패에 법적 책임을 묻는 구조가 입법 초안에 담겼다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Rio Rundown",
+   "date": "2026-12-28",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
+   "quote": "China submitted an 81-article AI law that creates legal liability for safety failures",
+   "importance": 1,
+   "quote_status": "unknown"
+  },
+  {
+   "title": "중국 일평균 AI 토큰 사용량 1.2경 돌파",
+   "summary": "중국 국가데이터국 수치에 따르면 2026년 11월 말 기준 중국의 일평균 AI 토큰 사용량이 1.2 quadrillion(1.2경)을 넘었다.",
+   "why": "중국 내 AI 사용 규모를 보여주는 공식 집계 수치다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "ai.info",
+   "date": "2026-12-29",
+   "url": "https://ai.info/daily/2026-12-29",
+   "quote": "China's average daily AI token use exceeded 1.2 quadrillion by the end of November 2026",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
