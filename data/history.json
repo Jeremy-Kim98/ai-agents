@@ -1,19 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-10",
-   "titles": [
-    "Claude, 공개 망원경 자료에서 왜소행성 후보 발견",
-    "Meta, 가장 작고 저렴한 멀티모달 모델 Muse Ember 1.1 공개",
-    "Microsoft 브래드 스미스 \"인류가 AI 통제권을 잃었다\""
-   ],
-   "urls": [
-    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-    "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-    "https://killtheai.com/news/top-10-ai-news-today-december-9-2026/"
-   ]
-  },
-  {
    "date": "2026-12-11",
    "titles": [
     "Anthropic \"사전학습 데이터가 모델 비정렬에 기여, 사후학습으로 안 지워진다\"",
@@ -322,6 +309,23 @@
     "https://arrow-ai.us/blog/ai-news-december-2026/",
     "https://riorundown.substack.com/p/ai-news-dec-28-2026-ai-regulation",
     "https://ai.info/daily/2026-12-29"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "titles": [
+    "머스크, Grok 4.8을 Tesla·SpaceX 내부 베타로 한정",
+    "젠슨 황 \"Nvidia는 프런티어 AI 모델 회사가 될 것\"",
+    "Nvidia, 비전 파운데이션 모델 C-RADIOv5 공개",
+    "Ant Group, 오픈소스 풀듀플렉스 음성 모델 LLaDA3.0-Live 공개",
+    "Google, 12월 업데이트 정리에서 Gemini Helium 소개"
+   ],
+   "urls": [
+    "https://businessupturn.com/usa/money/us-markets/elon-musk-limits-grok-4-8-beta-testing-to-tesla-and-spacex-as-public-launch-remains-uncertain/",
+    "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
+    "https://emergent.sh/news/nvidia-releases-c-radiov5-vision-foundation-model",
+    "https://emergent.sh/news/ant-group-llada3-live-open-source-speech-model",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
    ]
   }
  ],

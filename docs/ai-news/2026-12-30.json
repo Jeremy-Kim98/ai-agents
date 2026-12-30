@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-30",
+ "headline": "머스크는 Grok 4.8 베타를 Tesla·SpaceX 내부에 한정했고, Nvidia는 프런티어 모델 회사가 되겠다고 밝혔다.",
+ "items": [
+  {
+   "title": "머스크, Grok 4.8을 Tesla·SpaceX 내부 베타로 한정",
+   "summary": "머스크가 12월 29일 X 게시물에서 Grok 4.8을 Tesla, SpaceX, 일부 신뢰 파트너 조직 안에서 베타 테스트 중이라고 밝혔다. 기존 1.7조 파라미터 계획 대신 1.8조 파라미터 모델을 쓰기로 했다는 언급도 함께 전해졌다.",
+   "why": "공개 출시 시점은 불확실하고, 벤치마크 주장은 공개 평가로 검증되지 않았다.",
+   "apply": "",
+   "category": "인물",
+   "source": "Business Upturn",
+   "date": "2026-12-29",
+   "url": "https://businessupturn.com/usa/money/us-markets/elon-musk-limits-grok-4-8-beta-testing-to-tesla-and-spacex-as-public-launch-remains-uncertain/",
+   "quote": "being tested internally at Tesla, SpaceX and among a select group of trusted partners",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "젠슨 황 \"Nvidia는 프런티어 AI 모델 회사가 될 것\"",
+   "summary": "황 CEO가 No Priors 팟캐스트에서 Nvidia가 프런티어 모델 회사가 되겠다고 확인했다. Nvidia는 Cosmos, GR00T, Alpamayo, BioNeMo, Nemotron의 오픈 모델 5개 계열을 갖고 있고, 언어 모델만 뒤처져 있다고 한다. 이 격차를 Nemotron 4로 메울 계획이고, 기반 모델을 만든 뒤 Perplexity, Mistral, Cognition 같은 파트너가 특화 학습을 맡는다.",
+   "why": "물리 AI(Cosmos, GR00T) 모델을 내놓는 Nvidia가 언어 모델까지 직접 키우겠다는 방향 선언이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "TechPowerUp",
+   "date": "2026-12-29",
+   "url": "https://www.techpowerup.com/356171/nvidia-plans-top-tier-ai-models-leaves-the-specializing-to-partners",
+   "quote": "going to be a frontier AI model company",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Nvidia, 비전 파운데이션 모델 C-RADIOv5 공개",
+   "summary": "Nvidia RADIO 팀이 12월 28일 C-RADIOv5를 두 가지 크기로 냈고, 큰 ViT-H 모델이 새 기본 체크포인트가 됐다. H 모델은 SigLIP2, DINOv3-7B, SAM, Depth Anything 3에서 증류했다. 86M 파라미터 B 모델은 H에서 학습했고, NVIDIA Open Model License로 배포된다.",
+   "why": "여러 비전 모델을 증류한 단일 백본이라 로봇 인식 파이프라인을 단순화할 후보가 된다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Emergent News",
+   "date": "2026-12-28",
+   "url": "https://emergent.sh/news/nvidia-releases-c-radiov5-vision-foundation-model",
+   "quote": "Nvidia released C-RADIOv5 on December 28 in two sizes",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Ant Group, 오픈소스 풀듀플렉스 음성 모델 LLaDA3.0-Live 공개",
+   "summary": "Ant Group의 Inclusion AI가 말하면서 동시에 들을 수 있는 풀듀플렉스 음성-음성 모델을 오픈소스로 냈다. 말이 끊긴 뒤 990ms 만에 발화를 재개하고, GUI·검색 작업을 비동기로 넘길 수 있다.",
+   "why": "음성 에이전트의 끼어들기 대응과 비동기 작업 위임을 오픈 모델로 시험해 볼 수 있게 됐다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Emergent News",
+   "date": "2026-12-29",
+   "url": "https://emergent.sh/news/ant-group-llada3-live-open-source-speech-model",
+   "quote": "",
+   "importance": 1,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Google, 12월 업데이트 정리에서 Gemini Helium 소개",
+   "summary": "Google이 12월 29일 올린 정리 글에 Gemini Helium이 들어 있다. Helium은 Hydrogen의 최고 지능 점수를 유지하면서 출력 토큰을 40% 넘게 덜 쓰고, 내부 테스트에서 라이브 코딩 비용을 20~30% 줄였다고 한다. 같은 글에 사이버 방어 모델 Gemini Titanium과 세포 반응 예측용 오픈 모델 CellGemma도 나온다.",
+   "why": "월간 정리 글이라 Helium의 정확한 출시일은 이 페이지에서 확인되지 않는다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Google Blog",
+   "date": "2026-12-29",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "quote": "a new model combining best-in-class intelligence with speed and efficiency",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
