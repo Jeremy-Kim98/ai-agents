@@ -331,23 +331,6 @@
  ],
  "robot-radar": [
   {
-   "date": "2026-10-21",
-   "titles": [
-    "ROS 2용 데이터 수집 패키지 DC 0.2 공개 (Jazzy·Lyrical·Rolling 지원)",
-    "원격조작 데이터 수집 가이드 갱신: 에피소드 품질 체크리스트 추가",
-    "Altman, OpenAI가 휴머노이드를 만들 것이라고 확인… 2027년 데모 예고",
-    "Agility Robotics, AGCO와 Digit 휴머노이드 상용 계약… 2027년 미국 공장 파일럿",
-    "삼성전자, 24시간 가동용 이족 휴머노이드 테스트… CES 2027 공개 검토"
-   ],
-   "urls": [
-    "https://discourse.openrobotics.org/t/ros-news-for-the-week-of-october-12th-2026/58909",
-    "https://roboskin.ai/robot-teleoperation",
-    "https://aiweekly.co/alerts/altman-confirms-openai-will-build-humanoid-demo-in-2027",
-    "https://unite.ai/agility-robotics-signs-agco-deal-to-pilot-digit-humanoid-robots",
-    "https://koreajoongangdaily.com/business/samsungs-next-hire-a-robot-that-never-clocks-out/12928887"
-   ]
-  },
-  {
    "date": "2026-10-24",
    "titles": [
     "Isaac Sim 6.2 GA 공개: Isaac Lab 3.0 GA 대응, 원격조작·시스템 식별 보강",
@@ -606,6 +589,23 @@
     "https://deployedbyai.com/log/def047b183b3/lerobot-v0-7-1/",
     "https://github.com/topics/jetson-thor",
     "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/"
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "titles": [
+    "Dexmal DM1-Flash(5B)와 ETA-RL-27B: 시연 없이 시뮬레이션 RL로 학습한 로봇 에이전트 모델",
+    "RUABench: 시뮬레이션 시간과 추론 지연을 묶은 실시간 동적 조작 벤치마크",
+    "Phancy, 4B 로봇 계획 모델 Phai-E1 오픈소스 공개",
+    "Emotiv·Donut Robotics, CES 2027에서 뇌파로 조종하는 휴머노이드 시연 예고",
+    "AgiBot, 103자유도 고도 인간형 휴머노이드 NORA 콘셉트 공개"
+   ],
+   "urls": [
+    "https://aibriefing.io/trackers/models/",
+    "https://arxiv.org/pdf/2612.25287",
+    "https://humanoify.com/en/dossier/robot-foundation-models/",
+    "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+    "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/"
    ]
   }
  ]

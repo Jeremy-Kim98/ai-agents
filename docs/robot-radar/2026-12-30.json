@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-30",
+ "headline": "연말에는 로봇 모델·휴머노이드 발표가 이어졌지만 시뮬레이터·툴 릴리스는 확인되지 않았고, 시뮬레이션 RL 학습과 실시간 지연 평가 쪽 소식이 연구와 가장 가까웠다.",
+ "items": [
+  {
+   "title": "Dexmal DM1-Flash(5B)와 ETA-RL-27B: 시연 없이 시뮬레이션 RL로 학습한 로봇 에이전트 모델",
+   "summary": "릴리스 트래커에 12월 28일자로 Dexmal의 5B 로봇 모델 DM1-Flash와 27B 로봇 에이전트 모델 ETA-RL-27B(Apache 2.0)가 올라왔다. ETA-RL-27B는 사람 시연 없이 시뮬레이션 RL로 학습했고, 개발사 보고 기준 438개 과제에서 79.3%(베이스 모델 11.2%)를 기록했다고 한다.",
+   "why": "사람 시연 없이 시뮬레이션 RL만으로 에이전트형 모델의 성능이 크게 올랐다는 주장이라, '로봇이 스스로 학습 가능한 과제'의 범위를 가늠할 근거가 된다(독립 검증 전).",
+   "apply": "사람/로봇 역할 분담 연구에서 '시뮬레이션 RL만으로 해결되는 과제'의 상한을 보여주는 사례로 쓸 수 있다. 438개 과제 중 어떤 유형에서 성능이 오르는지 원 논문을 확인해, 시연이 필요한 과제의 경계를 잡는 기준으로 삼을 만하다.",
+   "category": "로봇모델",
+   "source": "AI model release tracker (aibriefing.io, 2차 출처)",
+   "date": "2026-12-28",
+   "url": "https://aibriefing.io/trackers/models/",
+   "quote": "Trained by reinforcement learning in simulation without human demonstrations",
+   "importance": 3,
+   "quote_status": "ok",
+   "linear_id": "KIM-22",
+   "linear_url": "https://linear.app/kimjuseung/issue/KIM-22/레이더-dexmal-dm1-flash5b와-eta-rl-27b-시연-없이-시뮬레이션-rl로-학습한-로봇-에이전트-모델"
+  },
+  {
+   "title": "RUABench: 시뮬레이션 시간과 추론 지연을 묶은 실시간 동적 조작 벤치마크",
+   "summary": "73개 동적 과제 구성, 단일·양팔 그리퍼와 덱스터러스 핸드 등 4개 embodiment, 36개 조작 스킬로 이루어진 벤치마크다. 시뮬레이션 시간을 실제 추론 지연(wall-clock)에 직접 연동해 4가지 타이밍 모드로 평가한다. (페이지상 v2 날짜가 12/20이라 기간보다 앞선다.)",
+   "why": "정적 벤치마크가 가리는 추론 지연의 영향을 평가에 넣어, 큰 모델이 실제 배포에서 불리해지는 지점을 드러낸다.",
+   "apply": "가상환경에서 정책을 학습·평가할 때 추론 지연을 반영한 평가 프로토콜의 참고 자료다. 지연에 민감한 동적 과제는 시연 기반 소형 정책이 낫고 지연에 둔감한 과제는 큰 모델에 맡기는 식의 역할 분담 기준을 만드는 데 쓸 수 있다.",
+   "category": "시뮬레이션",
+   "source": "arXiv",
+   "date": "2026-12-20",
+   "url": "https://arxiv.org/pdf/2612.25287",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Phancy, 4B 로봇 계획 모델 Phai-E1 오픈소스 공개",
+   "summary": "Phancy가 10만 개 이상의 실제 로봇 궤적으로 학습한 40억 파라미터 로봇 계획(planning) 모델 Phai-E1을 12월 25일 공개했다. 집계 사이트의 요약만 확인했고 라이선스와 벤치마크 세부는 확인하지 못했다.",
+   "why": "작은 규모의 오픈 모델이 장기 과제 계획을 맡는 흐름을 보여준다. 다만 세부 성능 근거는 이번에 확인하지 못했다.",
+   "apply": "상위 계획기(Phai-E1류)와 하위 시연 기반 스킬 정책을 나누는 계층 구조를 설계할 때 비교 대상으로 쓸 수 있다. 사용 전에 원 저장소에서 라이선스와 입출력 형식을 확인해야 한다.",
+   "category": "로봇모델",
+   "source": "Humanoify (집계 사이트, 2차 출처)",
+   "date": "2026-12-25",
+   "url": "https://humanoify.com/en/dossier/robot-foundation-models/",
+   "quote": "Phancy released and open-sourced Phai-E1 on December 25, 2026.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Emotiv·Donut Robotics, CES 2027에서 뇌파로 조종하는 휴머노이드 시연 예고",
+   "summary": "Emotiv의 EEG 헤드셋(EPOC X)으로 Donut Robotics의 cinnamon 2 휴머노이드를 조종하는 시연을 CES 2027에서 선보인다고 12월 28일 발표했다. 보도에 따르면 시연은 전·후진과 물병·공 집기 정도의 지시 수준이다.",
+   "why": "음성·조이스틱·터치스크린이 아닌 BCI를 휴머노이드 조작 인터페이스로 내세운 사례다. 다만 현재는 고수준 지시 단계로 보인다.",
+   "apply": "직접 연관 낮음. 현재 수준의 BCI는 저대역폭 고수준 명령에 한정돼 보여, 연속 제어 궤적이 필요한 시연 데이터 수집용으로는 쓰기 어렵다. 새 입력 인터페이스의 한계를 비교하는 참고 정도로만 둔다.",
+   "category": "로봇모델",
+   "source": "PR Newswire (Emotiv 보도자료)",
+   "date": "2026-12-28",
+   "url": "https://www.prnewswire.com/news-releases/emotiv-and-donut-robotics-to-debut-brain-controlled-humanoid-robot-at-ces-2027-302975540.html",
+   "quote": "a person will direct a humanoid robot with their mind",
+   "importance": 1,
+   "quote_status": "ok"
+  },
+  {
+   "title": "AgiBot, 103자유도 고도 인간형 휴머노이드 NORA 콘셉트 공개",
+   "summary": "AgiBot이 키 174cm, 무게 49kg, 103자유도의 휴머노이드 NORA를 콘셉트 형태로 처음 공개했다. 손 21자유도, 얼굴 29자유도이며 약 30가지 춤 스타일을 수행한다고 한다.",
+   "why": "손과 얼굴의 자유도가 매우 높은 외형 중심 플랫폼이다. 다만 학습·제어 방식에 관한 정보는 이번 보도에 없다.",
+   "apply": "직접 연관 낮음. 자유도가 높은 손은 시연 수집과 시뮬레이션 모델링의 난이도를 키우는 사례로만 참고할 수 있다. 조작 학습 방식은 공개되지 않았다.",
+   "category": "로봇모델",
+   "source": "TechNode",
+   "date": "2026-12-29",
+   "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+   "quote": "AgiBot today unveiled NORA, a highly anthropomorphic humanoid robot",
+   "importance": 1,
+   "quote_status": "ok"
+  }
+ ]
+}
