@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-31",
+ "headline": "Google이 Gemini 4 코드 유출 사고를 공시했고, AI 칩 자금 조달과 AI 악용 보도가 뒤를 이었다.",
+ "items": [
+  {
+   "title": "Google, 크리스마스에 Gemini 4 모델 코드 2종 탈취당했다고 공시",
+   "summary": "Alphabet은 SEC 공시에서 공격자가 12월 24~25일 직원 자격증명 취약점을 악용해 클라우드 테스트 환경에서 Gemini 4 Hydrogen과 Carbon 버전의 코드 사본을 확보했다고 밝혔다. Google은 접근을 차단했고 법 집행기관과 조사 중이다.",
+   "why": "Google은 미공개 차세대 모델이 접근됐다는 징후는 없다고 밝혔다.",
+   "apply": "",
+   "category": "보안",
+   "source": "CNBC",
+   "date": "2026-12-29",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "quote": "exploited a vulnerability involving an employee credential",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Oracle, OpenAI 공동개발 칩 도입 위해 최대 160억 달러 차입 보도",
+   "summary": "The Information은 Oracle이 OpenAI와 개발한 칩을 위해 최대 160억 달러를 빌린다고 보도했다. 칩 이름은 Jalapeño이고 Broadcom이 개발을 도왔으며, 배치 자금의 대부분을 Broadcom이 뒷받침하기로 했다고 한다.",
+   "why": "OpenAI 전용 칩의 배치 자금을 Broadcom이 대는 구조로 보도됐다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "AI Affairs",
+   "date": "2026-12-30",
+   "url": "https://www.aiaffairs.com/audio/2026-12-30/",
+   "quote": "The chip is called Jalapeño.",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Google DeepMind, Gemini 암호 해독 보조 요청에 제한 도입",
+   "summary": "Google DeepMind는 최신 Gemini 모델인 Carbon과 Neon에 널리 쓰이는 암호를 약화시키는 지원을 막는 안전장치를 넣기 시작했다고 밝혔다. 이용 금지 정책에도 이 제한을 더 명확히 적을 예정이다.",
+   "why": "모델 능력이 보안 분야로 번지면서 이용 정책이 구체화되고 있다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Sam on AI",
+   "date": "2026-12-30",
+   "url": "https://samonai.substack.com/p/ai-brief-december-30-2026",
+   "quote": "to prevent assistance that weakens widely used cryptography",
+   "importance": 2,
+   "quote_status": "ok"
+  }
+ ]
+}
