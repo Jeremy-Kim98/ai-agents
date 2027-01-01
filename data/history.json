@@ -1,27 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-12",
-   "titles": [
-    "OpenAI, 플래그십 GPT-6.3 Astra 공개",
-    "Anthropic, 내부 Model 7 근거로 'AI 연구 자동화' 위험 등급을 '불확실'로 상향",
-    "Anthropic 경제팀, 'AI 역량 가속' 모델링 논문 공개",
-    "젠슨 황 \"지역 클라우드에 공급한 시스템 소유권 유지\"",
-    "영국 항소법원, Getty 패소… Stable Diffusion 가중치는 '침해 복제물' 아니다",
-    "엔비디아 연구진, AI가 쓴 CUDA 커널 약 17개 중 1개에 메모리 안전 결함",
-    "애리조나 코치스 카운티, SpaceX 500억 달러·6GW AI 캠퍼스 승인"
-   ],
-   "urls": [
-    "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-    "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-    "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-    "https://alto.gab.com/feed/the-verge/item/509655",
-    "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
-    "https://aiweekly.co/ai-news-today/edition/2026-12-11",
-    "https://slicast.com/brief/2026-12-11"
-   ]
-  },
-  {
    "date": "2026-12-13",
    "titles": [
     "OpenAI, abc·Schanuel·확장 리만 가설 증명 주장 프리프린트 12편 GitHub 공개",
@@ -318,6 +297,21 @@
     "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
     "https://www.aiaffairs.com/audio/2026-12-30/",
     "https://samonai.substack.com/p/ai-brief-december-30-2026"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "titles": [
+    "NYT: SpaceX, 1년 넘게 Claude로 Grok 학습… Anthropic이 접근 차단·감사권 확보",
+    "Amodei \"새해 Anthropic의 최우선은 보안\"… 컴퓨트-보안 연동 입법 지지",
+    "Pentagon AI 조직, SpaceX와 상한 28.4억 달러 계약을 조용히 체결",
+    "China Telecom, 285B MoE 에이전트 모델 Xing4.1-Flash를 Apache 2.0으로 공개"
+   ],
+   "urls": [
+    "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "https://x.com/DarioAmodei/status/2138418069097906601",
+    "https://newrepublic.com/post/219445/pentagon-secret-elon-musk-contract-what-for",
+    "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
    ]
   }
  ],

@@ -1,0 +1,58 @@
+{
+ "date": "2027-01-01",
+ "headline": "SpaceX의 Claude 증류 의혹과 Amodei의 보안 우선 선언으로 모델 보안과 증류 문제가 새해 첫 화두가 됐다.",
+ "items": [
+  {
+   "title": "NYT: SpaceX, 1년 넘게 Claude로 Grok 학습… Anthropic이 접근 차단·감사권 확보",
+   "summary": "NYT 보도에 따르면 SpaceX 팀은 Claude와 Grok의 답변을 비교했고, 일부는 Claude의 응답을 Grok 학습 데이터로 썼다. Anthropic이 접근을 막자 개인 계정과 제3자 서비스로 우회했고, 항의를 받은 뒤 관련 학습 프로젝트가 중단됐다.",
+   "why": "Grok 학습팀은 영구 차단됐고 Anthropic은 SpaceX의 모델 사용을 감사할 권리를 갖게 됐다. 프런티어 모델 간 증류를 약관으로 막을 수 있는지 보여주는 사례다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The Decoder",
+   "date": "2026-12-30",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "quote": "Anthropic can now audit how SpaceX uses its models, too.",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Amodei \"새해 Anthropic의 최우선은 보안\"… 컴퓨트-보안 연동 입법 지지",
+   "summary": "Amodei는 X에서 최근 몇 달간 핵심 역량 인력 일부를 보안으로 재배치했고 1월에 우선순위를 더 높이겠다고 밝혔다. 모델 개발이 느려지더라도 보안 투자를 크게 늘리겠다는 입장이며, AI R&D 컴퓨트를 보안 기준과 연동하는 입법을 broadly supportive라고 했다.",
+   "why": "프런티어 랩 CEO가 개발 속도보다 보안을 앞세우고, 컴퓨트 규제를 보안 표준과 묶자고 공개적으로 제안했다.",
+   "apply": "",
+   "category": "인물",
+   "source": "X (Dario Amodei)",
+   "date": "2026-12-30",
+   "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+   "quote": "",
+   "importance": 3,
+   "quote_status": "removed"
+  },
+  {
+   "title": "Pentagon AI 조직, SpaceX와 상한 28.4억 달러 계약을 조용히 체결",
+   "summary": "AI 감시 단체 Midas Project에 따르면 Pentagon AI 조직이 9월 SpaceX와 상한 28.4억 달러의 transaction agreement를 체결했다. 공개된 Pentagon AI 조직 계약 중 최대 규모로, 계약 용도는 불분명하다.",
+   "why": "계약명과 근거 조항상 시험·실험 목적 구매로, 경쟁 입찰 요건과 금액 제한이 없는 방식이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "The New Republic",
+   "date": "2026-12-31",
+   "url": "https://newrepublic.com/post/219445/pentagon-secret-elon-musk-contract-what-for",
+   "quote": "quietly awarded SpaceX a transaction agreement with a ceiling value of $2.84 billion",
+   "importance": 2,
+   "quote_status": "ok"
+  },
+  {
+   "title": "China Telecom, 285B MoE 에이전트 모델 Xing4.1-Flash를 Apache 2.0으로 공개",
+   "summary": "China Telecom의 XingChen AGI Lab이 12월 30일 Hugging Face에 가중치를 공개했다. 총 285B, 토큰당 활성 17B인 MoE 모델이고, Ascend 910C 8,192장과 MindSpore로 학습했으며 1M 컨텍스트를 기본 지원한다.",
+   "why": "Ascend 클러스터로 학습한 대형 오픈 웨이트 모델이다. 자체 평가로는 Terminal-Bench 4.1과 SWE-Bench ProMax에서 비교 모델보다 높은 점수를 냈다고 한다.",
+   "apply": "",
+   "category": "오픈소스",
+   "source": "Pandaily",
+   "date": "2026-12-30",
+   "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+   "quote": "285 billion total parameters and 17 billion activated per token",
+   "importance": 2,
+   "quote_status": "ok"
+  }
+ ]
+}
