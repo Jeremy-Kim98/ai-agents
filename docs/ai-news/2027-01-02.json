@@ -1,0 +1,58 @@
+{
+ "date": "2027-01-02",
+ "headline": "SpaceX의 Grok 5 베타와 River의 2.66T 오픈웨이트가 나왔고, ChatGPT Mac 앱의 코드 업로드 버그와 Tesla Optimus Gen 3 영상이 화제가 된 하루",
+ "items": [
+  {
+   "title": "SpaceX Super Intelligence, Grok 5 베타 공개",
+   "summary": "xAI가 개편된 SpaceX Super Intelligence가 1.8조 파라미터 looped transformer인 Grok 5를 베타로 공개했다. 자체 벤치마크 점수는 60으로 직전 최강 모델 Grok 4.7보다 25점 높다고 소개됐다.",
+   "why": "앞서 보낸 Grok 4.8 내부 베타 제한 이후 나온 새 플래그십이다. 다만 성능 수치는 회사 자체 벤치마크 기준이다.",
+   "apply": "",
+   "category": "모델",
+   "source": "Simon Willison's Weblog",
+   "date": "2026-12-31",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "quote": "trained on 220,000 NVIDIA GPUs in 11 days",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "ChatGPT Mac 앱, 프라이버시 옵트아웃에도 로컬 코드 업로드",
+   "summary": "보안업체 Mooth가 ChatGPT Desktop(Mac)이 학습·분석 설정을 꺼도 Git 저장소의 미커밋 코드와 추적되지 않는 파일을 전송한다고 밝혔다. OpenAI의 Tibo Sottiaux는 6월에 들어간 버그가 원인이라며 해당 기능을 껐다고 설명했다.",
+   "why": "Mooth는 클라이언트 쪽 캡처만 했기 때문에 서버 측 보관이나 학습 사용 여부는 확인하지 못했다.",
+   "apply": "",
+   "category": "보안",
+   "source": "Dealroom",
+   "date": "2027-01-01",
+   "url": "https://dealroom.co/news/186099-chatgpt-s-mac-app-leaked-private-code-despite-privacy-opt-outs/",
+   "quote": "silently sent up to 1 MiB of plaintext workspace diffs per turn",
+   "importance": 3,
+   "quote_status": "ok"
+  },
+  {
+   "title": "Tesla, Optimus Gen 3 자율 동작 영상 공개",
+   "summary": "Tesla가 Optimus Gen 3 영상을 공개했다. 영상에는 자율 축구, 선반 물건 집기, 가구 옮기기가 나오고, 온보드 카메라와 AI 컴퓨트만 썼다고 Tesla는 밝혔다.",
+   "why": "자율 동작이라는 설명은 Tesla 측 주장이다.",
+   "apply": "",
+   "category": "빅테크",
+   "source": "Teslarati",
+   "date": "2026-12-31",
+   "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+   "quote": "",
+   "importance": 2,
+   "quote_status": "removed"
+  },
+  {
+   "title": "뉴욕주 AI 안전법 1월 1일 시행",
+   "summary": "뉴욕주 AI 안전법이 1월 1일부터 시행돼, 기업은 심각한 사고를 72시간 안에 보고해야 한다.",
+   "why": "프런티어 AI 기업에 사고 보고 의무가 생겼다.",
+   "apply": "",
+   "category": "보안",
+   "source": "Rio Rundown (Substack)",
+   "date": "2027-01-01",
+   "url": "https://riorundown.substack.com/p/ai-news-jan-01-2027-ai-safety-privacy",
+   "quote": "report serious incidents within 72 hours",
+   "importance": 1,
+   "quote_status": "unknown"
+  }
+ ]
+}

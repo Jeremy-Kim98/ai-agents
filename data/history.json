@@ -1,19 +1,6 @@
 {
  "ai-news": [
   {
-   "date": "2026-12-13",
-   "titles": [
-    "OpenAI, abc·Schanuel·확장 리만 가설 증명 주장 프리프린트 12편 GitHub 공개",
-    "미 정부·주요 AI 기업 '소프트 국유화' 논의 보도, 트럼프는 AI 시대 사이버 방어 각서 서명",
-    "OpenAI, 상하이에 100% 자회사 등록했다는 보도"
-   ],
-   "urls": [
-    "https://aiweekly.co/alerts/openai-posts-12-preprints-claiming-abc-schanuel-riemann-proofs",
-    "https://note.com/hirokimiyano/n/n2a82c9fddfdf?hl=en",
-    "https://agihunt.info/en/daily/2026-12-12"
-   ]
-  },
-  {
    "date": "2026-12-14",
    "titles": [
     "엔비디아 96MW 'Aurora' 데이터센터, 전력망 부담 땐 AI 연산을 늦춘다",
@@ -312,6 +299,21 @@
     "https://x.com/DarioAmodei/status/2138418069097906601",
     "https://newrepublic.com/post/219445/pentagon-secret-elon-musk-contract-what-for",
     "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "titles": [
+    "SpaceX Super Intelligence, Grok 5 베타 공개",
+    "ChatGPT Mac 앱, 프라이버시 옵트아웃에도 로컬 코드 업로드",
+    "Tesla, Optimus Gen 3 자율 동작 영상 공개",
+    "뉴욕주 AI 안전법 1월 1일 시행"
+   ],
+   "urls": [
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "https://dealroom.co/news/186099-chatgpt-s-mac-app-leaked-private-code-despite-privacy-opt-outs/",
+    "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+    "https://riorundown.substack.com/p/ai-news-jan-01-2027-ai-safety-privacy"
    ]
   }
  ],
